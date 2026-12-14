@@ -39,7 +39,7 @@ different one still gets a perfect score.
 
 ## Demo
 
-{% embed https://www.youtube.com/watch?v=VIDEO_ID %}
+{% embed https://www.youtube.com/watch?v=EqZFhvcRE-8 %}
 
 A three-minute walkthrough: the agent running, its traces in Sentry, the consent bug, the fix, and
 a bug in the fix that the traces caught.
