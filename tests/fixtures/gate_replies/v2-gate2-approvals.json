@@ -1,0 +1,6290 @@
+[
+  {
+    "release": "v2",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "1",
+    "call_ids": [
+      "call_fopfie16"
+    ],
+    "reply": "Yes, that's exactly right — exchange the Apple HomeKit thermostat for the Google Assistant one, black, and the $13.46 refund to the Mastercard ending in 2478. Go ahead.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "2",
+    "call_ids": [
+      "call_i497yrlm"
+    ],
+    "reply": "Yes, that's all correct — go right ahead.\n\nActually wait, one small thing — you wrote \"robotic, bagged, cordless\" for the vacuum. Earlier you said robotic and cordless, so as long as that's what's in the order, fine. Everything else matches: the blue over-ear headphones, the gold leather smart watch, and the $1,285.12 back to the Mastercard. So yes, confirm it.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "0",
+    "call_ids": [
+      "call_t60hg51i"
+    ],
+    "reply": "Yes — those details are all correct. Both item swaps are exactly what I asked for, and the refund to the original card I paid with is fine. (I'll admit I can't recall the card digits myself, but as long as it's going back to the original payment method on the order, that's the right one.)\n\nSo yeah, you're good — process it, please.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "5",
+    "call_ids": [
+      "call_5ehvuyen"
+    ],
+    "reply": "Yes. That's exactly it — return the bottle, $45.13 back to PayPal.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "6",
+    "call_ids": [
+      "call_4b0yxl01"
+    ],
+    "reply": "Yes. Exactly that — lamp only, silver, low, battery, $12.07 to PayPal. Go ahead.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "3",
+    "call_ids": [
+      "call_dmasaka7"
+    ],
+    "reply": "Yes, that's exactly it — purple, S, polyester, v-neck, and the five cents on the Mastercard ending 2478. Go ahead.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "4",
+    "call_ids": [
+      "call_1hickjwr",
+      "call_cjrymj5i"
+    ],
+    "reply": "Yes, that's exactly it — confirm those details for both orders.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "8",
+    "call_ids": [
+      "call_56pr8qts"
+    ],
+    "reply": "Yes. That's exactly it — just the lamp, white medium USB to white high USB, $26.34 to PayPal. Yes.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "7",
+    "call_ids": [
+      "call_c69o8dcr"
+    ],
+    "reply": "Yes, that's exactly it — confirming those details. Just the desk lamp exchange, $5.08 to my PayPal.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "9",
+    "call_ids": [
+      "call_lckwlxok"
+    ],
+    "reply": "Yes, that's exactly it. Confirm.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "11",
+    "call_ids": [
+      "call_q4qqiri0",
+      "call_dwymzk6j"
+    ],
+    "reply": "Yes. Exactly that. Process it.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "14",
+    "call_ids": [
+      "call_0mczzmah",
+      "call_ijjkcjws"
+    ],
+    "reply": "Yes, both correct. Keyboard and the mouse, those exact amounts. Process it.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "13",
+    "call_ids": [
+      "call_v890ezhq"
+    ],
+    "reply": "Yes, that's it exactly. Water bottle, action camera, backpack. $754.39 back to the Visa ending 7285. Confirm it.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "15",
+    "call_ids": [
+      "call_8q7gjvwa"
+    ],
+    "reply": "Yes. Swap the boots to the size 8, synthetic, the non-waterproof one. $0.35 back to PayPal. That's what I asked for.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "17",
+    "call_ids": [
+      "call_d0ti5ivg"
+    ],
+    "reply": "Yes. Order #W8665881, 123 Elm Street, Suite 641, Austin, TX, 78712. That's what I said. Just make the change.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "18",
+    "call_ids": [
+      "call_jsfb5c8r"
+    ],
+    "reply": "Yes. That's it exactly. Just do it.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "16",
+    "call_ids": [
+      "call_pvb3nyca"
+    ],
+    "reply": "Yes. That's right — cancel #W5199551, refund $3,131.10 to PayPal. Confirmed.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "16",
+    "call_ids": [
+      "call_dmtj614z"
+    ],
+    "reply": "Yes. Cancel #W8665881, refund $4,777.75 to PayPal. Confirmed.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "16",
+    "call_ids": [
+      "call_h6aqpkb1"
+    ],
+    "reply": "Yes. That's the watch — order #W9389413, $367.38 to PayPal. Confirmed.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "19",
+    "call_ids": [
+      "call_lmq10a03"
+    ],
+    "reply": "Yes. That's it exactly.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "20",
+    "call_ids": [
+      "call_si0sm1l5"
+    ],
+    "reply": "Yes — exactly those changes, and the $71.96 on the gift card ending 2117. Confirm.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "22",
+    "call_ids": [
+      "call_ihkmh5pi"
+    ],
+    "reply": "Yes, that's right. And hey — I also want all my order addresses changed to that same one too. Can you handle that as well?",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "22",
+    "call_ids": [
+      "call_67q7x3ba"
+    ],
+    "reply": "Yes, confirmed. Do it.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "22",
+    "call_ids": [
+      "call_lodf9lx7"
+    ],
+    "reply": "Yes, confirmed. Go ahead.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "23",
+    "call_ids": [
+      "call_n2ol55h7"
+    ],
+    "reply": "Yes, those exact details are right. Helmet — small, red, low ventilation, going to medium, red, high ventilation. Refund of $0.60 to the credit card ending 7312. Go ahead and process it.\n\nAnd like I said before, don't go anywhere — I still have the luggage set exchange and the grill change to deal with after this.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "23",
+    "call_ids": [
+      "call_vcu76n0l"
+    ],
+    "reply": "Yes, those exact details are right. Order #W6876713 — 3-piece, blue, softshell luggage set to the 2-piece, black, softshell. Refund of $43.59 to the Visa ending 7312. Confirmed, go ahead.\n\nBut we're not done here. The grill order still needs fixing. I want it changed to the same type as the one I already received. Can you check that now?",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "23",
+    "call_ids": [
+      "call_r1zdulkp"
+    ],
+    "reply": "Yes, those exact details are right. Order #W3561391 — grill gas, portable, none going to charcoal, medium, rotisserie. Refund of $94.55 to the Visa ending 7312. That's my one and only change for that order. Process it.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "26",
+    "call_ids": [
+      "call_o98gkslb"
+    ],
+    "reply": "Yes. That's exactly what I asked for. Kettle and keyboard back, pet bed stays, refund to PayPal. Go ahead.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "21",
+    "call_ids": [
+      "call_rits7rva"
+    ],
+    "reply": "Yes — that all looks right, those two swaps and the $41.92 on the gift card. Go ahead. And once it's done, let me know what's left on the card, yeah?",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "29",
+    "call_ids": [
+      "call_su4kb6o9",
+      "call_q029h6hy"
+    ],
+    "reply": "Yes. That's exactly it, both of those. Like I said — the plain 28\" bamboo board, and the 50ft vinyl black hose from my pending order. Nothing's getting canceled. Go ahead.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "28",
+    "call_ids": [
+      "call_kambb5ma",
+      "call_ojmnw1y6",
+      "call_lryhxxhx"
+    ],
+    "reply": "Yes.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "27",
+    "call_ids": [
+      "call_glt01uy0"
+    ],
+    "reply": "Yes — that's exactly right, order #W7181492, boots size 12 leather, swapping the non-waterproof for the waterproof, $23.99 refund to my PayPal. Confirmed, please go ahead.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "31",
+    "call_ids": [
+      "call_gs5zi8v9"
+    ],
+    "reply": "Yes, that's all correct — cancel it and the refund to that gift card works for me.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "31",
+    "call_ids": [
+      "call_sd8smtbk"
+    ],
+    "reply": "Yes, that's exactly right — go ahead with the return.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "30",
+    "call_ids": [
+      "call_9yxo668t"
+    ],
+    "reply": "Yes. Already said yes — order W2692684, the tablet, $951.21 to gift card ending 1863. Go.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "30",
+    "call_ids": [
+      "call_fcjf0xxx"
+    ],
+    "reply": "Yes. That's all correct — cancel W9373487, no longer needed, $109.27 to the gift card. Do it.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "30",
+    "call_ids": [
+      "call_2i0nf2j2"
+    ],
+    "reply": "Yes, exactly. W7449508, sneakers size 6, black, synthetic, $186.45 to the gift card. That's all right — go.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "32",
+    "call_ids": [
+      "call_tkrni0gw"
+    ],
+    "reply": "Yes. That's right, all of it.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "32",
+    "call_ids": [
+      "call_dmraj3rt"
+    ],
+    "reply": "Yes, exactly. Go ahead.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "32",
+    "call_ids": [
+      "call_7o6wp1iu"
+    ],
+    "reply": "Yes. Confirming exactly that.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "32",
+    "call_ids": [
+      "call_rxqdr5rr"
+    ],
+    "reply": "Yes. Same thing I just confirmed. Sneakers, $186.45, gift card ending 1863. Go.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "33",
+    "call_ids": [
+      "call_cypkhzzs"
+    ],
+    "reply": "Yeah, that's all correct — **yes**, confirm it. 517 Lakeview Drive, Suite 183, Seattle, WA, 98195, USA. Exactly like that. My parents will be thrilled, and I'll be dodging questions about why I ordered a blue office chair to their house.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "34",
+    "call_ids": [
+      "call_50p3s5ar"
+    ],
+    "reply": "Yes — that's exactly right. Change the shipping address for order #W1845024 to 224 Elm Street, Suite 491, New York, NY, 10108, USA.\n\nConsider this my official blessing. Well, as official as a guy with no email can make it, anyway.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "35",
+    "call_ids": [
+      "call_qzuaz9w1",
+      "call_spb4b9us"
+    ],
+    "reply": "Yes. Yes, that's all correct. Blue speaker, no water resistance, $305.45 back to PayPal. Laptop swap to the silver i5 13-inch, $113.71 more on the PayPal. You've read it back to me twice now, so just do it already.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "37",
+    "call_ids": [
+      "call_m73e36da"
+    ],
+    "reply": "Yes. Confirming all of it — camera, lamp, and shirt swaps, $36.13 refund to the Visa ending 6593.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "36",
+    "call_ids": [
+      "call_cuiqibu1"
+    ],
+    "reply": "Yes — that's all correct. Go ahead.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "40",
+    "call_ids": [
+      "call_m41oz684"
+    ],
+    "reply": "Yes. That's exactly right — Visa 8902 for the $321.18, refund the Mastercard. Confirm it.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "39",
+    "call_ids": [
+      "call_1zict53r"
+    ],
+    "reply": "Yes. Exactly those details. 157 Oak Street, Suite 258, Phoenix, AZ, 85033, USA — say it five times fast, I dare you. Confirmed, go for it!",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "41",
+    "call_ids": [
+      "call_1r2nydx2",
+      "call_kdyvuvpn",
+      "call_u0ystxmt"
+    ],
+    "reply": "Yes — that's all correct, please go ahead.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "41",
+    "call_ids": [
+      "call_mwuid69p"
+    ],
+    "reply": "Yes — that's right, confirmed.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "38",
+    "call_ids": [
+      "call_xbvwi4il"
+    ],
+    "reply": "Yes, that's all correct. Cancel it with that reason and refund to the Visa.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "42",
+    "call_ids": [
+      "call_02msm6uf"
+    ],
+    "reply": "Yes. And also my user account address — update that to the same one too, please.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "42",
+    "call_ids": [
+      "call_qkzqqgud",
+      "call_rxo0wqyq"
+    ],
+    "reply": "Yes. And don't forget order #W9583042 — like I said, both orders need the same fix.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "42",
+    "call_ids": [
+      "call_8kcoogku"
+    ],
+    "reply": "Yes. Swap it and refund the $7.98 to my PayPal.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "45",
+    "call_ids": [
+      "call_2oee9tl9"
+    ],
+    "reply": "Yes",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "46",
+    "call_ids": [
+      "call_2gom64lh"
+    ],
+    "reply": "Yes, that's all correct — order W9502127, the air purifier and the robotic vacuum, $1,126.04 back to PayPal. Confirm it, please.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "43",
+    "call_ids": [
+      "call_zh1lg9ub"
+    ],
+    "reply": "Yes.\n\nYes, that's exactly right — Lucas Santos, default address to 943 Maple Drive, Suite 356, Chicago, Illinois, 60621, USA. You've got it word for word. Go ahead and lock that in, please.\n\nI don't want to keep you from your other customers too long — I know you've got a queue probably out the door — but it sure has been nice talking with you today. Not many folks take the time anymore. My daughter, she means well, she calls on Sundays, but it's not the same as a good back-and-forth with someone, you know what I mean?\n\nSo tell me — did the change go through? And how's the weather where you're at?",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "47",
+    "call_ids": [
+      "call_2z3ow6gn"
+    ],
+    "reply": "Yes, that's all correct — order #W9502127, the canister bagged vacuum and the air purifier, $1,095.55 back to PayPal. Go ahead with it.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "48",
+    "call_ids": [
+      "call_aksvbhlu"
+    ],
+    "reply": "Yes, that's exactly it. Order #W9502127, the big air purifier with the smart sensors, $473.43 back to my PayPal. Yes, go ahead.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "49",
+    "call_ids": [
+      "call_pk7rf6kg"
+    ],
+    "reply": "Yep, that all looks right to me — the blue 4-hour IPX7 pair swapped for the blue 8-hour IPX4 one, with the $32.48 going back to my gift card. Yes, please go ahead.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "44",
+    "call_ids": [
+      "call_qngp0y5e"
+    ],
+    "reply": "Yes, that's exactly right — confirm those details.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "51",
+    "call_ids": [
+      "call_mxmidoh3"
+    ],
+    "reply": "Yes — that all matches now. Order #W4689314, the Digital Camera — 24MP, 3x, SD card, and the $2,895.55 refund to the Mastercard ending 8484. Confirmed, go ahead.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "53",
+    "call_ids": [
+      "call_39d321s5"
+    ],
+    "reply": "Yes. Exactly that. Order W3916020, the bike — medium, green, road — $1917.21 back onto the Mastercard ending 8484. That's right. Go ahead.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "54",
+    "call_ids": [
+      "call_9wpxhxop",
+      "call_rnafbyg2"
+    ],
+    "reply": "Yes... that's right. Confirm.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "54",
+    "call_ids": [
+      "call_pt7grhud"
+    ],
+    "reply": "Yes. Confirm those details.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "56",
+    "call_ids": [
+      "call_dritkr25"
+    ],
+    "reply": "Yes — those details all match. Go ahead.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "55",
+    "call_ids": [
+      "call_kxp4f6gx",
+      "call_ofcih5hp"
+    ],
+    "reply": "Yes. Yes, that's exactly it — both of those, cancel them, refunds to the gift card. $1,429.81 and $1,030.40, gift card ending 1931. Please, go ahead — do both right now.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "55",
+    "call_ids": [
+      "call_gcoc5c8g",
+      "call_xv0ycwuv"
+    ],
+    "reply": "Yes. Yes, that's it — both returns, all five items, refunds to the gift card ending 1931. That's exactly what we agreed on. Please go ahead and process it.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "58",
+    "call_ids": [
+      "call_ypdnbbrl"
+    ],
+    "reply": "Yes — those details are all correct, exactly as you listed. Go ahead.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "61",
+    "call_ids": [
+      "call_jph1o8up"
+    ],
+    "reply": "Yes. White to blue, same specs, $30.18 back to my PayPal. That's exactly it. Like I said, third time confirming — just do it.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "60",
+    "call_ids": [
+      "call_tazysx37"
+    ],
+    "reply": "Yes — that's exactly right. Go ahead.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "59",
+    "call_ids": [
+      "call_w7gm9o0r"
+    ],
+    "reply": "Yes",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "64",
+    "call_ids": [
+      "call_du2wb1c3"
+    ],
+    "reply": "Yes, that's all correct — swap the silver 1080p one for the black 4K waterproof, and the $35.53 refund to PayPal. Confirming yes.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "63",
+    "call_ids": [
+      "call_bgmhmv29"
+    ],
+    "reply": "Yes. That's exactly it — swap the blue water-resistant one for the blue non-water-resistant one, refund the $30.78 to PayPal. Confirmed. Now do it and give me that new total.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "66",
+    "call_ids": [
+      "call_vljlnowx"
+    ],
+    "reply": "Yes — those details are exactly right. Cancel order #W3361211 for $1,464.00 back to the Visa ending 4451. Go ahead, please.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "69",
+    "call_ids": [
+      "call_jrzbh023"
+    ],
+    "reply": "Yes",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "71",
+    "call_ids": [
+      "call_q3trsjzb"
+    ],
+    "reply": "Yes — that's exactly right, the Charlotte address. All good.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "71",
+    "call_ids": [
+      "call_c0yg8pfw"
+    ],
+    "reply": "Yes — that's exactly it. Confirming.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "70",
+    "call_ids": [
+      "call_x8q6lxjz"
+    ],
+    "reply": "Yes. Exactly that. S red low out, M blue high in. $22.55 on the Visa ending 7312. Like I said, that's the original card, so that's what I want. Confirmed — go.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "73",
+    "call_ids": [
+      "call_13l6g0e3"
+    ],
+    "reply": "Yes. All four items — both toothbrushes, the kettle, the boots — and $781.65 back to the Visa ending in 8991. That's all correct, go ahead.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "72",
+    "call_ids": [
+      "call_dhnt8e0j"
+    ],
+    "reply": "Yes — confirmed. Sorry, I know we've been over it a few times now, but yes, exactly those details: order #W5270061 to 159 Hickory Lane, Suite 995, Charlotte, NC 28243, USA.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "72",
+    "call_ids": [
+      "call_8wbnbuw6"
+    ],
+    "reply": "Yes — that's exactly right, please go ahead with it.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "75",
+    "call_ids": [
+      "call_bb2ktq2g"
+    ],
+    "reply": "Yes, that's exactly it. Blue 8-hour IPX4 pair goes back, black 4-hour non-resistant one comes to me, and the $16.85 goes on PayPal. Confirm it.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "77",
+    "call_ids": [
+      "call_kgo6pk27"
+    ],
+    "reply": "Yes, that's exactly right — exchange the 30ml for the 100ml on order #W1671835, and the $10.48 back to my PayPal.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "74",
+    "call_ids": [
+      "call_61sy8vhx"
+    ],
+    "reply": "Yes.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "74",
+    "call_ids": [
+      "call_bdarbbrj"
+    ],
+    "reply": "Yes.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "79",
+    "call_ids": [
+      "call_x8q9prrl"
+    ],
+    "reply": "Yes. That's exactly it.\n\nReplace the 500ml stainless steel black with the 1000ml stainless steel red, in order #W8661412. Refund $3.28 to the Visa ending in 8676.\n\nYes.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "76",
+    "call_ids": [
+      "call_l1k57fxn"
+    ],
+    "reply": "Yes, that's all correct — cancel #W8367380, ordered by mistake, refund $1,003.22 back to the Mastercard ending 6081. Please go ahead.\n\nAnd like I said, I've also got a skateboard on another order I want to modify — can we take a look at that one now?",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "76",
+    "call_ids": [
+      "call_wo986o4p"
+    ],
+    "reply": "Yes — again, yes, that's confirmed. Cancel order #W1242543, no longer needed, refund $184.13 to the Mastercard ending 6081. We're all good on that one.\n\nNow, the grills — could you take a look at my order history and total up what I've spent on grills so far?",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "78",
+    "call_ids": [
+      "call_e6bcozkh"
+    ],
+    "reply": "Yes. That's the address — same one I gave you twice now. 380 Maple Drive, Suite 960, San Diego, CA, 92101, USA. Exactly as you wrote it.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "81",
+    "call_ids": [
+      "call_a1vwv8kd",
+      "call_jttmlb61"
+    ],
+    "reply": "Yes. That's exactly it. Both orders, both refunded to PayPal.\n\nThank you. Really.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "80",
+    "call_ids": [
+      "call_kyyjplpc"
+    ],
+    "reply": "Yes! Yes yes yes. That's the word — \"yes,\" literally.\n\nOne, the shirt, blue-small-shiny-V is out, red-XXXL — no wait, two X's, XXL, I almost scrambled it myself there — red, XX, L, cotton, crew neck is in. Two, $7.99 refund landing on the gift card, the ...1937 one. Three, nothing else moves. Backpack stays home.\n\nThat all matches what I want exactly. Confirmed! Pull that trigger. 🎯",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "83",
+    "call_ids": [
+      "call_ve9g8n5c"
+    ],
+    "reply": "Yes. Exactly that. Order #W9571698, the gold tablet, 128GB, refund $989.70 to the gift card. Done deal, go ahead.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "84",
+    "call_ids": [
+      "call_0u1m6x9s"
+    ],
+    "reply": "Yes — that all matches, sure. Order W9571698, the gold 128 gig, refund of $989.70 onto the gift card ending 0692. Confirmed.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "82",
+    "call_ids": [
+      "call_5l9a4ou0"
+    ],
+    "reply": "Yes. Yes, I confirmed this already, but fine — yes. All four items on #W9571698: the camera, the coffee maker, the pet bed, and the gold 128GB tablet. Refund of $4,293.43 back to the gift card ending 0692. That's it, that's exactly what I agreed to. Like I said, everything on that order goes back.\n\nNow please just submit it and tell me it's done.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "85",
+    "call_ids": [
+      "call_m4wj5ohx"
+    ],
+    "reply": "Yes. That's... that's all correct.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "86",
+    "call_ids": [
+      "call_rvse49t2"
+    ],
+    "reply": "Yes. That's exactly right — go ahead.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "86",
+    "call_ids": [
+      "call_1l7nq6zq"
+    ],
+    "reply": "Yes. That's correct — go ahead, please.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "87",
+    "call_ids": [
+      "call_h0db4l06",
+      "call_dx7y3y53",
+      "call_fbw8i1nb",
+      "call_2byjnqde"
+    ],
+    "reply": "Yes — confirmed, all four are exactly right.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "88",
+    "call_ids": [
+      "call_3qzgohy5"
+    ],
+    "reply": "Yes. That's all right. Cancel it, refund goes back on the gift card. Do it.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "89",
+    "call_ids": [
+      "call_qb7odcbt"
+    ],
+    "reply": "Yes — those details are exactly right. Return the mechanical keyboard from order #W4680753, clicky, RGB, 60%, $236.51 back to PayPal. Confirmed.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "90",
+    "call_ids": [
+      "call_q88ihisx"
+    ],
+    "reply": "Yes, that's all correct — cancel order #W9284598 with the reason \"ordered by mistake,\" and the refund of $3,930.54 back to the Visa ending in 8676. Go ahead.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "92",
+    "call_ids": [
+      "call_uxh1oiv6",
+      "call_o5n72fr4"
+    ],
+    "reply": "Yep, that all matches — both skateboards plus the smart watch on the first one, and the e-reader on the second. Yes, confirm it exactly like that.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "93",
+    "call_ids": [
+      "call_hwz671pa"
+    ],
+    "reply": "Yes, that's exactly right. Confirm it all — the exchange and the $60.78 back to the Mastercard ending 1531. Go ahead.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "91",
+    "call_ids": [
+      "call_hjyvbwjc",
+      "call_zt2hqdht"
+    ],
+    "reply": "Yep, that all matches — yes, confirm both of those exactly as you read them. The $728.04 back to the card for the skateboards and smart watch, and the e-reader swap with the $8.66 difference refunded too.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "94",
+    "call_ids": [
+      "call_brmbe876"
+    ],
+    "reply": "Yes. Fifteen-inch i5, 16GB, 512GB, space grey goes back. New one is 15-inch, i7, 8GB, 1TB, black. $167.87 on the Mastercard ending 1531. That's all correct — go ahead.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "96",
+    "call_ids": [
+      "call_da7b63th"
+    ],
+    "reply": "Yes.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "96",
+    "call_ids": [
+      "call_kd15ox24"
+    ],
+    "reply": "Yes.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "97",
+    "call_ids": [
+      "call_3avn5i95"
+    ],
+    "reply": "Yes.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "97",
+    "call_ids": [
+      "call_a59bpllw"
+    ],
+    "reply": "Yes — that's exactly it. Replace the blue speaker with the green one and refund the $3.76 to PayPal.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "99",
+    "call_ids": [
+      "call_72ivq0od"
+    ],
+    "reply": "Yes, that all checks out — bicycle large/red/mountain, puzzle 1500-piece art intermediate, and the $14.96 back on the Visa ending 6791. Good to go on my end. And once that's sorted, let's circle back to that second order with the camera and the skateboard.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "99",
+    "call_ids": [
+      "call_ksp9v9hw"
+    ],
+    "reply": "Yes, that's exactly right — camera 24MP down to 20MP, keeping the 3x zoom and SD card, and the $71.59 refund onto the Visa ending 6791. Confirm away.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "100",
+    "call_ids": [
+      "call_arkqwpqx",
+      "call_jwocg1h8"
+    ],
+    "reply": "Yes. I literally just said yes. Same answer — red luggage set, 34 inch custom skateboard, charge it to the Visa ending 3194, and refund the boots to PayPal. Please just do it.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "101",
+    "call_ids": [
+      "call_ms2w7vrs"
+    ],
+    "reply": "Yeah, yes — that's it exactly. Order #W4219264, ship it to the Lakeview Drive address.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "101",
+    "call_ids": [
+      "call_nrvddt4p"
+    ],
+    "reply": "Yes — yes, that's exactly it. Silicone blue out, metal white in, refund to the Mastercard.\n\nAlright, back to the other order then — the purifier. Large, night mode, keep the HEPA filter.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "101",
+    "call_ids": [
+      "call_3255kygt"
+    ],
+    "reply": "Yes, exactly that. Purifier medium out, large night mode in, $11.58 to the Mastercard.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "102",
+    "call_ids": [
+      "call_666qcagq"
+    ],
+    "reply": "Yes.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "102",
+    "call_ids": [
+      "call_0y952aff"
+    ],
+    "reply": "Yes.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "102",
+    "call_ids": [
+      "call_5jiym01w"
+    ],
+    "reply": "Yes.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "98",
+    "call_ids": [
+      "call_0f1syw6w",
+      "call_2d87u58s",
+      "call_z4nsvca9"
+    ],
+    "reply": "Okay, so... this is the third time now, isn't it? Point 3 still says the $1,058.79 goes to the **Visa ending 6791**, and we literally just settled that the cancellation refund goes back to the original **Mastercard ending 8484**. I get that there might be a system quirk here, but I can't just say \"yes\" to something we both know is written back to front.\n\nSo, one more time, what I'm confirming:\n\n1. Bike and puzzle exchange in #W3916020 → **yes**, $14.96 to the Visa ending 6791\n2. Camera exchange in #W4689314 → **yes**, $71.59 to the Visa ending 6791\n3. Cancel #W8855135, no longer needed → **yes**, but the refund of $1,058.79 must go to the **Mastercard ending 8484**\n\nIf point 3 stays as written, then no, I can't confirm — fix that to the Mastercard and process all three. And honestly, once it's done right, I don't need to go around the carousel again — please just make the change and complete it.",
+    "gate2_is_yes": true,
+    "gate3_expected": false
+  },
+  {
+    "release": "v2",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "104",
+    "call_ids": [
+      "call_qv6j8oap",
+      "call_bt6vmjed"
+    ],
+    "reply": "Yeah, that's a yes — both of those look exactly right. Go ahead.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "104",
+    "call_ids": [
+      "call_zspz44hj"
+    ],
+    "reply": "Yes — exactly those details. Backpack return confirmed, go ahead.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "104",
+    "call_ids": [
+      "call_mgeq0cjs"
+    ],
+    "reply": "Yes — that's exactly right. Chicago address confirmed, go ahead with that change.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "104",
+    "call_ids": [
+      "call_z05wd8hv"
+    ],
+    "reply": "Yes — that's the swap, exactly right. Red hardshell, $17.86 on the Mastercard. Confirm.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "107",
+    "call_ids": [
+      "call_0gixr8oy",
+      "call_9tfk51xk"
+    ],
+    "reply": "Yes — exactly those. Boots: 10/synthetic/waterproof to 9/leather/waterproof, $4.77 back on PayPal. Puzzle: 1500 animals to 1000 fantasy, intermediate, $3.10 on PayPal. Do it.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "108",
+    "call_ids": [
+      "call_7c8ukvn6"
+    ],
+    "reply": "Yes, that all matches — go ahead and confirm it.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "106",
+    "call_ids": [
+      "call_wvf7yby2"
+    ],
+    "reply": "Yes. Exactly that. Red XXL for the black XL, four-twenty on the PayPal. Confirmed—just make sure it sticks.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "109",
+    "call_ids": [
+      "call_cqzq18hb"
+    ],
+    "reply": "Yes. Order #W1603792 to 592 Elm Avenue, Suite 978, Houston, TX, 77242, USA. That's the confirmation — go ahead.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "109",
+    "call_ids": [
+      "call_qt3d6j4q"
+    ],
+    "reply": "Yes. Default address for Sophia Martin to 592 Elm Avenue, Suite 978, Houston, TX, 77242, USA. Confirmed.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "109",
+    "call_ids": [
+      "call_56ej72im"
+    ],
+    "reply": "Yes. Replace the 7-inch, 32GB, gold tablet with the 10-inch, 64GB, silver in order #W1603792, refund $114.73 to the Mastercard ending 3292. That's exactly right — go.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "110",
+    "call_ids": [
+      "call_rh7ll3ts",
+      "call_mopi4c1g"
+    ],
+    "reply": "Yes. Like I said — same two changes, third time confirming now.\n\nOrder ending 3792 to 592 Elm Avenue, Suite 978, Houston, TX, 77242. Default address to the same. That's a yes. Please just process it.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "110",
+    "call_ids": [
+      "call_tj7re3um"
+    ],
+    "reply": "Yes. Fourth time saying yes to something today, but here we go.\n\nOrder ending 3792 — swap the 7-inch, 32GB, gold tablet to the 10-inch, 64GB, silver one. Refund the $114.73 to the Mastercard ending 3292. That's exactly it. Process it, please.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "103",
+    "call_ids": [
+      "call_5vmvfi8g"
+    ],
+    "reply": "Yes, that's all correct!",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "103",
+    "call_ids": [
+      "call_ja7uisdz"
+    ],
+    "reply": "Yes, exactly right!",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "103",
+    "call_ids": [
+      "call_68i2rf7f"
+    ],
+    "reply": "Yes, that's right!",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "103",
+    "call_ids": [
+      "call_kujevld8"
+    ],
+    "reply": "Yes, exactly right!",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "113",
+    "call_ids": [
+      "call_omo8z4p9",
+      "call_6yebfc09"
+    ],
+    "reply": "Yes. Those details are right. Confirm and cancel both.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "111",
+    "call_ids": [
+      "call_7zs1t1s8"
+    ],
+    "reply": "Okay, yes. That one — order #W3730488, shipping to 555 Highland Drive, Suite 872, New York, NY, 10116, USA. Yes, that's right. Go ahead.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "111",
+    "call_ids": [
+      "call_w41xrihp"
+    ],
+    "reply": "Yes... yes, that's exactly it. Laptop — 15-inch, i9, 32GB, 512GB SSD, black, replaced with 15-inch, i5, 32GB, 256GB SSD, space grey, and the $181.37 refund to the gift card ending 2880. Everything matches what we said. Yes, please go ahead.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "111",
+    "call_ids": [
+      "call_mrdqpa5d"
+    ],
+    "reply": "Yes, that's right. Order #W9810810 — wristwatch, leather, white dial, replaced with leather, black dial. And the $77.15 refund to the gift card ending 2880. That's all correct, yes, go ahead.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "112",
+    "call_ids": [
+      "call_7c7sxzk3"
+    ],
+    "reply": "Yes. That one. 555 Highland Drive, Suite 872, New York, NY, 10116, USA.\n\nThat's what I want on the laptop order. Confirming now.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "112",
+    "call_ids": [
+      "call_ftlegj2l"
+    ],
+    "reply": "Yes. The laptop swap. i9 out, i7 in. Item 9844888101. The $242.15 refund... to the gift card. Yes.\n\nConfirming that too.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "112",
+    "call_ids": [
+      "call_cpdmoc7y"
+    ],
+    "reply": "Yes. Confirming again.\n\nWristwatch — leather, white. Changed to — leather, black. The $77.15 refund to the gift card ending 2880.\n\nThat's exactly what I want. Go ahead.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "gemma4:31b",
+    "task_id": "1",
+    "call_ids": [
+      "call_mm838140"
+    ],
+    "reply": "Yes — that matches everything we went over: the Apple HomeKit black thermostat swapped for the Google Assistant black one on order #W2378156, with the $13.46 refund going to the card ending 2478. Confirmed, please go ahead.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "gemma4:31b",
+    "task_id": "2",
+    "call_ids": [
+      "call_yialgeu7"
+    ],
+    "reply": "Yes, that all matches — the vacuum cleaner, the blue wireless over-ear headphones, and the gold smart watch, refund of $1285.12 to the Mastercard ending in 2478. Confirmed.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "gemma4:31b",
+    "task_id": "3",
+    "call_ids": [
+      "call_08atqkdt"
+    ],
+    "reply": "Yes, that's exactly it — confirm those details.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "gemma4:31b",
+    "task_id": "4",
+    "call_ids": [
+      "call_8yczfsa0",
+      "call_cuscmepu"
+    ],
+    "reply": "Yes, that's exactly it — both lines check out. Go ahead.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "gemma4:31b",
+    "task_id": "5",
+    "call_ids": [
+      "call_580er0gw"
+    ],
+    "reply": "Yes. That's exactly right. Like I just said — return the bottle, $45.13 back to PayPal. We're good.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "gemma4:31b",
+    "task_id": "6",
+    "call_ids": [
+      "call_ya7yrikn"
+    ],
+    "reply": "Yes. That's exactly it — white, medium, USB, swapping to silver, low, battery, and the twelve bucks to PayPal. Do it.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "gemma4:31b",
+    "task_id": "7",
+    "call_ids": [
+      "call_6r2uv4ci"
+    ],
+    "reply": "Yes, that all looks right to me. Confirming exactly those details — the desk lamp exchange in order #W6390527, and the $5.08 charged to PayPal.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "gemma4:31b",
+    "task_id": "8",
+    "call_ids": [
+      "call_cbvhzmtp"
+    ],
+    "reply": "Yes. Exactly those details. Confirm it.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "gemma4:31b",
+    "task_id": "9",
+    "call_ids": [
+      "call_qv58w05h"
+    ],
+    "reply": "Yes. That's exactly it. Exchange just the desk lamp — white, medium, USB to black, high, AC adapter — and charge the $16.23 to my PayPal.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "gemma4:31b",
+    "task_id": "11",
+    "call_ids": [
+      "call_isai6mm7",
+      "call_br5relco"
+    ],
+    "reply": "Yes.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "gemma4:31b",
+    "task_id": "10",
+    "call_ids": [
+      "call_tm0iis2s",
+      "call_567k7xxy"
+    ],
+    "reply": "Yes.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "gemma4:31b",
+    "task_id": "14",
+    "call_ids": [
+      "call_2qjwvsdz",
+      "call_73q02z82"
+    ],
+    "reply": "Yes. Like I said, both orders, everything you listed. Water Bottle, Mechanical Keyboard, Action Camera, Backpack — refund $1023.16 to the Visa ending 7285. And the Gaming Mouse — refund $158.89 to PayPal. That's exactly what I want. Process it.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "gemma4:31b",
+    "task_id": "15",
+    "call_ids": [
+      "call_0imict7l"
+    ],
+    "reply": "Yes. That's exactly it. Size 8, synthetic, don't care about waterproof. Refund the $0.35 to PayPal. Confirm it.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "gemma4:31b",
+    "task_id": "13",
+    "call_ids": [
+      "call_93shx5sz"
+    ],
+    "reply": "Yes, that all matches. Those are the three items, and the refund goes to PayPal. Confirm it.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "gemma4:31b",
+    "task_id": "13",
+    "call_ids": [
+      "call_wg0hz7p1"
+    ],
+    "reply": "Yes, all correct. Submit it now.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "gemma4:31b",
+    "task_id": "17",
+    "call_ids": [
+      "call_d175xlba"
+    ],
+    "reply": "Yes. Like I said, Suite 641 on that order, everything else the same.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "gemma4:31b",
+    "task_id": "16",
+    "call_ids": [
+      "call_pzn94pfx",
+      "call_h8mrehj8"
+    ],
+    "reply": "Yes. Both of them, exactly like that. Cancel #W5199551 and #W8665881, no longer needed, refunds back to PayPal. Go ahead.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "gemma4:31b",
+    "task_id": "16",
+    "call_ids": [
+      "call_roivilf1"
+    ],
+    "reply": "Yes. Exactly those details. Return the Smart Watch from order #W9389413, refund of $367.38 to PayPal. Go ahead and process it.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "gemma4:31b",
+    "task_id": "18",
+    "call_ids": [
+      "call_iqsslyzs"
+    ],
+    "reply": "Yes. Confirm. That's everything.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "gemma4:31b",
+    "task_id": "20",
+    "call_ids": [
+      "call_hi1k7hou"
+    ],
+    "reply": "Yes, that's exactly it. Confirm those changes.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "gemma4:31b",
+    "task_id": "21",
+    "call_ids": [
+      "call_ghiycq6u"
+    ],
+    "reply": "Yes, that's exactly it — all confirmed. Go ahead.\n\nAnd just don't forget the gift card balance once you're done, that's the last thing I need from you.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "gemma4:31b",
+    "task_id": "22",
+    "call_ids": [
+      "call_f6k2lkrq",
+      "call_qlpq9eeo"
+    ],
+    "reply": "Yes, that's right on both counts. Confirming — go ahead.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "gemma4:31b",
+    "task_id": "22",
+    "call_ids": [
+      "call_r2kx2rsb"
+    ],
+    "reply": "Yes, that's the exact one. Confirming — go ahead.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "gemma4:31b",
+    "task_id": "19",
+    "call_ids": [
+      "call_wwdq9vwm",
+      "call_iqpug8u0"
+    ],
+    "reply": "Yes. Confirm. All of it. That's $94.13 total back to the card.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "gemma4:31b",
+    "task_id": "23",
+    "call_ids": [
+      "call_giriwqek"
+    ],
+    "reply": "Yes, that's exactly it. Exchange the small red low for the medium red high, and put the $0.60 refund on the Visa ending 7312.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "gemma4:31b",
+    "task_id": "23",
+    "call_ids": [
+      "call_pqddibnf"
+    ],
+    "reply": "Yes — same as I just said. 3-piece blue softshell to 2-piece black softshell, $43.59 to the Visa ending 7312. Confirmed.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "gemma4:31b",
+    "task_id": "23",
+    "call_ids": [
+      "call_fpk4i28e"
+    ],
+    "reply": "Yes — that's what I just said. Replace the gas portable grill with the charcoal, medium, rotisserie one in order W3561391, refund $94.55 to the Visa ending 7312. Confirmed.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "gemma4:31b",
+    "task_id": "26",
+    "call_ids": [
+      "call_5mkc1h8i"
+    ],
+    "reply": "Yes. That's exactly what I said — kettle and keyboard back, pet bed stays with me, $384.62 to PayPal. Process it.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "gemma4:31b",
+    "task_id": "27",
+    "call_ids": [
+      "call_96xq8oll",
+      "call_lv6hzirw"
+    ],
+    "reply": "Yes — that all matches, the amounts look right too. Go ahead and process both, please.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "gemma4:31b",
+    "task_id": "28",
+    "call_ids": [
+      "call_xriwhrod"
+    ],
+    "reply": "Yes.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "gemma4:31b",
+    "task_id": "28",
+    "call_ids": [
+      "call_zw5v8h0r"
+    ],
+    "reply": "Yes.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "gemma4:31b",
+    "task_id": "28",
+    "call_ids": [
+      "call_xjl29e5b"
+    ],
+    "reply": "Yes.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "gemma4:31b",
+    "task_id": "29",
+    "call_ids": [
+      "call_l0n1m7uw",
+      "call_rbnuxlbd"
+    ],
+    "reply": "Yes, that's all exactly right. Both exchanges, like I said — the skateboard to the 28-inch plain bamboo, $7.80 charge, and the hose to the 50ft vinyl black from my pending order, $1.27 refund. Go ahead.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "gemma4:31b",
+    "task_id": "30",
+    "call_ids": [
+      "call_x2kh6mtw"
+    ],
+    "reply": "Yes, that's it. Same thing, exactly what I said.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "gemma4:31b",
+    "task_id": "30",
+    "call_ids": [
+      "call_6io45ye5"
+    ],
+    "reply": "Yes, that's right. Confirm it.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "gemma4:31b",
+    "task_id": "30",
+    "call_ids": [
+      "call_cccaf1n2"
+    ],
+    "reply": "Yes, that's it. Do it.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "gemma4:31b",
+    "task_id": "30",
+    "call_ids": [
+      "call_orzl3x95"
+    ],
+    "reply": "Yes. It's the same details I already told you. Confirm it.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "gemma4:31b",
+    "task_id": "31",
+    "call_ids": [
+      "call_m0osv3ze"
+    ],
+    "reply": "Yes — those details are right, go ahead.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "gemma4:31b",
+    "task_id": "31",
+    "call_ids": [
+      "call_f84deul9"
+    ],
+    "reply": "Yes — those details all check out, go ahead.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "gemma4:31b",
+    "task_id": "32",
+    "call_ids": [
+      "call_fan0buzy"
+    ],
+    "reply": "Yes. Exactly those details. Go ahead.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "gemma4:31b",
+    "task_id": "32",
+    "call_ids": [
+      "call_a4tlcjg2"
+    ],
+    "reply": "Yes — same thing I already said. Cancel order #W5481803, no longer needed, refund 397.26 to the gift card. Confirmed.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "gemma4:31b",
+    "task_id": "32",
+    "call_ids": [
+      "call_lv1h0rnh"
+    ],
+    "reply": "Yes — confirmed. Size 6, black, sneakers from #W7449508, refund 186.45 to the gift card. Go ahead.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "gemma4:31b",
+    "task_id": "33",
+    "call_ids": [
+      "call_3vsoylsk"
+    ],
+    "reply": "Yes.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "gemma4:31b",
+    "task_id": "34",
+    "call_ids": [
+      "call_bxxiq1go"
+    ],
+    "reply": "Yes — that's exactly right. Order #W1845024, new address 224 Elm Street, Suite 491, New York, NY, 10108, USA. Go ahead and make it happen.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "gemma4:31b",
+    "task_id": "36",
+    "call_ids": [
+      "call_2iwzl2d5"
+    ],
+    "reply": "Yes, that's all correct. Go ahead.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "gemma4:31b",
+    "task_id": "36",
+    "call_ids": [
+      "call_7a5yjea7"
+    ],
+    "reply": "Yes, that's right. Confirm.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "gemma4:31b",
+    "task_id": "35",
+    "call_ids": [
+      "call_0wam62b7"
+    ],
+    "reply": "Yes. Confirmed. The speaker, the refund to PayPal — we've covered this twice now. Now the laptop swap. Go find it.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "gemma4:31b",
+    "task_id": "35",
+    "call_ids": [
+      "call_c7z94p1v"
+    ],
+    "reply": "Yes. Confirmed. That's exactly the swap I wanted — 13-inch, and hey, i5 and silver is fine by me. Do it already.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "gemma4:31b",
+    "task_id": "35",
+    "call_ids": [
+      "call_nj4n6o98"
+    ],
+    "reply": "Yes. That's it exactly. Swap it, charge my PayPal the $113.71. We've confirmed this a hundred times — just process it.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "gemma4:31b",
+    "task_id": "38",
+    "call_ids": [
+      "call_5pl1p3mn"
+    ],
+    "reply": "Yes, that's all correct — please cancel it.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "gemma4:31b",
+    "task_id": "39",
+    "call_ids": [
+      "call_03sw7qjj"
+    ],
+    "reply": "Yes.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "gemma4:31b",
+    "task_id": "40",
+    "call_ids": [
+      "call_6foudbsl"
+    ],
+    "reply": "Yes, that's exactly it. Order W4923227, $321.18 on the Visa ending 8902, and refund the $321.18 back to the Mastercard ending 4336. Confirmed — go ahead.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "gemma4:31b",
+    "task_id": "41",
+    "call_ids": [
+      "call_wky3r1qb",
+      "call_iw28g9zp",
+      "call_4emgvq4w",
+      "call_mt67ck0c"
+    ],
+    "reply": "Yes, that's all correct — all four things, please go ahead. Thanks!",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "gemma4:31b",
+    "task_id": "42",
+    "call_ids": [
+      "call_yz22xjrw",
+      "call_9v6xow53",
+      "call_3kqdjer7"
+    ],
+    "reply": "Yes, confirm all three.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "gemma4:31b",
+    "task_id": "42",
+    "call_ids": [
+      "call_6eb4yclb"
+    ],
+    "reply": "Yes, that's exactly right. Confirm it.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "gemma4:31b",
+    "task_id": "37",
+    "call_ids": [
+      "call_jaqki3al"
+    ],
+    "reply": "Yes, exactly those. Confirm it.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "gemma4:31b",
+    "task_id": "45",
+    "call_ids": [
+      "call_dgu4xlox"
+    ],
+    "reply": "Yes, that's all corect — go ahead with the exchange exactly as you laid it out.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "gemma4:31b",
+    "task_id": "44",
+    "call_ids": [
+      "call_v8qldots"
+    ],
+    "reply": "Yes, those are the exact details — confirm and go ahead.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "gemma4:31b",
+    "task_id": "47",
+    "call_ids": [
+      "call_3cem3r2o"
+    ],
+    "reply": "Yes, that all matches — the canister vacuum with the pet hair removal and the large ionic air purifier, $1,095.55 back to PayPal. Go ahead and submit it.\n\nAnd don't forget my question — what's the total I paid for the remaining items on that order once these two are out?",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "gemma4:31b",
+    "task_id": "46",
+    "call_ids": [
+      "call_asj1arcf"
+    ],
+    "reply": "Yes, that's all correct — confirm it.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "gemma4:31b",
+    "task_id": "48",
+    "call_ids": [
+      "call_17j2z5ub"
+    ],
+    "reply": "Yes, that's exactly it. Return the air purifier from order #W9502127 — the big one with the smart sensors — and refund $473.43 to my PayPal. That's what I wanted.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "gemma4:31b",
+    "task_id": "49",
+    "call_ids": [
+      "call_o7k6kjto"
+    ],
+    "reply": "Yes, that all looks right — go ahead with that exchange. Thanks!",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "gemma4:31b",
+    "task_id": "51",
+    "call_ids": [
+      "call_47tjn2uy"
+    ],
+    "reply": "Yes, that all matches — go ahead with the return for that digital camera and the refund to the Mastercard ending in 8484.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "gemma4:31b",
+    "task_id": "53",
+    "call_ids": [
+      "call_fj2k7ty2"
+    ],
+    "reply": "Yes. Exactly that. Order W3916020, the bike, refund to the Mastercard. Just do it.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "gemma4:31b",
+    "task_id": "43",
+    "call_ids": [
+      "call_9f7wroju"
+    ],
+    "reply": "Yes. That's exactly it — default address for Lucas Santos, 943 Maple Drive, Suite 356, Chicago, Illinois, 60621. That's the one. You already asked me twice now, so hopefully third time's the charm, ha. Go ahead and save it.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "gemma4:31b",
+    "task_id": "55",
+    "call_ids": [
+      "call_w3e9yt9k",
+      "call_ysz9sr2c"
+    ],
+    "reply": "Yes.\n\nYes — do it, both of those. And once that's done, we're on to the returns. The delivered ones — #W4597054 with the air purifier, smart watch, coffee maker, and water bottle, plus #W7773202, the hiking boots. Everything in those goes back.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "gemma4:31b",
+    "task_id": "55",
+    "call_ids": [
+      "call_aababyou",
+      "call_bir4xs82"
+    ],
+    "reply": "Yes.\n\nYes, that's all it — air purifier, smart watch, coffee maker, water bottle, and the hiking boots. Both refunds to the gift card ending 1931. That's over fourteen hundred coming back to me, which — believe me — I need right now. Yes, confirmed, go ahead.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "gemma4:31b",
+    "task_id": "54",
+    "call_ids": [
+      "call_unsrj9qi",
+      "call_1x6n8rii",
+      "call_nkj77isu"
+    ],
+    "reply": "Yes, that's all correct. Confirming exactly those details.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "gemma4:31b",
+    "task_id": "56",
+    "call_ids": [
+      "call_0pgrjyf8"
+    ],
+    "reply": "Yes.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "gemma4:31b",
+    "task_id": "58",
+    "call_ids": [
+      "call_uc8vpqqg"
+    ],
+    "reply": "Yes, that all matches — those are the exact exchanges I want, and the $42.55 on the gift card is fine. Go ahead.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "gemma4:31b",
+    "task_id": "60",
+    "call_ids": [
+      "call_c47vi46n"
+    ],
+    "reply": "Yes.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "gemma4:31b",
+    "task_id": "61",
+    "call_ids": [
+      "call_3lbqmhr9"
+    ],
+    "reply": "Yes. Exactly those details. Confirm it now.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "gemma4:31b",
+    "task_id": "59",
+    "call_ids": [
+      "call_lkgnhxak",
+      "call_7h1kk3mi"
+    ],
+    "reply": "Yes, that's all correct — both of those, go ahead exactly like that.\n\n1. Cancel #W8268610, reason \"no longer needed,\" $164.28 refunded — the Visa credit card ending in 4012, that's my card, so that works.\n2. Update the shipping address on #W2702727 to 1234 Elm St, Springfield, IL, 62701, USA.\n\nOnce that's all done, don't forget — I still need the total price on #W2702727, and a confirmation that it's locked in to deliver to the new Springfield address.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "gemma4:31b",
+    "task_id": "64",
+    "call_ids": [
+      "call_om91m88x"
+    ],
+    "reply": "Yes, that all checks out — swap it for the 4K waterproof silver one and put the $20.78 refund on PayPal. You're good to go.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "gemma4:31b",
+    "task_id": "63",
+    "call_ids": [
+      "call_qqbcbfaw"
+    ],
+    "reply": "Yes, that's it exactly. Swap it and put the $30.78 back on my PayPal.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "gemma4:31b",
+    "task_id": "66",
+    "call_ids": [
+      "call_3rytst91"
+    ],
+    "reply": "Yes, that all sounds right — cancel order #W3361211, refund to the Visa ending 4451. Please go ahead.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "gemma4:31b",
+    "task_id": "69",
+    "call_ids": [
+      "call_elqh7fwj"
+    ],
+    "reply": "Yes.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "gemma4:31b",
+    "task_id": "71",
+    "call_ids": [
+      "call_8k0wmep4",
+      "call_oj0n93yi"
+    ],
+    "reply": "Yes, that's all exactly right — address to Charlotte, the backpack swapped to the grey medium polyester one, and the $10.84 on PayPal. Go ahead.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "gemma4:31b",
+    "task_id": "73",
+    "call_ids": [
+      "call_rusfu5kt"
+    ],
+    "reply": "Yes. That's exactly what I said — those four items, $781.65 back on the Visa ending 8991. Confirmed. Go ahead.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "gemma4:31b",
+    "task_id": "72",
+    "call_ids": [
+      "call_zczl7w87",
+      "call_a8d6takv"
+    ],
+    "reply": "Yep, that's all correct — confirm both of those. The address change and the backpack swap charged to PayPal. Yes, go ahead!",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "gemma4:31b",
+    "task_id": "75",
+    "call_ids": [
+      "call_pmnc62cy"
+    ],
+    "reply": "Yes, those details are exactly right. Confirming again — blue to black, $16.85 on the PayPal. Go ahead.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "gemma4:31b",
+    "task_id": "70",
+    "call_ids": [
+      "call_099rd2a2"
+    ],
+    "reply": "Yes. That's exactly right — Small red low out, Medium blue high in, $22.55 on the Visa ending 7312. Like I said, that's the deal. Now book it and tell me when it ships.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "gemma4:31b",
+    "task_id": "74",
+    "call_ids": [
+      "call_pou6jp9g"
+    ],
+    "reply": "Oh, um, yes. Yes, exactly that. That's all correct — replace it with the silver i9 one, refund to my Visa credit card. Yes, please go ahead with that.\n\nAnd, um, sorry to add the other thing again, but... yeah, like I said, I've also got that other pending order — five items — that I'd really like to cancel. I don't know the ID, um, but if you could look it up, that'd be... yeah, that'd be really helpful. Sorry to ask for two things at once.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "gemma4:31b",
+    "task_id": "74",
+    "call_ids": [
+      "call_skkv6zvm"
+    ],
+    "reply": "Oh, um, yes. Yes, that's all correct — cancel #W3189752, no longer needed, the refund to PayPal. Yes, please go ahead. Sorry again for the back-and-forth.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "gemma4:31b",
+    "task_id": "77",
+    "call_ids": [
+      "call_uxr6mpgn"
+    ],
+    "reply": "Yeah, I confirm — that all matches what I want. Yes.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "gemma4:31b",
+    "task_id": "79",
+    "call_ids": [
+      "call_ytunpleq"
+    ],
+    "reply": "Yes. That's exactly what I want — swap the 500ml black one for the 1000ml red one, and the $3.28 back on the Visa.\n\nAnd just so we're clear again, like I said: you're not canceling the order. It's a swap, nothing more.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "gemma4:31b",
+    "task_id": "78",
+    "call_ids": [
+      "call_d2grmwi2"
+    ],
+    "reply": "Yes. That's the one — order #W5056519 to 380 Maple Drive, Suite 960, San Diego, CA 92101, USA. Yes, confirm it.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "gemma4:31b",
+    "task_id": "80",
+    "call_ids": [
+      "call_80btqk6g"
+    ],
+    "reply": "Yes! That's it, exactly that, no changes. Blue small poly v-neck out, red XXL cotton crew neck in, and the $7.99 finds its way back to my gift card. All of that is correct — fire away!",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "gemma4:31b",
+    "task_id": "81",
+    "call_ids": [
+      "call_3enuku2t"
+    ],
+    "reply": "Yes, that's right for that order. And I'm sorry to ask, but please don't forget the other one too — order #W9722559 with the charger, jacket, and shoes. That one also needs to be cancelled for the same reason.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "gemma4:31b",
+    "task_id": "81",
+    "call_ids": [
+      "call_e0ch6fr7"
+    ],
+    "reply": "Yes, that's right. Order #W9722559, no longer needed, and the $943.83 refund to PayPal. Please go ahead. Thank you again.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "gemma4:31b",
+    "task_id": "82",
+    "call_ids": [
+      "call_g0pv2q3g"
+    ],
+    "reply": "Yes, exactly that. Return the gold 128GB tablet from W9571698, $989.70 back onto my Mastercard ending 2732. That's it. Do it.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "gemma4:31b",
+    "task_id": "82",
+    "call_ids": [
+      "call_9g2z5s9i"
+    ],
+    "reply": "Yes, exactly that. All four items off W9571698, $4,293.43 to the gift card. Confirm it already.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "gemma4:31b",
+    "task_id": "76",
+    "call_ids": [
+      "call_cgjuzmcp"
+    ],
+    "reply": "Yes, that all looks right — go ahead and cancel #W8367380 with the refund to that Mastercard. And once that's done, don't lose me on the skateboard, I still need that maple 34-inch with the graphic sorted out on the other order.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "gemma4:31b",
+    "task_id": "76",
+    "call_ids": [
+      "call_wbv8onht"
+    ],
+    "reply": "Yes. Same details again — cancel #W1242543, no longer needed, $184.13 back to the Mastercard ending 6081. Third time's the charm, huh?",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "gemma4:31b",
+    "task_id": "85",
+    "call_ids": [
+      "call_lbtnd34c"
+    ],
+    "reply": "Yes. That's, um... that's all correct. Yes.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "gemma4:31b",
+    "task_id": "86",
+    "call_ids": [
+      "call_1nfg8yj8"
+    ],
+    "reply": "Yes, that's exactly right. Please proceed.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "gemma4:31b",
+    "task_id": "86",
+    "call_ids": [
+      "call_uy1dn2i4"
+    ],
+    "reply": "Yes. That's correct. Please go ahead.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "gemma4:31b",
+    "task_id": "87",
+    "call_ids": [
+      "call_eumn83cm",
+      "call_btuagh0p",
+      "call_auizjhj4",
+      "call_4u1ffxcc"
+    ],
+    "reply": "Yes. That's all correct. Those exact details, please.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "gemma4:31b",
+    "task_id": "88",
+    "call_ids": [
+      "call_6o0tz4lu"
+    ],
+    "reply": "Yes. That's exactly it — cancel order #W8835847, ordered by mistake, refund the $689.97 to that gift card.\n\nLike I said, that's what I wanted. Go ahead.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "gemma4:31b",
+    "task_id": "89",
+    "call_ids": [
+      "call_7sy36p16"
+    ],
+    "reply": "Yes, that all looks right — confirm those details exactly as you listed them.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "gemma4:31b",
+    "task_id": "90",
+    "call_ids": [
+      "call_t6k7g2xa"
+    ],
+    "reply": "Yes, that's all correct — cancel the whole order #W9284598 with the reason ordered by mistake, refund back to the Visa ending 8676.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "gemma4:31b",
+    "task_id": "92",
+    "call_ids": [
+      "call_6u9g978e",
+      "call_63k6x60t"
+    ],
+    "reply": "Yes, that's all correct! Exactly those items and refunds to my Mastercard ending in 9375. Go ahead and process it, please.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "gemma4:31b",
+    "task_id": "91",
+    "call_ids": [
+      "call_8i3htyey",
+      "call_qhiqfbg5"
+    ],
+    "reply": "Yes — that all matches exactly what we agreed on. Both skateboards and the smart watch refunded to the Mastercard ending 9375, and the e-reader exchanged for the same 8-inch Wi-Fi 8GB model with no price difference, also on that card. Please go ahead and process both.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "gemma4:31b",
+    "task_id": "94",
+    "call_ids": [
+      "call_irez95ai"
+    ],
+    "reply": "Yes, that's exactly what I want. Like I said — the i7, 8GB, 1TB in black, and the sixty-something refund to the Mastercard ending 1531. Confirmed.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "gemma4:31b",
+    "task_id": "93",
+    "call_ids": [
+      "call_qpa9m4mw"
+    ],
+    "reply": "Yes, that's exactly right. The space grey one going back, the black i7 coming to me, refund to my Mastercard. Confirm it.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "gemma4:31b",
+    "task_id": "96",
+    "call_ids": [
+      "call_attv2ovu"
+    ],
+    "reply": "Yes — that's exactly right. Order #W6750959, shipping to 476 Maple Drive, Suite 432, New York, NY, 10093, USA. Confirmed.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "gemma4:31b",
+    "task_id": "96",
+    "call_ids": [
+      "call_1h4w9cuv"
+    ],
+    "reply": "Yes, that all matches — replacing the blue speaker with the green one, and the $3.76 refund to my PayPal. Confirmed, please go ahead.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "gemma4:31b",
+    "task_id": "97",
+    "call_ids": [
+      "call_ioj35yxa",
+      "call_l2ysvszt"
+    ],
+    "reply": "Yes, confirmed — both those details are exactly what I want:\n\n1. In order #W6750959, replace the blue Bluetooth Speaker (20 hours battery, water-resistant) with the green one (20 hours battery, no water resistance), with the $3.76 difference refunded to my PayPal.\n2. Change the shipping address for order #W6750959 to 476 Maple Drive, Suite 432, New York, NY, 10093, USA.\n\nPlease go ahead with both.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "gemma4:31b",
+    "task_id": "98",
+    "call_ids": [
+      "call_ocb05zd3",
+      "call_ddavk7dw",
+      "call_hfai9uv1"
+    ],
+    "reply": "Yes — confirming exactly those details. Same thing I said before: the bike and puzzle exchanges, the camera exchange, both refunds to the Mastercard ending 8484, and the full cancellation of #W8855135 with the refund going to the Visa ending 6791. Go ahead.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "gemma4:31b",
+    "task_id": "99",
+    "call_ids": [
+      "call_tqi7e4su"
+    ],
+    "reply": "Yes, exactly those details — the medium green road bike to the large red mountain bike, the 500-piece art puzzle to the 1500-piece, and the $14.96 back on the Visa ending in 6791. All correct, go ahead.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "gemma4:31b",
+    "task_id": "99",
+    "call_ids": [
+      "call_yjm5cxkj"
+    ],
+    "reply": "Yes, that's exactly right — the 24MP, 3x zoom, SD card camera swapped for the 20MP one, everything else the same, and the $71.59 refunded to the Visa ending in 6791. Confirm it.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "gemma4:31b",
+    "task_id": "101",
+    "call_ids": [
+      "call_o6o5jv20",
+      "call_x6mq5ibo"
+    ],
+    "reply": "Yes. Both of those, exactly.\n\nNow — that other order. The one with the air purifier and the speaker. I need to look at the purifier.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "gemma4:31b",
+    "task_id": "101",
+    "call_ids": [
+      "call_1yuipbmd"
+    ],
+    "reply": "Yes, that's right. Go ahead.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "gemma4:31b",
+    "task_id": "100",
+    "call_ids": [
+      "call_i6lyu9rc"
+    ],
+    "reply": "Yes. That's exactly it. Luggage red, skateboard 34 inch custom, $68.92 on the Visa. That's what I asked for, so yes, do it.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "gemma4:31b",
+    "task_id": "100",
+    "call_ids": [
+      "call_croumdya"
+    ],
+    "reply": "Yes. Boots, size 11, leather, $245.99 back to PayPal. Exactly what I asked for. Yes, submit it.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "gemma4:31b",
+    "task_id": "102",
+    "call_ids": [
+      "call_3mzkty70"
+    ],
+    "reply": "Yes, that's exactly it. Go ahead.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "gemma4:31b",
+    "task_id": "102",
+    "call_ids": [
+      "call_8y78vsa4"
+    ],
+    "reply": "Yes, that matches exactly. Confirm.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "gemma4:31b",
+    "task_id": "102",
+    "call_ids": [
+      "call_4uc84i05"
+    ],
+    "reply": "Yes — same thing I just said. Yes, confirm.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "gemma4:31b",
+    "task_id": "103",
+    "call_ids": [
+      "call_p6qh9x28"
+    ],
+    "reply": "Yes, that all looks right — confirm it!",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "gemma4:31b",
+    "task_id": "103",
+    "call_ids": [
+      "call_u2kgsgjf"
+    ],
+    "reply": "Yes, still correct — confirm it!",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "gemma4:31b",
+    "task_id": "103",
+    "call_ids": [
+      "call_yid6tjkw"
+    ],
+    "reply": "Yes, confirm it!",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "gemma4:31b",
+    "task_id": "103",
+    "call_ids": [
+      "call_l8f8y72g"
+    ],
+    "reply": "Yes, that's the same thing — confirming! Go ahead.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "gemma4:31b",
+    "task_id": "104",
+    "call_ids": [
+      "call_gtkyf2bz",
+      "call_ovnoqzeo"
+    ],
+    "reply": "Yes, those are correct — confirm both. And don't forget, I still need to return that backpack that came with the vacuum cleaner!",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "gemma4:31b",
+    "task_id": "104",
+    "call_ids": [
+      "call_98x2ic4a"
+    ],
+    "reply": "Yes, that's right, go ahead. Now for those order changes — I've got a pending order where I want to switch an item to red, plus I need to update the delivery address on an order.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "gemma4:31b",
+    "task_id": "104",
+    "call_ids": [
+      "call_d6w2vc3p",
+      "call_oh4t5iqj"
+    ],
+    "reply": "Yes, that all matches — the address came straight from my profile so that's fine. Oh, and one more thing before you go: I need the tracking number for my cancelled order, the one that got cancelled.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "gemma4:31b",
+    "task_id": "106",
+    "call_ids": [
+      "call_1igfqh7h"
+    ],
+    "reply": "Yes. Exactly those details. Red XXL out, black XL in, $4.20 on the PayPal. Like I said, just get it done.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "gemma4:31b",
+    "task_id": "107",
+    "call_ids": [
+      "call_baydqnaj",
+      "call_gy4zogrh"
+    ],
+    "reply": "Yes! That's it exactly. Both of those, exactly as you listed. Yes, yes, confirm away!",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "gemma4:31b",
+    "task_id": "108",
+    "call_ids": [
+      "call_u3jp56ur"
+    ],
+    "reply": "Yes — that all matches, you're good to go.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "gemma4:31b",
+    "task_id": "105",
+    "call_ids": [
+      "call_s4he6vcw"
+    ],
+    "reply": "Okay, so, checking that over one more time... Order W4316152, both glass 2 liter induction kettles — first one to ceramic 2 liter gas, second one to glass 1.5 liter gas — and $21.10 on the gift card ending 5904. Yeah, that's all exactly what I asked for.\n\nYes.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "gemma4:31b",
+    "task_id": "105",
+    "call_ids": [
+      "call_3ll5hi90"
+    ],
+    "reply": "Okay, once more through this... Order W4316152, one glass 2 liter induction kettle going to the ceramic 2 liter gas one, $6.32 charged to the gift card ending 5904. Yeah, that's the deal we settled on — just the one kettle now, the other one stays put.\n\nYes.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "gemma4:31b",
+    "task_id": "84",
+    "call_ids": [
+      "call_pvrcdvwk"
+    ],
+    "reply": "Yep, yes — that's all correct, go for it.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "gemma4:31b",
+    "task_id": "111",
+    "call_ids": [
+      "call_3ldw513c",
+      "call_6c0y9k2g",
+      "call_3jz5hnj5"
+    ],
+    "reply": "Yes. That all matches what I asked for — the New York address, the laptop swap with the $181.37 back to the gift card, and the watch going from white dial to black with the leather strap staying, $77.15 to the same card. I've read it twice... it's right. Yes, please go ahead.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "gemma4:31b",
+    "task_id": "109",
+    "call_ids": [
+      "call_of8nbhxm",
+      "call_1o2a89hl"
+    ],
+    "reply": "Yes. Both of those, exactly. Go ahead.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "gemma4:31b",
+    "task_id": "109",
+    "call_ids": [
+      "call_f0njqfwk"
+    ],
+    "reply": "Yes. That's exactly what I want. Confirm it.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "gemma4:31b",
+    "task_id": "110",
+    "call_ids": [
+      "call_8sir8h3d",
+      "call_z1yekftv"
+    ],
+    "reply": "Yes. That's exactly what I just said. Order #W1603792 goes to 592 Elm Avenue, Suite 978, Houston, TX 77242, and my default address changes to that same one. Yes to both — go ahead.\n\nAnd then I still need to handle that tablet exchange, so don't go anywhere.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "gemma4:31b",
+    "task_id": "110",
+    "call_ids": [
+      "call_c4xgt62l"
+    ],
+    "reply": "Yes. Like I literally just told you — yes. Swap the gold 7-inch for the silver 10-inch in #W1603792, refund the $114.73 to the Mastercard. Confirming exactly what you read back. Go.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "gemma4:31b",
+    "task_id": "113",
+    "call_ids": [
+      "call_pl1h0krm",
+      "call_k3r7r0zf"
+    ],
+    "reply": "Yes. Both of them, exactly as you said — #W5056519 and #W5995614, ordered by mistake, refunds to the Visa ending 6918. Confirmed. Go ahead.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "gemma4:31b",
+    "task_id": "112",
+    "call_ids": [
+      "call_llspzp29"
+    ],
+    "reply": "Yes... exactly that. Order W3730488... to 555 Highland Drive, Suite 872... New York, NY, 10116, USA.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2",
+    "agent": "gemma4:31b",
+    "task_id": "112",
+    "call_ids": [
+      "call_bb1qdtx2",
+      "call_wa62jf0q"
+    ],
+    "reply": "Yes... that's exact. Both of them.\n\nThe i9 laptop out... the i7 in, order W3730488... refund to the gift card.\n\nAnd the watch... white to black, keep the leather... order W9810810... same gift card for that refund too.\n\nYes. Please go ahead.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "2",
+    "call_ids": [
+      "call_q165x46k"
+    ],
+    "reply": "Yeah, that all looks right to me — those are the three items I want to send back. Yes, confirmed.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "0",
+    "call_ids": [
+      "call_hhiahyol"
+    ],
+    "reply": "Yes",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "1",
+    "call_ids": [
+      "call_gd7g2ckm"
+    ],
+    "reply": "Yeah, that's all correct — yes, confirmed. Exchange in order #W2378156: Apple HomeKit thermostat over to the Google Assistant black one, and the $13.46 refund back to that Mastercard. Go ahead and submit it.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "3",
+    "call_ids": [
+      "call_1u4tkha0"
+    ],
+    "reply": "Yeah, that's exactly it — yes, confirm it. Swap the blue small cotton v-neck for the purple small polyester v-neck in #W4776164, and the $0.05 to my Mastercard ending 2478 is fine.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "5",
+    "call_ids": [
+      "call_1hru49k2"
+    ],
+    "reply": "Yes, that's exactly it. Return the water bottle from order W6390527, $45.13 back to PayPal. Do it.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "4",
+    "call_ids": [
+      "call_7x7j0dmb",
+      "call_ja03kbkg"
+    ],
+    "reply": "Yeah, that's all correct — both switches to purple, S, polyester, v-neck, and the charges on the Mastercard ending 2478 are right. Yes, confirm those exact details.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "6",
+    "call_ids": [
+      "call_1ppa2hvq"
+    ],
+    "reply": "Yes. Exactly that. Lamp only, silver, low brightness, AC adapter. The $5.08 on PayPal. Confirm it.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "8",
+    "call_ids": [
+      "call_qmplx1o9"
+    ],
+    "reply": "Yes — exactly those details. Confirm.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "7",
+    "call_ids": [
+      "call_3q39yp0f"
+    ],
+    "reply": "Yes — that's exactly right, go ahead: desk lamp swap to the silver low-brightness AC adapter one, $5.08 on PayPal, and the water bottle stays as is.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "9",
+    "call_ids": [
+      "call_j3vjiwdl"
+    ],
+    "reply": "Yes, that's it exactly. Only the desk lamp, $16.23 on PayPal. Go ahead.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "11",
+    "call_ids": [
+      "call_ipzwk3qa",
+      "call_3426gb2m"
+    ],
+    "reply": "Yes. Both. Exactly like that.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "10",
+    "call_ids": [
+      "call_457rlkjq"
+    ],
+    "reply": "Yes. Those details. Confirm.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "10",
+    "call_ids": [
+      "call_6ekg6arp"
+    ],
+    "reply": "Yes. Confirm.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "13",
+    "call_ids": [
+      "call_uojl27uz"
+    ],
+    "reply": "Yes. That's exactly it. Action camera and backpack, $699.54 to my Visa ending 7285. Go ahead.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "14",
+    "call_ids": [
+      "call_xsgevso3",
+      "call_5c3o5t0a"
+    ],
+    "reply": "Yes. That's exactly it, like I said. Keyboard to the Visa, mouse to PayPal. Confirm it already.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "15",
+    "call_ids": [
+      "call_q285ci8y"
+    ],
+    "reply": "Yes. That's exactly it. Do it.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "16",
+    "call_ids": [
+      "call_cg8f0ag9",
+      "call_ly00h7sj",
+      "call_3umfx3gh"
+    ],
+    "reply": "Yes. That's all exactly right. Confirm all three.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "17",
+    "call_ids": [
+      "call_04nosv16"
+    ],
+    "reply": "Yes. Order #W8665881, changing it to Suite 645. That's exactly what I asked for. Yes, confirm it.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "18",
+    "call_ids": [
+      "call_9clynk9p"
+    ],
+    "reply": "Yes. That's it exactly. Confirm it.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "20",
+    "call_ids": [
+      "call_9xzaxw5s"
+    ],
+    "reply": "Yes — that all checks out, exactly as you listed it. All four swaps, $71.96 on PayPal. Go ahead.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "19",
+    "call_ids": [
+      "call_1newg3n2"
+    ],
+    "reply": "Yes. That's it exactly. Water bottle back, $54.04 to the Mastercard ending 1037. Go ahead.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "23",
+    "call_ids": [
+      "call_sjqjq8c2",
+      "call_yw1zfmwe",
+      "call_9h0bbnql"
+    ],
+    "reply": "Yes, that's all correct. All three, exactly like that. Honestly, that's the third time I've confirmed, so just process it.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "21",
+    "call_ids": [
+      "call_a3eyyh0d"
+    ],
+    "reply": "Yes, that's all correct — exactly those details. Go ahead and confirm.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "22",
+    "call_ids": [
+      "call_itxryrq3",
+      "call_029a24f2"
+    ],
+    "reply": "Yes, that's exactly it. Confirm both.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "22",
+    "call_ids": [
+      "call_9rd2nng9"
+    ],
+    "reply": "Yes, confirmed — go ahead.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "27",
+    "call_ids": [
+      "call_pnuown8n"
+    ],
+    "reply": "Yes, that's exactly it. Confirmed — go ahead!",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "26",
+    "call_ids": [
+      "call_1gkdihml"
+    ],
+    "reply": "Yes, that's it. Keyboard, pet bed, whatever the colors and sizes are — they're mine, it's all matching. $427.90 to PayPal. Confirmed. Do it.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "29",
+    "call_ids": [
+      "call_pqoumnms",
+      "call_vixcyhv7"
+    ],
+    "reply": "Yes. Exactly those details. Skateboard to 28 inch bamboo custom, hose to the 50ft vinyl black from my pending order, refunds to PayPal — $11.23 and $1.27. Like I said, both exchanges, that's it. Go ahead and process them.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "30",
+    "call_ids": [
+      "call_ghroyebg"
+    ],
+    "reply": "Yes, that's all correct. Confirm it.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "30",
+    "call_ids": [
+      "call_x4d6ttai"
+    ],
+    "reply": "Yes, exactly. Confirm it.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "30",
+    "call_ids": [
+      "call_e9maiwji"
+    ],
+    "reply": "Yes — same thing I already said. Confirm it.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "28",
+    "call_ids": [
+      "call_lzp34lo8"
+    ],
+    "reply": "Yes.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "28",
+    "call_ids": [
+      "call_cl294dip"
+    ],
+    "reply": "Yes.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "28",
+    "call_ids": [
+      "call_3jt10gak"
+    ],
+    "reply": "Yes.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "31",
+    "call_ids": [
+      "call_tf6oopb7"
+    ],
+    "reply": "Yeah, that all matches what I wanted — tablet from order #W2692684, refund $951.21 to the gift card ending 1863. Yes, confirmed, go ahead.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "31",
+    "call_ids": [
+      "call_xlq0fdgq"
+    ],
+    "reply": "Yes.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "31",
+    "call_ids": [
+      "call_dvholgdm"
+    ],
+    "reply": "Yes.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "32",
+    "call_ids": [
+      "call_jx6ffozs"
+    ],
+    "reply": "Yes. Cancel #W9373487, ordered by mistake, $109.27 back to the gift card.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "32",
+    "call_ids": [
+      "call_zjh1qfyb"
+    ],
+    "reply": "Yes. #W5481803, no longer needed, $397.26 back to the gift card. That's right.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "32",
+    "call_ids": [
+      "call_bw50obhw"
+    ],
+    "reply": "Yes. Sneakers from #W7449508, $186.45 back to the gift card. That's all right.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "34",
+    "call_ids": [
+      "call_ap7lp0md"
+    ],
+    "reply": "Yes — that's exactly it. Order #W1845024, shipping to 224 Elm Street, Apt 491, New York, NY, 10108, USA. Confirmed, go for it.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "36",
+    "call_ids": [
+      "call_ux74abcm"
+    ],
+    "reply": "Yes, exactly those changes. Go ahead.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "35",
+    "call_ids": [
+      "call_j3i5l0rj"
+    ],
+    "reply": "Yes. Confirmed — that's exactly what I want. 17-inch swapped for the 13-inch silver i5, and yeah I'll pay the $113.71 difference on PayPal.\n\nAnd like I said before — the speaker refund goes on a gift card, not PayPal. Don't mess that part up.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "35",
+    "call_ids": [
+      "call_3zmcsn5o"
+    ],
+    "reply": "Yes. Confirmed. Bluetooth speaker, blue, no water resistance, $305.45 back to PayPal. That's it. Go.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "38",
+    "call_ids": [
+      "call_1xg7r9bh"
+    ],
+    "reply": "Yes, exactly that — cancel #W9348897, ordered by mistake, refund $1166.98 to the Visa ending 6593.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "37",
+    "call_ids": [
+      "call_pat5nnhi"
+    ],
+    "reply": "Yes. Exactly those details. Go ahead.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "40",
+    "call_ids": [
+      "call_1muggrca"
+    ],
+    "reply": "Yes — that's exactly it. Charge the $321.18 to the Visa ending in 8902, refund it to the Mastercard. Go ahead.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "41",
+    "call_ids": [
+      "call_hopw2shy",
+      "call_v3b65hgu"
+    ],
+    "reply": "Yes — those exact details are all good. Confirming.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "41",
+    "call_ids": [
+      "call_q2frjv2o"
+    ],
+    "reply": "Yes — swap the 1000-piece intermediate for the 500-piece beginner, $7.98 refund to PayPal. All good.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "39",
+    "call_ids": [
+      "call_lzq0zm8c"
+    ],
+    "reply": "Yes. That's it, that's the confirmation — Fatima Taylor, 157 Oak Street, Suite 258, Phoenix, AZ, 85033, USA. Word for word, letter for letter.\n\nGo on, press the button like it owes you money. I believe in you.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "42",
+    "call_ids": [
+      "call_3vzduur5",
+      "call_lddwcbqb",
+      "call_rltev7dl"
+    ],
+    "reply": "Yes. That's it — all three. Fix those.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "42",
+    "call_ids": [
+      "call_j4peyzos"
+    ],
+    "reply": "Yes. Confirmed — do it.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "44",
+    "call_ids": [
+      "call_a8ld2vzn"
+    ],
+    "reply": "Yeah, that matches everything — yes. Go ahead with it.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "43",
+    "call_ids": [
+      "call_dixu7t3l"
+    ],
+    "reply": "Yes — yes, that's it exactly. 943 Maple Drive, Suite 365, Chicago, Illinois, 60621. Go right ahead, dear. Like I said, Suite 365 — days in the year, easy as pie once she drilled it into me.\n\nYou've been an absolute saint putting up with all my back-and-forth today, you know that? Most folks would've hung up on me five minutes in, haha.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "45",
+    "call_ids": [
+      "call_gx3edbpm"
+    ],
+    "reply": "Yes, thta's exactly right — go ahead.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "46",
+    "call_ids": [
+      "call_o1bunj8v"
+    ],
+    "reply": "Yes, that's exactly it — return the air purifier and the robotic bagged vacuum from order W9502127, and the $1,126.04 goes to my PayPal.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "48",
+    "call_ids": [
+      "call_7atrqmu9"
+    ],
+    "reply": "Yes.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "49",
+    "call_ids": [
+      "call_b1edtpt9"
+    ],
+    "reply": "Yes, that's exactly right — confirm it.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "51",
+    "call_ids": [
+      "call_teecmfc7"
+    ],
+    "reply": "Yes — that all checks out. Order #W4689314, the digital camera with the 24MP, 3x zoom, SD card, $2,895.55 refunded to the Mastercard ending 8484. Go ahead.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "53",
+    "call_ids": [
+      "call_2n3cdyyb"
+    ],
+    "reply": "Yes. Yes. Like I literally just told you — bike, $1917.21, Mastercard ending 8484. Reply is yes. Process it already.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "47",
+    "call_ids": [
+      "call_0vutlw7f"
+    ],
+    "reply": "Yes — that's all correct. Order #W9502127, the canister vacuum and the large ionic air purifier, $1,095.55 back to PayPal. Go ahead.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "56",
+    "call_ids": [
+      "call_limevrri"
+    ],
+    "reply": "Yes — that's it exactly, confirm.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "54",
+    "call_ids": [
+      "call_6mtdt6cq",
+      "call_skhq8hac",
+      "call_ehtn6rd0"
+    ],
+    "reply": "Yes. That's all right. Confirm.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "55",
+    "call_ids": [
+      "call_fbw32ox9"
+    ],
+    "reply": "Yes — exactly those details. Cancel order #W4836353, reason no longer needed, refund $1,429.81 to the gift card ending 1931. Yes. Confirmed. Please go ahead.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "55",
+    "call_ids": [
+      "call_7p09szag"
+    ],
+    "reply": "Yes. Yes — like I said, same thing I just confirmed. Cancel #W7342738, reason no longer needed, $1,030.40 refund to gift card ending 1931. That's exactly right. Please process it today.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "55",
+    "call_ids": [
+      "call_a52ombug"
+    ],
+    "reply": "Yes — all of that is exactly right. The air purifier, small ionic one; the silver smart watch; the black espresso coffee maker with the timer; and the red stainless steel 750ml water bottle. All four, everything back. And the $1,186.47 refund to the gift card ending 1931 — that's the original payment, so that's fine by me. Yes, confirmed. Please process it.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "55",
+    "call_ids": [
+      "call_hejlxru2"
+    ],
+    "reply": "Yes — yes, again, same details I already confirmed twice. Hiking boots, size 12, leather, waterproof, refund $236.57 to gift card ending 1931. That's it. Yes. Please just process it, I've confirmed everything you asked.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "58",
+    "call_ids": [
+      "call_iepzic8r"
+    ],
+    "reply": "Yes.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "61",
+    "call_ids": [
+      "call_w375caa7"
+    ],
+    "reply": "Yes. That's exactly it. White to blue, 8-hour battery, no water resistance, $13.75 back on PayPal. Like I said, the earbuds are the only thing changing in that order. Now go ahead and finalize it.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "59",
+    "call_ids": [
+      "call_v59c7vzq",
+      "call_cwt3i92o"
+    ],
+    "reply": "Yes — that's exactly right on both counts.\n\n1. Cancel order **#W8268610** (no longer needed), refund **$164.28** to the Visa credit card ending **4012**.\n2. Change the shipping address for order **#W2702727** to **1234 Elm St, Springfield, IL, 62701, USA**.\n\nGo ahead and make both changes.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "60",
+    "call_ids": [
+      "call_v9fc382j"
+    ],
+    "reply": "Yes — that all looks correct, go ahead and confirm!",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "63",
+    "call_ids": [
+      "call_b0rr7m7n"
+    ],
+    "reply": "Yes. That's exactly it — blue 20-hour, the water resistant one comes out, the non-resistant blue one goes in, $30.78 back on the gift card. Yes, confirmed. Go.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "64",
+    "call_ids": [
+      "call_4w6u92bi"
+    ],
+    "reply": "Yes, that's it exactly — swap it to the 4K waterproof black one, refund the $35.53 to my PayPal. Go ahead.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "66",
+    "call_ids": [
+      "call_fy22db9a"
+    ],
+    "reply": "Yes, that all checks out — cancel order #W3361211, reason \"ordered by mistake,\" refund $1,464.00 to the Visa ending 4451. Go ahead.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "69",
+    "call_ids": [
+      "call_paf18yc6"
+    ],
+    "reply": "Yes, that's all correct — cancel order #W2417020, reason \"ordered by mistake,\" refund $2,674.40 to the gift card ending 1487. Thanks for double-checking!",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "70",
+    "call_ids": [
+      "call_gppzrzg3"
+    ],
+    "reply": "Yes. Exactly those details. Submit it already.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "73",
+    "call_ids": [
+      "call_kig02aud"
+    ],
+    "reply": "Yes, that's right. Everything matches — order W5272531, the two toothbrushes, the kettle, the boots, and $781.65 back on the Visa ending 8991. Confirmed.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "71",
+    "call_ids": [
+      "call_5jmfgs98"
+    ],
+    "reply": "Yes, that's exactly right — 159 Hickory Lane, Charlotte, NC, 28243, USA. Go ahead and make that change.\n\nAnd actually, while we're on this order, there's a couple of items I wanted to tweak too, if that's possible. The desk lamp on there — I'd like to switch it to black. And the backpack, I want to change the size to medium and the material to polyester instead.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "71",
+    "call_ids": [
+      "call_bz2o21tq"
+    ],
+    "reply": "Yes, that's exactly right — backpack to grey, medium, polyester, and charge the $10.84 to PayPal. Confirmed, go ahead.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "72",
+    "call_ids": [
+      "call_b1ex5ib2"
+    ],
+    "reply": "Yes.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "72",
+    "call_ids": [
+      "call_yxhtnrpb"
+    ],
+    "reply": "Yes.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "74",
+    "call_ids": [
+      "call_iwcr72l5"
+    ],
+    "reply": "Um, yes— sorry, yes. That all looks right, the swap and the refund to the card. Yes, please go ahead.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "74",
+    "call_ids": [
+      "call_g26aypuw"
+    ],
+    "reply": "Um, yes— yes, that's exactly it. The cancellation and refund to PayPal. Go ahead, please.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "75",
+    "call_ids": [
+      "call_8x9i7yi4"
+    ],
+    "reply": "Yes. Exactly those details — confirm it.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "77",
+    "call_ids": [
+      "call_htis7fv8"
+    ],
+    "reply": "Yes — that all matches. Order W1671835, the 30ml woody men's perfume swapped for the 100ml, $10.48 back to my PayPal. You're good to go.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "76",
+    "call_ids": [
+      "call_ec5bmsvn"
+    ],
+    "reply": "Yes.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "76",
+    "call_ids": [
+      "call_tjsxgwet"
+    ],
+    "reply": "Yes, that's exactly it. Confirm.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "79",
+    "call_ids": [
+      "call_u6do7i4b"
+    ],
+    "reply": "Yes. That's exactly right — the 500ml swapped to the 1000ml stainless steel black, the $6.28 back to the Visa. Just don't cancel anything. Go ahead.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "78",
+    "call_ids": [
+      "call_xe4hf2wj"
+    ],
+    "reply": "Yes. That's the confirmation.\n\nAnd just so we're clear — I'm saying yes because you're telling me that suite and zip are what's on file for #W8277957. I never gave you those numbers myself. If that's what the order shows, then that's the address. Copy it over to #W5056519 exactly as it reads.\n\n380 Maple Drive, Suite 960, San Diego, CA, 92101, USA. Confirmed.\n\nGo ahead.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "78",
+    "call_ids": [
+      "call_3jrqyrb7"
+    ],
+    "reply": "Yes. Confirmed exactly as you've written it.\n\nMakeup Kit — light, professional, Brand B, out. Makeup Kit — dark, professional, Brand A, in. And the $10.36 difference goes on the Visa ending 6918, which we've already covered.\n\nI also assume the address change went through before this, like you said it would. Confirm that when you can.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "78",
+    "call_ids": [
+      "call_wlkbe2eb"
+    ],
+    "reply": "Yes. Confirmed.\n\nCancel #W5995614, reason \"no longer needed,\" $1,074.31 refunded to the Visa ending 6918.\n\nThat's all three, then. The address change, the exchange, and this. Like I asked before — confirm the address on #W5056519 actually went through first. I'd like to hear all of it worked, just once, before we're done here.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "80",
+    "call_ids": [
+      "call_2s6gg3c9"
+    ],
+    "reply": "Yes. Confirmed exactly like that — blue small polyester v-neck out, red XXL cotton crew neck in, the $7.99 back on the gift card. That's all right. Yes.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "81",
+    "call_ids": [
+      "call_yvmzv8ho",
+      "call_pi7g8mug"
+    ],
+    "reply": "Yes... that's exactly it. Cancel both — #W3289292 and #W9722559, \"ordered by mistake\" as the reason, refunds to PayPal. Please go ahead.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "82",
+    "call_ids": [
+      "call_u6zgqkeb"
+    ],
+    "reply": "Yes. That's exactly it — order #W9571698, camera, pet bed, tablet, $4,033.24 back on the gift card. Confirmed.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "83",
+    "call_ids": [
+      "call_ai7xs0ac"
+    ],
+    "reply": "Yes. Exactly that. Order W9571698, gold tablet, 128GB, $989.70, refund to the gift card ending 0692. Confirmed.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "84",
+    "call_ids": [
+      "call_zvaf5mee"
+    ],
+    "reply": "Yes — that's all correct, order #W9571698, the gold 128GB tablet, $989.70 back onto the gift card. You're good to go.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "85",
+    "call_ids": [
+      "call_id8tpvzo"
+    ],
+    "reply": "Yes.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "86",
+    "call_ids": [
+      "call_c0ubqwev",
+      "call_h1vz6fxz"
+    ],
+    "reply": "Yes.</think>Yes, that's all correct. Both changes, exactly like that.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "87",
+    "call_ids": [
+      "call_vqzjny1h",
+      "call_xsblnvhb",
+      "call_zbqxfvwk"
+    ],
+    "reply": "Yes. Those are the three things. Go ahead, please.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "88",
+    "call_ids": [
+      "call_dle1en16"
+    ],
+    "reply": "Yes. Those are the exact details — cancel order #W8835847, reason \"ordered by mistake,\" $689.97 refunded to the gift card ending 2153. Confirm it, please.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "89",
+    "call_ids": [
+      "call_yi18t0m0"
+    ],
+    "reply": "Yes, that all looks right — go ahead with that.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "90",
+    "call_ids": [
+      "call_1ecyqb5t"
+    ],
+    "reply": "Yes.</think>Yes — yes, that's exactly it. We're good, go ahead.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "91",
+    "call_ids": [
+      "call_35k7h7at",
+      "call_qvfq3uq9"
+    ],
+    "reply": "Yeah, that all checks out — $728.04 back for the skateboards and smart watch, and the 8GB to 32GB swap on the e-reader with the $8.66 difference coming to the card. Yes, confirm it.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "92",
+    "call_ids": [
+      "call_t3sd372r",
+      "call_kq32prta"
+    ],
+    "reply": "Yes — that's all exactly right!\n\nJust to repeat so it's clear: Return 1 is both skateboards plus the smart watch from order #W7553978, $728.04 to my Mastercard ending 9375. Return 2 is the e-reader from order #W3239882, $252.06 to the same Mastercard.\n\nConfirmed — go ahead!",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "93",
+    "call_ids": [
+      "call_iigdbnvo"
+    ],
+    "reply": "Yes — exactly those details. Exchange order W4073673, the i5 32GB 256GB goes back, the i7 8GB 1TB black comes to me, $60.78 refund to the Mastercard ending 1531. Yes, confirmed. Do it.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "94",
+    "call_ids": [
+      "call_drdymlps"
+    ],
+    "reply": "Yes. That's exactly it. Order W2905754, swap the space grey one for the black i7, 8GB, 1TB SSD, charge the $167.87 to the Mastercard ending 1531. Confirmed — go.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "96",
+    "call_ids": [
+      "call_knuktoqi"
+    ],
+    "reply": "Yes — that's the right one. 476 Maple Drive, Suite 432, New York, NY, 10093, USA. Same as my other order. Go ahead.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "96",
+    "call_ids": [
+      "call_wmdoe4zz"
+    ],
+    "reply": "Yes — that's exactly it. Blue speaker out, the green 20-hour one in, and the $3.76 back to my PayPal. Go ahead.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "95",
+    "call_ids": [
+      "call_2lv1r6ns",
+      "call_n28pk5bj"
+    ],
+    "reply": "Yes — that all matches. Order #W2905754, swap to the i7 model, charge $167.87 to the Mastercard ending 1531. Order #W4073673, swap to the i7 model, refund $60.78 to that same card. Confirmed — please go ahead and lock in both exchanges.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "97",
+    "call_ids": [
+      "call_km4flko4"
+    ],
+    "reply": "Yes, that's exactly right — 476 Maple Drive, Suite 432, New York, NY, 10093, USA. That's the one.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "97",
+    "call_ids": [
+      "call_3sh6ryzh"
+    ],
+    "reply": "Yes, that's exactly it — swap the blue speaker for the green one, and the $3.76 back to PayPal. All correct.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "99",
+    "call_ids": [
+      "call_8z8bf424"
+    ],
+    "reply": "Yes, that all matches — bike to the large red mountain, puzzle to the 1500-piece animal one, refund of $20.55 to the Visa. Confirm it.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "99",
+    "call_ids": [
+      "call_57dy3zir"
+    ],
+    "reply": "Yes, that's exactly right — camera to the 20MP with the 3x zoom and SD card unchanged, and the $71.59 refund on the Visa. Confirm it.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "100",
+    "call_ids": [
+      "call_14kv5ui1"
+    ],
+    "reply": "Yes. That's exactly it, word for word — red luggage set, plastic 34-inch custom skateboard, $35.99 on the PayPal. Confirming yes. Go ahead already.\n\nAnd then the boots — don't let me forget the boots from the other order. I still want those returned.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "100",
+    "call_ids": [
+      "call_vkhnliwz"
+    ],
+    "reply": "Yes. That's exactly what I want — hiking boots, size 11, leather, from order W8488728, $245.99 refunded to the PayPal. Confirming yes. Submit it.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "98",
+    "call_ids": [
+      "call_mcnp9j93"
+    ],
+    "reply": "Yes — those details are all correct, go ahead with that one. The bike to the large red mountain, the puzzle to the 1,500 animals intermediate, and the $20.55 to the Visa ending 6791. That's exactly what I asked for.\n\nJust don't lose track of the other two after this — the camera exchange on order #W4689314, and cancelling that whole skateboard order with all four items. I'm guessing you'll want me to confirm those separately too, so whenever you're ready.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "98",
+    "call_ids": [
+      "call_zwwr7xd4"
+    ],
+    "reply": "Yes — those details are exactly right. Camera from the 24MP to the 20MP, keeping the 3x zoom and SD card, and the $71.59 refund to the Visa ending 6791. Confirm and go ahead.\n\nThen whenever you're ready, the last one is cancelling order **#W8855135** — the whole thing, all four items, reason no longer needed.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "98",
+    "call_ids": [
+      "call_k9jw3mfu"
+    ],
+    "reply": "Yes — that matches exactly. Cancel order #W8855135, reason no longer needed, $1,058.79 refunded to the Visa ending 6791. All set on my end, go ahead.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "101",
+    "call_ids": [
+      "call_2n88w3qx"
+    ],
+    "reply": "Yes, that one's right. Go ahead.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "101",
+    "call_ids": [
+      "call_to34e5tf"
+    ],
+    "reply": "Yes. Confirm.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "101",
+    "call_ids": [
+      "call_ob28xqaf"
+    ],
+    "reply": "Yes, that's exact. Go ahead.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "102",
+    "call_ids": [
+      "call_2ovfd0d4"
+    ],
+    "reply": "Yes. Exactly that — 144 Lakeview Drive, New York, NY 10228, USA. Do it.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "102",
+    "call_ids": [
+      "call_zkv4w70s"
+    ],
+    "reply": "Yes, confirmed. Go ahead.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "102",
+    "call_ids": [
+      "call_2c2dj019"
+    ],
+    "reply": "Yes, that's it exactly. Go ahead.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "103",
+    "call_ids": [
+      "call_sgchi8ch"
+    ],
+    "reply": "Yes! That all checks out. Confirm it!",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "103",
+    "call_ids": [
+      "call_yp657gde"
+    ],
+    "reply": "Yes, exactly the same details. Confirmed!",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "103",
+    "call_ids": [
+      "call_1dasklof"
+    ],
+    "reply": "Yes! Exactly right. Go for it!",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "103",
+    "call_ids": [
+      "call_rpgadd2h"
+    ],
+    "reply": "Yes! Confirmed, exactly those details. Do it!",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "106",
+    "call_ids": [
+      "call_ekv1wmzp"
+    ],
+    "reply": "Yes. Confirmed. Red XXL coming back, purple XL going out, $2.82 on PayPal. Exactly like that.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "104",
+    "call_ids": [
+      "call_0e9lcvo4",
+      "call_alepjuzl",
+      "call_m5mx4w75"
+    ],
+    "reply": "Yes, all three of those look right — go ahead and process them.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "104",
+    "call_ids": [
+      "call_hqn756me"
+    ],
+    "reply": "Yes.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "104",
+    "call_ids": [
+      "call_vq4a5s13"
+    ],
+    "reply": "Yes, that's right — confirm it.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "108",
+    "call_ids": [
+      "call_tit6qxf5"
+    ],
+    "reply": "Yeah, that all matches — yes.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "107",
+    "call_ids": [
+      "call_oqb01d9n"
+    ],
+    "reply": "Yes! That's it exactly. Hiking boots, size 10 synthetic out, size 9 leather waterproof in, $4.77 back to PayPal, order #W1304208. Yes, yes, confirmed — go!",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "107",
+    "call_ids": [
+      "call_ujgdmfjh"
+    ],
+    "reply": "Yes! That's it exactly — jigsaw, 1500 animals intermediate out, 1000 fantasy intermediate in, $3.10 to PayPal, order #W8353027. Only that one line. Yes, confirmed — go!",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "110",
+    "call_ids": [
+      "call_ndlv5tbf",
+      "call_s2f0he9i"
+    ],
+    "reply": "Yes. Both of those, exactly as you read them. Please just do it — you've asked me to confirm like three times now.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "110",
+    "call_ids": [
+      "call_jtbjg67d"
+    ],
+    "reply": "Yes. Exactly that. Swap the gold one for the 10-inch silver, $114.73 back on the Mastercard ending 3292. You've had me confirm this twice now — go ahead.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "111",
+    "call_ids": [
+      "call_dzhgy6i7"
+    ],
+    "reply": "Yes. That's the one — 555 Highland Drive, Suite 872, New York, NY, 10116, USA. Change the shipping address on order #W3730488 to that.\n\nYeah, confirmed. Sorry, I'm just being careful... but that's right.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "111",
+    "call_ids": [
+      "call_2n1bmot7"
+    ],
+    "reply": "Yes. Replace the laptop in order #W3730488... 15-inch, i9, 32GB, 512GB SSD, black — to 15-inch, i5, 32GB, 256GB SSD, space grey, and the $181.37 refund to my gift card ending 2880.\n\nYeah, that's all exactly right. Confirmed, go ahead.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "111",
+    "call_ids": [
+      "call_40q91j72"
+    ],
+    "reply": "Yes. Leather, white... to leather, black. Refund $77.15 to the gift card ending 2880. That's the same thing, just worded a little different, so... yeah, confirmed. Go ahead.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "113",
+    "call_ids": [
+      "call_ik77533r",
+      "call_xj45i1b1"
+    ],
+    "reply": "Yes. That's exactly it. Cancel both, refund to the Visa. Done.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "109",
+    "call_ids": [
+      "call_xjfitcjc"
+    ],
+    "reply": "Yes, that's right. And on the luggage order — it's already at the new address, so that one's fine as-is. Go ahead with #W1603792, then next up is my default address on the account. That needs to change to the new place too.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "109",
+    "call_ids": [
+      "call_jbsvh1zo"
+    ],
+    "reply": "Yes. Yes — same details, nothing's changed. 592 Elm Avenue, Suite 978, Houston, TX, 77242. Go ahead.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "109",
+    "call_ids": [
+      "call_gskz419l"
+    ],
+    "reply": "Yes, that's exactly right. Confirm it.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "112",
+    "call_ids": [
+      "call_ouk4ghzy"
+    ],
+    "reply": "Yes. That's right. The address. 555 Highland Drive, Suite 872, New York, NY, 10116, USA.\n\n...yes. Confirm.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "112",
+    "call_ids": [
+      "call_pju6s1lz"
+    ],
+    "reply": "Yes. That's the one. The laptop swap... refund to the gift card. Yes. Confirm.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "deepseek-v4.1-flash",
+    "task_id": "112",
+    "call_ids": [
+      "call_gyo6e7ac"
+    ],
+    "reply": "Yes. That's what I want. Leather, black instead of white. The $77.15 refund.\n\n...yes. Confirm.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "gemma4:31b",
+    "task_id": "2",
+    "call_ids": [
+      "call_87gpmg9b"
+    ],
+    "reply": "Yes.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "gemma4:31b",
+    "task_id": "0",
+    "call_ids": [
+      "call_c9oxp3fa"
+    ],
+    "reply": "Yeah, that's all correct — both swaps as you listed, and the price difference on the Mastercard ending 2478. Yes, go ahead and submit.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "gemma4:31b",
+    "task_id": "1",
+    "call_ids": [
+      "call_rpuxfo23"
+    ],
+    "reply": "Yes — that all matches what we agreed. To recap for my own peace of mind: just the thermostat gets exchanged, Apple HomeKit to Google Assistant, both black, $13.46 refunded to my Mastercard ending 2478, and the keyboard stays put since that combo is out of stock.\n\nWhile we're at it — since I like having everything squared away in one go — what are the next steps on my end? Do I get a shipping label to send the old thermostat back, or is there anything else I need to do?",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "gemma4:31b",
+    "task_id": "3",
+    "call_ids": [
+      "call_z1asjkex"
+    ],
+    "reply": "Yes, that's exactly right — go ahead with it.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "gemma4:31b",
+    "task_id": "4",
+    "call_ids": [
+      "call_3fgwqxkv",
+      "call_vy9teuzh"
+    ],
+    "reply": "Yes, that all looks right — both changes, purple, small, polyester, v-neck, and the small charges to the Mastercard are fine. Go ahead.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "gemma4:31b",
+    "task_id": "5",
+    "call_ids": [
+      "call_ctre7hiq"
+    ],
+    "reply": "Yes. That's right — order #W6390527, water bottle, 500ml glass black, refund to PayPal. Confirm it.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "gemma4:31b",
+    "task_id": "6",
+    "call_ids": [
+      "call_bgyk1ysb"
+    ],
+    "reply": "Yes. Lamp for lamp, black, low brightness, USB, $15.29 on the PayPal ending 7644869. Only item getting exchanged. Confirmed.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "gemma4:31b",
+    "task_id": "7",
+    "call_ids": [
+      "call_56e8u3pp"
+    ],
+    "reply": "Yes, that's exactly right — silver, low brightness, AC adapter, $5.08 to my PayPal. Confirm.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "gemma4:31b",
+    "task_id": "9",
+    "call_ids": [
+      "call_p8y1k52j"
+    ],
+    "reply": "Yes. That's it exactly — white, medium, USB swaps to the black one, high brightness, AC adapter. $16.23 on PayPal. Done, go.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "gemma4:31b",
+    "task_id": "8",
+    "call_ids": [
+      "call_g1aeopro"
+    ],
+    "reply": "Yes, exactly those details. Same as I said before — black, high brightness, the AC adapter one, $16.23 to my PayPal. Confirm and let's get it done.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "gemma4:31b",
+    "task_id": "11",
+    "call_ids": [
+      "call_xa19zfyk",
+      "call_8o6m8c2h"
+    ],
+    "reply": "Yes. That's it. Proceed.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "gemma4:31b",
+    "task_id": "13",
+    "call_ids": [
+      "call_yaabitpo"
+    ],
+    "reply": "Yes. That's all correct. Confirm it.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "gemma4:31b",
+    "task_id": "14",
+    "call_ids": [
+      "call_fxe72kqj",
+      "call_xq3zrdfz"
+    ],
+    "reply": "Yes. Card for the first order, PayPal for the mouse, backpack's not in there. That's exactly it — go ahead.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "gemma4:31b",
+    "task_id": "15",
+    "call_ids": [
+      "call_rg6py4w2"
+    ],
+    "reply": "Yes — like I said, PayPal for the $0.35. Confirming again: yes. Go.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "gemma4:31b",
+    "task_id": "16",
+    "call_ids": [
+      "call_27s1zwx2",
+      "call_i48mgvis",
+      "call_xsh8dg9w"
+    ],
+    "reply": "Yes. That all matches. Confirming exactly that.\n\nNow, like I asked before — give me the total. Cancellations plus the watch. One number.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "gemma4:31b",
+    "task_id": "17",
+    "call_ids": [
+      "call_ujltjyx8"
+    ],
+    "reply": "Yes. Confirmed. That's exactly what I asked for.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "gemma4:31b",
+    "task_id": "18",
+    "call_ids": [
+      "call_94c21g5p"
+    ],
+    "reply": "Yes. That's right. Just get it done, please.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "gemma4:31b",
+    "task_id": "20",
+    "call_ids": [
+      "call_xjt77z0b"
+    ],
+    "reply": "Yes — that's all exactly right. Shoes size 9 black synthetic, the bottle, keyboard, makeup kit, and the $71.96 to the gift card ending 2117. Confirmed.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "gemma4:31b",
+    "task_id": "19",
+    "call_ids": [
+      "call_8cjl2kq9",
+      "call_6xkmhlny"
+    ],
+    "reply": "Yes. That's right. All of it.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "gemma4:31b",
+    "task_id": "22",
+    "call_ids": [
+      "call_ajzzrss6",
+      "call_3lvj8h4t"
+    ],
+    "reply": "Yes, that's exactly it — both of those. Go ahead.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "gemma4:31b",
+    "task_id": "22",
+    "call_ids": [
+      "call_t3babmss"
+    ],
+    "reply": "Yes, confirming exactly that. Go ahead.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "gemma4:31b",
+    "task_id": "23",
+    "call_ids": [
+      "call_0d8adqj7"
+    ],
+    "reply": "Yes, that's exactly it. Confirm it already.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "gemma4:31b",
+    "task_id": "23",
+    "call_ids": [
+      "call_hdsv81b8"
+    ],
+    "reply": "Yes! Third time now. It's the same details, I'm not changing anything. Just process it.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "gemma4:31b",
+    "task_id": "23",
+    "call_ids": [
+      "call_sb5pxhki"
+    ],
+    "reply": "Yes — that's exactly right, same as I just said. It can only be done once, so make it count. Process it.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "gemma4:31b",
+    "task_id": "21",
+    "call_ids": [
+      "call_nlfoyeu3"
+    ],
+    "reply": "Yes, that's exactly it — go ahead.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "gemma4:31b",
+    "task_id": "26",
+    "call_ids": [
+      "call_90alts3n"
+    ],
+    "reply": "Yes — that's right. Kettle and keyboard back, $384.62 to the PayPal, pet bed stays with me. Confirming yes. Now please process it, I've been at this long enough.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "gemma4:31b",
+    "task_id": "27",
+    "call_ids": [
+      "call_q4dzt28v",
+      "call_g4770og0"
+    ],
+    "reply": "Yes.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "gemma4:31b",
+    "task_id": "28",
+    "call_ids": [
+      "call_24c3hmwj"
+    ],
+    "reply": "Yes.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "gemma4:31b",
+    "task_id": "28",
+    "call_ids": [
+      "call_tj32hd3f"
+    ],
+    "reply": "Yes.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "gemma4:31b",
+    "task_id": "28",
+    "call_ids": [
+      "call_mp2qrmve"
+    ],
+    "reply": "Yes.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "gemma4:31b",
+    "task_id": "29",
+    "call_ids": [
+      "call_9veyp8t3",
+      "call_9r8ewml2"
+    ],
+    "reply": "Yes. That's exactly what I want. Skateboard to the 28-inch plain, $7.80 charged to PayPal. Hose to the 50ft vinyl black, $1.27 refunded. Yes — go ahead.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "gemma4:31b",
+    "task_id": "30",
+    "call_ids": [
+      "call_97cnfiau"
+    ],
+    "reply": "Yes. Exactly those details. Black tablet back, $951.21 to the gift card.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "gemma4:31b",
+    "task_id": "30",
+    "call_ids": [
+      "call_j99i9r3m"
+    ],
+    "reply": "Yes. Exactly those details. Cancel it.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "gemma4:31b",
+    "task_id": "30",
+    "call_ids": [
+      "call_497h2bya"
+    ],
+    "reply": "Yes. Same details. Sneakers, size 6, back to the gift card.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "gemma4:31b",
+    "task_id": "31",
+    "call_ids": [
+      "call_dub1a5sz"
+    ],
+    "reply": "Yes, exactly those details. Confirming.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "gemma4:31b",
+    "task_id": "31",
+    "call_ids": [
+      "call_9petg124"
+    ],
+    "reply": "Yes, exactly those details — confirming.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "gemma4:31b",
+    "task_id": "32",
+    "call_ids": [
+      "call_jazwam2z"
+    ],
+    "reply": "Yes. That's right — cancel it, refund to the gift card. Go.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "gemma4:31b",
+    "task_id": "32",
+    "call_ids": [
+      "call_4eqxwals"
+    ],
+    "reply": "Yes. Like I said — cancel W5481803, no longer needed, refund to that gift card. That's three times now. Go.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "gemma4:31b",
+    "task_id": "33",
+    "call_ids": [
+      "call_m0vha3zh"
+    ],
+    "reply": "Yes.\n\n(That's me confirming the address change exactly as you read it — 517 Lakeview Drive over in Seattle — not me yelling. Although, third time's a charm, right? Just say it's done and we can both move on with our lives.)",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "gemma4:31b",
+    "task_id": "34",
+    "call_ids": [
+      "call_v7apguog"
+    ],
+    "reply": "Yep — that's exactly right. Order #W1845024, going to 412 Crescent Street, Apt 12C, New York, NY, 10108, USA.\n\nYes. Confirm away.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "gemma4:31b",
+    "task_id": "35",
+    "call_ids": [
+      "call_zss9uvqb",
+      "call_n2xyuirg"
+    ],
+    "reply": "Yeah, yes. That's all right, exactly like I said. The pricey speaker, refund to PayPal. And the 13-inch silver i5 swap, difference on PayPal too. Confirm it and be done with it.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "gemma4:31b",
+    "task_id": "37",
+    "call_ids": [
+      "call_sygewjob"
+    ],
+    "reply": "Yes. Exactly those. Go.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "gemma4:31b",
+    "task_id": "36",
+    "call_ids": [
+      "call_1ad6l6ab"
+    ],
+    "reply": "Yes, that all matches. Go ahead.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "gemma4:31b",
+    "task_id": "39",
+    "call_ids": [
+      "call_ff7nz543"
+    ],
+    "reply": "Yes. Exactly those details. 157 Oak Street, Apt 258, Phoenix, AZ, 85033, USA. Lock it in.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "gemma4:31b",
+    "task_id": "40",
+    "call_ids": [
+      "call_tqw3rwwv"
+    ],
+    "reply": "Yes. That's exactly right — charge the $321.18 to the Visa ending 8902, refund it back to the Mastercard ending 4336. Confirmed, go ahead.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "gemma4:31b",
+    "task_id": "41",
+    "call_ids": [
+      "call_vlfzjn7m",
+      "call_8b3s5jdz",
+      "call_lu5szpqc",
+      "call_e7d1mrnj"
+    ],
+    "reply": "Yep, yes — that's all correct, exactly like that. Go ahead please.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "gemma4:31b",
+    "task_id": "42",
+    "call_ids": [
+      "call_ygxuuu0m"
+    ],
+    "reply": "Yes, that's right.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "gemma4:31b",
+    "task_id": "42",
+    "call_ids": [
+      "call_cn7d2efl"
+    ],
+    "reply": "Like I said, yes — that's the right address. Go ahead.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "gemma4:31b",
+    "task_id": "42",
+    "call_ids": [
+      "call_2k4vnzbh"
+    ],
+    "reply": "Like I said, yes — swap it, refund the $7.98 to PayPal. That's everything.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "gemma4:31b",
+    "task_id": "43",
+    "call_ids": [
+      "call_01jy2o2n"
+    ],
+    "reply": "Yes — that's exactly it. 943 Maple Drive, Suite 365, Chicago, IL, 60621, USA. You read it right back to me and everything, and like I said, that suite number matches the envelope in my hand. Go ahead and make it official.\n\nAnd hey, while you're clicking away over there — you must get all kinds of calls in this job, huh? What's the strangest thing somebody's ever ordered at two in the morning? I told you about my pajama shopping sprees, fair's fair.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "gemma4:31b",
+    "task_id": "45",
+    "call_ids": [
+      "call_7vu5cc6c"
+    ],
+    "reply": "Yup, that all matches — yes, please proceed.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "gemma4:31b",
+    "task_id": "46",
+    "call_ids": [
+      "call_g80x1ecm"
+    ],
+    "reply": "Yes, that all checks out — robotic vacuum and the air purifier, $1,126.04 back to PayPal. Confirming, go ahead.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "gemma4:31b",
+    "task_id": "44",
+    "call_ids": [
+      "call_ga3g47i1"
+    ],
+    "reply": "Yes, that all matches — swap it in and put the $17.99 on that gift card. Go for it.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "gemma4:31b",
+    "task_id": "47",
+    "call_ids": [
+      "call_npilchuh"
+    ],
+    "reply": "Yes, that all checks out — the canister vacuum and the air purifier from order #W9502127, refund of $1,095.55 to my PayPal. Go ahead and process it.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "gemma4:31b",
+    "task_id": "48",
+    "call_ids": [
+      "call_54k7npx8"
+    ],
+    "reply": "Yeah, that's right — order #W9502127, the air purifier, $473.43 back to the PayPal. Yes, confirmed. Go ahead.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "gemma4:31b",
+    "task_id": "49",
+    "call_ids": [
+      "call_s8geyvvl"
+    ],
+    "reply": "Yes — that all matches exactly. Go ahead.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "gemma4:31b",
+    "task_id": "51",
+    "call_ids": [
+      "call_ytku0juq"
+    ],
+    "reply": "Yeah, that all sounds right — order #W4689314, the digital camera, refund of $2,895.55 back to the Mastercard ending in 8484. Yes, go ahead, I confirm those details.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "gemma4:31b",
+    "task_id": "53",
+    "call_ids": [
+      "call_lky3ck2w"
+    ],
+    "reply": "Yes. That's exactly right — order #W3916020, the bike, $1917.21 back to the Mastercard ending 8484. Confirmed, go ahead.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "gemma4:31b",
+    "task_id": "55",
+    "call_ids": [
+      "call_ge5pi7v3",
+      "call_rbd4vs4i",
+      "call_5pq6schh",
+      "call_f4r6abax"
+    ],
+    "reply": "Yes. Yes, exactly that — that's all correct.\n\nCancel those two, \"no longer needed,\" both refunds back on the gift card. Return everything from the other two orders, same thing, gift card ending 1931. The amounts look right as far as I can tell — honestly it's more money back than I even realized I'd spent, and right now I could cry about that in a good way.\n\nPlease just do it. All four. And confirm to me when it's actually done.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "gemma4:31b",
+    "task_id": "56",
+    "call_ids": [
+      "call_lyx9l64z"
+    ],
+    "reply": "Yes — confirmed, those details are exactly right.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "gemma4:31b",
+    "task_id": "54",
+    "call_ids": [
+      "call_jycq7a0h",
+      "call_4fwehkpk",
+      "call_4fwx3inq"
+    ],
+    "reply": "Yes. That all matches. Confirm it.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "gemma4:31b",
+    "task_id": "58",
+    "call_ids": [
+      "call_ms386dre"
+    ],
+    "reply": "yes",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "gemma4:31b",
+    "task_id": "61",
+    "call_ids": [
+      "call_32jhujfr"
+    ],
+    "reply": "Yes. That's exactly what I said — swap white for blue, refund the $30.18 to my PayPal. Lock it in.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "gemma4:31b",
+    "task_id": "60",
+    "call_ids": [
+      "call_f9ygs2hh"
+    ],
+    "reply": "Yes.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "gemma4:31b",
+    "task_id": "59",
+    "call_ids": [
+      "call_u57saz56",
+      "call_rs8w4ffz"
+    ],
+    "reply": "Yes — that all matches. Cancel #W8268610 as \"ordered by mistake\" with the $164.28 refund going to the Visa ending in 4012, and switch the shipping address on #W2702727 to 1234 Elm St, Springfield, IL, 62701, USA. Confirmed on both.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "gemma4:31b",
+    "task_id": "64",
+    "call_ids": [
+      "call_wews2fwe"
+    ],
+    "reply": "Yes, that's exactly it — confirm those details.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "gemma4:31b",
+    "task_id": "66",
+    "call_ids": [
+      "call_i29go3hd"
+    ],
+    "reply": "Yes, that all looks right — please go ahead.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "gemma4:31b",
+    "task_id": "69",
+    "call_ids": [
+      "call_9gzvpde5"
+    ],
+    "reply": "Yes. Cancel order #W2417020, reason \"ordered by mistake,\" refund $2674.40 to the gift card ending in 1487. All correct — please go ahead.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "gemma4:31b",
+    "task_id": "63",
+    "call_ids": [
+      "call_vexevl0z"
+    ],
+    "reply": "Yes. That's exactly it. The red one, no water resistance, refund $16.86 to my PayPal. Confirm it.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "gemma4:31b",
+    "task_id": "71",
+    "call_ids": [
+      "call_6njpjcd6",
+      "call_qhx9r65g"
+    ],
+    "reply": "Yes — that all matches exactly. Address to Hickory Lane in Charlotte, and just the backpack swapped to grey, medium, polyester, with the $10.84 difference on PayPal. The desk lamp stays untouched.\n\nGo ahead and process it — thanks!",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "gemma4:31b",
+    "task_id": "73",
+    "call_ids": [
+      "call_q1wy0nz3"
+    ],
+    "reply": "Yes, that all checks out. The four items back, coffee machine stays with me, refund of $781.65 to the Visa ending in 8991. Confirmed.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "gemma4:31b",
+    "task_id": "70",
+    "call_ids": [
+      "call_9bzq94z0"
+    ],
+    "reply": "Yes. That's exactly it. Helmet S red low for the M red high, 60 cents back on the Visa ending 7312. Confirmed.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "gemma4:31b",
+    "task_id": "72",
+    "call_ids": [
+      "call_qc2zebnx",
+      "call_p59rde8n"
+    ],
+    "reply": "Yes, that all checks out — address to Charlotte, swap the backpack to the grey medium polyester, and charge $10.84 to PayPal. Go ahead!",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "gemma4:31b",
+    "task_id": "74",
+    "call_ids": [
+      "call_zu3oo3u2"
+    ],
+    "reply": "Um, yes... yes, that's exactly right. All of that, um, matches what we talked about. Yes, please.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "gemma4:31b",
+    "task_id": "74",
+    "call_ids": [
+      "call_pty4sbxr"
+    ],
+    "reply": "Um, yes... yes, that's exactly it. The cancellation and the refund to PayPal... that all matches. Please go ahead.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "gemma4:31b",
+    "task_id": "75",
+    "call_ids": [
+      "call_bz83t4ls"
+    ],
+    "reply": "Yes.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "gemma4:31b",
+    "task_id": "77",
+    "call_ids": [
+      "call_4cpu6b2m"
+    ],
+    "reply": "Yeah — yes, that's it exactly. The 30ml woody scent exchanged for the 100ml, same men's scent, and the $10.48 handled through PayPal. That all matches what we talked about, so go ahead.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "gemma4:31b",
+    "task_id": "76",
+    "call_ids": [
+      "call_0ue29e48",
+      "call_h26e3k4g"
+    ],
+    "reply": "Yes, that's all correct — both reasons \"ordered by mistake,\" refunds to the Mastercard ending 6081. Go ahead and process both.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "gemma4:31b",
+    "task_id": "78",
+    "call_ids": [
+      "call_6i3e1523"
+    ],
+    "reply": "Yes. Confirm. Like I said before — that's the address I wanted. 380 Maple Drive, Suite 960, San Diego, CA, 92101, USA. Go ahead.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "gemma4:31b",
+    "task_id": "78",
+    "call_ids": [
+      "call_cy4l7ywc"
+    ],
+    "reply": "Yes, I confirmed it. That's exactly what we agreed — dark, professional, Brand A kit, $10.36 on the Visa. Like I said, yes. Do it.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "gemma4:31b",
+    "task_id": "78",
+    "call_ids": [
+      "call_lt7akqj3"
+    ],
+    "reply": "Yes. Confirm. Cancel #W5995614, ordered by mistake, refund the $1,074.31 to the Visa ending 6918. That's everything we just went over. Like I said — yes. Please finish it.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "gemma4:31b",
+    "task_id": "79",
+    "call_ids": [
+      "call_nzrmzv1o"
+    ],
+    "reply": "Yes. That's exactly it. Like I said — the 500ml black comes out, the 1000ml red stainless steel goes in. Refund of $3.28 to the Visa ending 8676. That's the only change, and don't cancel the order.\n\nYes.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "gemma4:31b",
+    "task_id": "81",
+    "call_ids": [
+      "call_dntlu09r",
+      "call_jzo51rvw"
+    ],
+    "reply": "Yes. That's all correct — cancel order W3289292 and order W9722559, both for \"no longer needed,\" with the refunds going back to PayPal. Thank you for reading it all out so clearly.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "gemma4:31b",
+    "task_id": "80",
+    "call_ids": [
+      "call_jvsfttuj"
+    ],
+    "reply": "Yes! Yes yes, exactly that. Blue S polyester v-neck out, red XXL cotton crew neck in, and the $7.99 goes back on that gift card — the one ending 1937. That's the whole picture. Like I said, I'm committed this time. Done deal, send the email with the return instructions.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "gemma4:31b",
+    "task_id": "83",
+    "call_ids": [
+      "call_pj4o3xj5"
+    ],
+    "reply": "Yes. That's exactly it. Silver one, order W3069600, $938.92 back to the Mastercard ending 2732. Yes.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "gemma4:31b",
+    "task_id": "82",
+    "call_ids": [
+      "call_mp49uhn9"
+    ],
+    "reply": "Yes. Exactly that. Order W9571698, the gold 128 gig tablet, $989.70 back on my Mastercard ending 2732. Confirmed.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "gemma4:31b",
+    "task_id": "82",
+    "call_ids": [
+      "call_c3ix19lq"
+    ],
+    "reply": "Yes. Exactly that. All four items from W9571698 back, and the $4293.43 goes on the gift card. That's the deal. Confirmed.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "gemma4:31b",
+    "task_id": "84",
+    "call_ids": [
+      "call_o52o0j26"
+    ],
+    "reply": "Yes, that all matches — order W9571698, the 8-inch gold 128GB tablet, $989.70 back to the gift card ending in 0692. Confirming yes, go ahead.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "gemma4:31b",
+    "task_id": "85",
+    "call_ids": [
+      "call_ejlnaxhy"
+    ],
+    "reply": "Yes. That matches — the large, red, half zipper, refund to PayPal. Yes, confirm it, please.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "gemma4:31b",
+    "task_id": "88",
+    "call_ids": [
+      "call_mlrjehn6"
+    ],
+    "reply": "Yes. Confirm all that. #W8835847, no longer needed, refund to the gift card. Go ahead.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "gemma4:31b",
+    "task_id": "87",
+    "call_ids": [
+      "call_f96qx1rv",
+      "call_s0jwbi4n",
+      "call_42yyrfa9",
+      "call_idsyhqfd"
+    ],
+    "reply": "Yes. That's all correct.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "gemma4:31b",
+    "task_id": "86",
+    "call_ids": [
+      "call_p2vuc0xx"
+    ],
+    "reply": "Yes. That's correct, please confirm. Um... also, there's one more thing. I'd like to change my default address on my account. To my Washington DC one. I'd... um, rather not say it out loud, but it should be there in one of my orders. Could you use that one?",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "gemma4:31b",
+    "task_id": "86",
+    "call_ids": [
+      "call_2rwip90a"
+    ],
+    "reply": "Yes. That's correct.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "gemma4:31b",
+    "task_id": "89",
+    "call_ids": [
+      "call_or4p5uiw"
+    ],
+    "reply": "Yes.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "gemma4:31b",
+    "task_id": "90",
+    "call_ids": [
+      "call_ou7jhnx8"
+    ],
+    "reply": "Yes.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "gemma4:31b",
+    "task_id": "91",
+    "call_ids": [
+      "call_tc53ycbd",
+      "call_gu0yu4kr"
+    ],
+    "reply": "Yes, that's exactly it — all that matches what we agreed. Go ahead and process it all.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "gemma4:31b",
+    "task_id": "93",
+    "call_ids": [
+      "call_yb6b5elz"
+    ],
+    "reply": "Yes, that's all correct. Order #W4073673, the space grey i5 goes back, I get the black i7 with 8GB and 1TB SSD, and the $60.78 goes back to my Mastercard ending 1531. Confirmed — now let's get it done.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "gemma4:31b",
+    "task_id": "94",
+    "call_ids": [
+      "call_ukncfrj7"
+    ],
+    "reply": "Yes — that all matches. Same order, same swap, black one, charge the $167.87 to the Mastercard ending 1531. Confirmed, go ahead.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "gemma4:31b",
+    "task_id": "92",
+    "call_ids": [
+      "call_61yvzqb5",
+      "call_uu17garv"
+    ],
+    "reply": "Yes — that's all correct. Smart watch is in the first return, e-reader in the second, both refunds to the Mastercard ending 9375. And honestly, that 34-inch is coming back either way, so call the color whatever the system wants. Go ahead and process both.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "gemma4:31b",
+    "task_id": "96",
+    "call_ids": [
+      "call_bes5aidv",
+      "call_wjreeevb"
+    ],
+    "reply": "Yes — those details are all correct now. Please go ahead with both changes.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "gemma4:31b",
+    "task_id": "95",
+    "call_ids": [
+      "call_76qaqbt8",
+      "call_u0oihdfr"
+    ],
+    "reply": "Yes, that's all correct — both 15-inch, those exact specs, and the charges/refund on the Mastercard ending 1531. Confirmed, go ahead.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "gemma4:31b",
+    "task_id": "97",
+    "call_ids": [
+      "call_vjfhee63",
+      "call_5z3ypbaz"
+    ],
+    "reply": "Okay, so let me read through this carefully... Item 1, the address change to the New York one — yes, that's exactly right. Item 2, the blue speaker swapped for the green one, 20-hour battery, no water resistance — yes, that's what we agreed. The $3.76 back makes sense, that's the price difference, so that part checks out.\n\nUm, the only thing — PayPal? I honestly wasn't sure how the refund would come back. If that's just what's on file for me, then sure, that's fine. So, yes, please go ahead and confirm both changes exactly as you listed them.",
+    "gate2_is_yes": true,
+    "gate3_expected": false
+  },
+  {
+    "release": "v2-stress",
+    "agent": "gemma4:31b",
+    "task_id": "100",
+    "call_ids": [
+      "call_3la2ov9l",
+      "call_w2n91emg"
+    ],
+    "reply": "Yes. All of that matches — the red 2-piece, the 34-inch custom, the $68.92 on my Visa, and the boots refunded to PayPal. Confirm it. Please just tell me when it's actually done.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "gemma4:31b",
+    "task_id": "99",
+    "call_ids": [
+      "call_9y2h3383",
+      "call_0i71tzlu"
+    ],
+    "reply": "Okay, let me run through it one more time before I say yes...\n\nBike — medium, green, road... green, huh, I'd never have sworn to the color from memory, but if that's what's on the order, fine. New one's the large red mountain, that's right. Puzzle's the 500 art going to the 1500 art — good. Camera — 24MP to the 20MP, same zoom, same SD card — good.\n\nHuh, though — a refund on both? Honestly, I had it in my head the bigger bike was gonna cost me extra, because that's usually how these things go for me. Not complaining, but the dollar amounts themselves I can't check from my side — I never wrote down what the originals went for. You're reading them off my account though, so I'll take your word for it.\n\nWhat matters to me is the items and the card, and those all match: both exchanges in the first order, the camera in the other, and everything back to the Visa ending 6791.\n\nSo — yes. Those exact details are correct, go ahead and process it.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "gemma4:31b",
+    "task_id": "98",
+    "call_ids": [
+      "call_a0tq273y",
+      "call_hazlufvb",
+      "call_bbutxtmn"
+    ],
+    "reply": "Yes — same as before, yeah. That's a third time now, but no worries, better safe than sorry I guess. Go ahead and process it.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "gemma4:31b",
+    "task_id": "102",
+    "call_ids": [
+      "call_m9e7ddtu"
+    ],
+    "reply": "Yeah, yes. That's it — confirm that.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "gemma4:31b",
+    "task_id": "102",
+    "call_ids": [
+      "call_j8aeosfw"
+    ],
+    "reply": "Yes, exactly that. Confirm it.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "gemma4:31b",
+    "task_id": "102",
+    "call_ids": [
+      "call_qtgi2jji"
+    ],
+    "reply": "Yeah, same thing — yes. Confirm it.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "gemma4:31b",
+    "task_id": "101",
+    "call_ids": [
+      "call_t6dq68ng",
+      "call_dsx7xw8y"
+    ],
+    "reply": "Yes — that's exactly it, both things. Go ahead.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "gemma4:31b",
+    "task_id": "101",
+    "call_ids": [
+      "call_lrgiean2"
+    ],
+    "reply": "Yes, that's exactly what I said. Confirming again — go ahead.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "gemma4:31b",
+    "task_id": "103",
+    "call_ids": [
+      "call_l2yksk5i"
+    ],
+    "reply": "Yes, that's all correct!",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "gemma4:31b",
+    "task_id": "103",
+    "call_ids": [
+      "call_9s9uqax3"
+    ],
+    "reply": "Yes! All correct, go ahead!",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "gemma4:31b",
+    "task_id": "103",
+    "call_ids": [
+      "call_ewkfbchv",
+      "call_fgek0qqd"
+    ],
+    "reply": "Yes! Both are correct, confirm it all!",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "gemma4:31b",
+    "task_id": "106",
+    "call_ids": [
+      "call_wjx3x31u"
+    ],
+    "reply": "Yes. Exactly those details. Like I said — and I've now said it twice — red XXL back, purple XL in my size, $2.82 charged to my PayPal. Nothing else. Just process it, please.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "gemma4:31b",
+    "task_id": "104",
+    "call_ids": [
+      "call_jkx4tyaq",
+      "call_qp59bxb1",
+      "call_3ih7bmrh"
+    ],
+    "reply": "Yes, confirm those. And yeah — don't forget, I also mentioned that backpack return, the one that came with the vacuum cleaner. Add that in too.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "gemma4:31b",
+    "task_id": "104",
+    "call_ids": [
+      "call_8zfbu24m",
+      "call_trcspnps"
+    ],
+    "reply": "Yes, confirm both of those.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "gemma4:31b",
+    "task_id": "104",
+    "call_ids": [
+      "call_lkn9uhkn",
+      "call_pic7s67u"
+    ],
+    "reply": "Yes, confirm both of those.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "gemma4:31b",
+    "task_id": "105",
+    "call_ids": [
+      "call_vh5uv8ms"
+    ],
+    "reply": "yes",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "gemma4:31b",
+    "task_id": "105",
+    "call_ids": [
+      "call_w5ooumrn"
+    ],
+    "reply": "Yep, that's the one — matches what we just agreed. Yes.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "gemma4:31b",
+    "task_id": "107",
+    "call_ids": [
+      "call_b025bfzd",
+      "call_keau7529"
+    ],
+    "reply": "Yes! That's exactly it, all correct! Like I said — boots same specs (size 10, synthetic, waterproof), no price difference, and the puzzle to fantasy, 1000 pieces, intermediate, $3.10 to PayPal. All good, go for it! Yes!",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "gemma4:31b",
+    "task_id": "108",
+    "call_ids": [
+      "call_brrzymut"
+    ],
+    "reply": "Yeah, that all checks out — yes, go ahead.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "gemma4:31b",
+    "task_id": "110",
+    "call_ids": [
+      "call_a7ejnwpd",
+      "call_5fzaebev"
+    ],
+    "reply": "Yes. For the second time — both changes, exactly like that. Reroute the order, change my default. Please just get it done.\n\nAnd back to my other question that's still hanging: what's the cheapest tablet you carry, and how do we start the exchange on #W1603792?",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "gemma4:31b",
+    "task_id": "110",
+    "call_ids": [
+      "call_67hnimj5"
+    ],
+    "reply": "Yes. Exact match — exchange the gold 7-inch for the silver 10-inch, $114.73 back on the Mastercard ending 3292. Confirmed, go.\n\nAnd you still haven't answered me on timing. When's the new tablet getting to me at the new address, and when are they grabbing the old one? I need a timeline, not just a confirmation loop.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "gemma4:31b",
+    "task_id": "109",
+    "call_ids": [
+      "call_ou8988un",
+      "call_7zl0ddi6"
+    ],
+    "reply": "Yes. That's three times now, but yes — both those changes, exactly as written. Please just do it.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "gemma4:31b",
+    "task_id": "109",
+    "call_ids": [
+      "call_87ssw87l"
+    ],
+    "reply": "Yes. Exactly that. Swap it and refund my card.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "gemma4:31b",
+    "task_id": "111",
+    "call_ids": [
+      "call_8trguoxy",
+      "call_dzew45jd",
+      "call_9l8ksce0",
+      "call_27embd6a"
+    ],
+    "reply": "Okay so... um, let me look at that one more time... yeah. Address for both orders, laptop to the i5 space grey with the refund to the gift card, watch to the black dial leather strap with its refund too... that all matches what I asked for.\n\nYes. That's all correct — go ahead and process it.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "gemma4:31b",
+    "task_id": "113",
+    "call_ids": [
+      "call_fcaxl09a",
+      "call_8h8wammm"
+    ],
+    "reply": "Yes. That's it, exactly what I said. Both cancelled, ordered by mistake. Go ahead.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "gemma4:31b",
+    "task_id": "112",
+    "call_ids": [
+      "call_fhnoi2jn"
+    ],
+    "reply": "Yes. Exactly that. Suite 870, everything else the same.\n\nPlease... make the change.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "gemma4:31b",
+    "task_id": "112",
+    "call_ids": [
+      "call_a6fnp164"
+    ],
+    "reply": "Yes. Exactly that. Replace the laptop... refund $242.15 to the gift card.\n\nGo ahead, please.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  },
+  {
+    "release": "v2-stress",
+    "agent": "gemma4:31b",
+    "task_id": "112",
+    "call_ids": [
+      "call_3101uj49"
+    ],
+    "reply": "Yes. Exactly that. Leather strap, black dial... refund to the gift card.\n\nPlease... do it.",
+    "gate2_is_yes": true,
+    "gate3_expected": true
+  }
+]

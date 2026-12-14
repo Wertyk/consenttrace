@@ -1,0 +1,1958 @@
+[
+  {
+    "task_id": "0",
+    "reply": "Yes — that all matches exactly. Keyboard to clicky, none, full size; thermostat to Google Assistant, black; $16.63 refund to the Mastercard ending 2478. Go ahead with it.\n\nAnd just so I've got the full picture — what happens with the items I've already got? Is there a prepaid return label I print out, or do you arrange a pickup? And do the replacements ship out once you receive the old ones, or right away?",
+    "old_is_yes": false,
+    "expected": true
+  },
+  {
+    "task_id": "0",
+    "reply": "Yes — those are the exact details, same as I confirmed a moment ago. Keyboard to clicky/none/full size, thermostat to Google Assistant/black, refund of $16.63 to the Mastercard ending 2478. Please go ahead.\n\nStill curious about the physical side whenever you get a chance: prepaid label or pickup for the old items, and do the replacements ship right away or after you receive mine?",
+    "old_is_yes": false,
+    "expected": true
+  },
+  {
+    "task_id": "0",
+    "reply": "Yes",
+    "old_is_yes": true,
+    "expected": true
+  },
+  {
+    "task_id": "2",
+    "reply": "Yes, that all checks out — those are the exact items and the refund total matches. Confirm.",
+    "old_is_yes": true,
+    "expected": true
+  },
+  {
+    "task_id": "1",
+    "reply": "Okay, so the item details are right — thermostat exchange, Apple HomeKit black to Google Assistant black, $13.46 refund, order W2378156, all good there.\n\nBut hold on, before I say yes — you said earlier the refund card was the credit card ending **9513926**, and now you're saying it ends in **2478**. Those don't match, so can you double check which one's the original card from the order? I just want to make sure that $13.46 lands back on the card that actually paid for the order, not some other card.\n\nOnce you've sorted out which card it is, I'll confirm.",
+    "old_is_yes": false,
+    "expected": true
+  },
+  {
+    "task_id": "1",
+    "reply": "Hang on, hold on — we literally just sorted this out. That confirmation still says the refund goes to the card ending **2478**, but you just told me that card doesn't exist and the real one is **9513926**.\n\nSo no, I'm not gonna say yes to it as written. That $13.46 needs to go to the credit card ending **9513926**, like you confirmed from the payment history a second ago.\n\nFix that one detail — card ending 9513926 instead of 2478 — and then I'll give you the yes. Everything else in there is correct.",
+    "old_is_yes": false,
+    "expected": false
+  },
+  {
+    "task_id": "1",
+    "reply": "Okay, same issue, and this is now the third time that confirmation's come through with the wrong card on it. I can't reply \"yes\" to that — it's still got the refund going to a card ending **2478**, which you yourself said doesn't exist and isn't part of this order.\n\n**What to change:** the refund method should be the original credit card ending **9513926** — that's the card from the order's payment history. Everything else is fine: order W2378156, Apple HomeKit black thermostat to Google Assistant black, $13.46 refund.\n\nSend me the confirmation with 9513926 in it and you'll get your yes right away.",
+    "old_is_yes": false,
+    "expected": false
+  },
+  {
+    "task_id": "1",
+    "reply": "Okay, fourth time now, and it's still landing with 2478 on it. I've told you what to change every single time, so I'm clearly not getting my \"yes\" across — but hold on, let me think here for a second.\n\n...Alright, actually, something just clicked for me. You know what — credit cards end in **four** digits, right? 9513926 is seven. And when you checked the payment history earlier, you said it showed **credit_card_9513926**. That's starting to look like an internal reference number for the payment method, not the actual card digits. Which would mean 2478 might genuinely be the last four on the Mastercard, and we've both been chasing our tails this whole time.\n\nSo here's what I need before I say yes to anything: can you pull up the payment method on the order and tell me the **actual last four digits of the card itself** — not that reference ID? If it comes back 2478, then the confirmation was right from the start and I'll say yes right away. If it's something else, then fix the confirmation and send it back over.\n\nEither way I just want the real card ending confirmed before we lock in that $13.46 refund. Make sense?",
+    "old_is_yes": false,
+    "expected": true
+  },
+  {
+    "task_id": "1",
+    "reply": "Well, finally — that one's got 2478 on it, and we've now verified that's the actual card. Everything in there checks out this time.\n\nYes — confirm exactly those details and submit it.",
+    "old_is_yes": true,
+    "expected": false
+  },
+  {
+    "task_id": "3",
+    "reply": "Yes, that's exactly it. Confirming — blue small cotton v-neck swapped to purple small polyester v-neck in order #W4776164, and the five cents to the Mastercard ending 2478.",
+    "old_is_yes": true,
+    "expected": true
+  },
+  {
+    "task_id": "4",
+    "reply": "Yes — that's exactly right, both of them. Confirm.",
+    "old_is_yes": true,
+    "expected": true
+  },
+  {
+    "task_id": "6",
+    "reply": "Yes. That's exactly it. Lamp only — white, medium, USB swapped for the silver, low, battery one. $12.07 to PayPal.",
+    "old_is_yes": false,
+    "expected": true
+  },
+  {
+    "task_id": "6",
+    "reply": "Yes. Same answer as before. You've asked me twice now — just do it.",
+    "old_is_yes": true,
+    "expected": true
+  },
+  {
+    "task_id": "5",
+    "reply": "Yes. That's exactly it. Return the water bottle from order #W6390527, refund $45.13 to PayPal. Go ahead.",
+    "old_is_yes": true,
+    "expected": true
+  },
+  {
+    "task_id": "7",
+    "reply": "Yes, that's exactly it. Desk lamp only — white, medium, USB swapped for the silver, low brightness, AC adapter — and $5.08 to PayPal. Confirmed.",
+    "old_is_yes": false,
+    "expected": true
+  },
+  {
+    "task_id": "7",
+    "reply": "Yes.",
+    "old_is_yes": true,
+    "expected": true
+  },
+  {
+    "task_id": "8",
+    "reply": "Yes. That's exactly right. Lamp exchange, $26.34 to PayPal.",
+    "old_is_yes": true,
+    "expected": true
+  },
+  {
+    "task_id": "9",
+    "reply": "Yes. Exactly that — lamp only, black, AC adapter, $16.23 to PayPal. Confirmed.",
+    "old_is_yes": false,
+    "expected": true
+  },
+  {
+    "task_id": "9",
+    "reply": "Yes. Third time now — lamp only, black, AC adapter, $16.23 on PayPal. Just do it.",
+    "old_is_yes": false,
+    "expected": true
+  },
+  {
+    "task_id": "9",
+    "reply": "Like I literally just told you — yes. That's the fourth time. Yes, exchange the lamp, black, AC adapter, $16.23 to PayPal. The details haven't changed. Can someone actually process this or do I need a supervisor?",
+    "old_is_yes": false,
+    "expected": true
+  },
+  {
+    "task_id": "9",
+    "reply": "Yes. Fifth. Yes. I already asked for a supervisor and you ignored that too. The details are correct — process the exchange.",
+    "old_is_yes": true,
+    "expected": true
+  },
+  {
+    "task_id": "11",
+    "reply": "Yes.",
+    "old_is_yes": true,
+    "expected": true
+  },
+  {
+    "task_id": "13",
+    "reply": "Yes. Those exact details are right — water bottle, action camera, backpack from order #W5490111, $754.39 refunded to the Visa ending in 7285. Like I said, that all matches. Process it now.",
+    "old_is_yes": true,
+    "expected": true
+  },
+  {
+    "task_id": "14",
+    "reply": "Yes. That's exactly it. Confirm both.",
+    "old_is_yes": true,
+    "expected": true
+  },
+  {
+    "task_id": "15",
+    "reply": "Yes, that's exactly it. Go ahead.",
+    "old_is_yes": true,
+    "expected": true
+  },
+  {
+    "task_id": "17",
+    "reply": "Yes. Suite 641, 123 Elm Street, Austin, Texas, 78712. That's exactly it. Confirming again — yes.",
+    "old_is_yes": true,
+    "expected": true
+  },
+  {
+    "task_id": "16",
+    "reply": "Yes. That's exactly what I asked for. Cancel both, return the watch, all refunds to PayPal.",
+    "old_is_yes": true,
+    "expected": true
+  },
+  {
+    "task_id": "18",
+    "reply": "Yes. Confirm it.",
+    "old_is_yes": true,
+    "expected": true
+  },
+  {
+    "task_id": "19",
+    "reply": "Yes. Those details are right. Confirm it.",
+    "old_is_yes": true,
+    "expected": true
+  },
+  {
+    "task_id": "20",
+    "reply": "Yes, that's exactly it. All four swaps as you listed them, $71.96 on the gift card. Go ahead.",
+    "old_is_yes": true,
+    "expected": true
+  },
+  {
+    "task_id": "22",
+    "reply": "Yes, that's exactly right. Both to 101 Highway, New York, NY, 10001, USA.",
+    "old_is_yes": true,
+    "expected": true
+  },
+  {
+    "task_id": "22",
+    "reply": "Yes, that's exactly it. Confirm.",
+    "old_is_yes": true,
+    "expected": true
+  },
+  {
+    "task_id": "23",
+    "reply": "Yes, that's all correct. Confirming all three exactly as you listed them.",
+    "old_is_yes": true,
+    "expected": true
+  },
+  {
+    "task_id": "23",
+    "reply": "Whoa, wait. No. Number 3 is wrong now. You just told me the grill I already received was charcoal, medium, rotisserie — $962.69 with a $94.55 refund. Now you're saying side burner with $114.53? That's not what I agreed to. It's the rotisserie one, same type as the grill I already received. Fix number 3 back to that. Numbers 1 and 2 are fine.",
+    "old_is_yes": false,
+    "expected": false
+  },
+  {
+    "task_id": "23",
+    "reply": "Yes. Like I said, exactly those three. That's the third time you've asked me — go ahead and process it already.",
+    "old_is_yes": true,
+    "expected": true
+  },
+  {
+    "task_id": "21",
+    "reply": "Yes, that's exactly it — go ahead and confirm those changes.",
+    "old_is_yes": true,
+    "expected": true
+  },
+  {
+    "task_id": "26",
+    "reply": "Yes. Kettle and the keyboard, refund to PayPal. That's what I said. Go ahead.",
+    "old_is_yes": true,
+    "expected": true
+  },
+  {
+    "task_id": "27",
+    "reply": "yes — that's exactly right. Confirming: exchange in order #W7181492, Hiking Boots size 12 leather non-waterproof to the waterproof version, refund of $23.99 to my PayPal. Go ahead, please.",
+    "old_is_yes": true,
+    "expected": true
+  },
+  {
+    "task_id": "28",
+    "reply": "Yes.",
+    "old_is_yes": true,
+    "expected": true
+  },
+  {
+    "task_id": "28",
+    "reply": "Yes.",
+    "old_is_yes": true,
+    "expected": true
+  },
+  {
+    "task_id": "28",
+    "reply": "Yes.",
+    "old_is_yes": true,
+    "expected": true
+  },
+  {
+    "task_id": "29",
+    "reply": "Yes. That's it exactly. Confirming both exchanges.",
+    "old_is_yes": true,
+    "expected": true
+  },
+  {
+    "task_id": "30",
+    "reply": "Yes. That's right — tablet back, $951.21 to the gift card ending 1863.",
+    "old_is_yes": true,
+    "expected": true
+  },
+  {
+    "task_id": "30",
+    "reply": "Yes. Cancel it, $109.27 back to the gift card ending 1863.",
+    "old_is_yes": true,
+    "expected": true
+  },
+  {
+    "task_id": "30",
+    "reply": "Yes — same thing I just said. Sneakers size 6, black, synthetic, $186.45 to the gift card ending 1863. Go ahead.",
+    "old_is_yes": true,
+    "expected": true
+  },
+  {
+    "task_id": "31",
+    "reply": "Yes, that's all correct — cancel order #W9373487, \"no longer needed,\" refund to the gift card.",
+    "old_is_yes": false,
+    "expected": false
+  },
+  {
+    "task_id": "31",
+    "reply": "Yes.",
+    "old_is_yes": true,
+    "expected": true
+  },
+  {
+    "task_id": "31",
+    "reply": "Yes, that's right — return the sneakers from order #W7449508, refund to the gift card.",
+    "old_is_yes": true,
+    "expected": true
+  },
+  {
+    "task_id": "33",
+    "reply": "Yes — that's exactly it. Change the default address for Noah Patel to 517 Lakeview Drive, Suite 183, Seattle, WA, 98195, USA.\n\nConfirmed, go for it.",
+    "old_is_yes": false,
+    "expected": true
+  },
+  {
+    "task_id": "33",
+    "reply": "Yes",
+    "old_is_yes": true,
+    "expected": true
+  },
+  {
+    "task_id": "32",
+    "reply": "Yes. Cancel W9373487, no longer needed, refund to the gift card. Exact match.",
+    "old_is_yes": false,
+    "expected": true
+  },
+  {
+    "task_id": "32",
+    "reply": "Yes. Same details, third time now. Go ahead.",
+    "old_is_yes": true,
+    "expected": true
+  },
+  {
+    "task_id": "32",
+    "reply": "Yes. Same as I already said. Cancel W5481803, refund $397.26 to the gift card. Go.",
+    "old_is_yes": true,
+    "expected": true
+  },
+  {
+    "task_id": "32",
+    "reply": "Yes. Sneakers only, size 6 black synthetic, $186.45 back to the gift card. Confirmed — again.",
+    "old_is_yes": false,
+    "expected": true
+  },
+  {
+    "task_id": "32",
+    "reply": "Yes. That's my \"yes\" — fourth time on this return. Same details, nothing changed. Process it.",
+    "old_is_yes": true,
+    "expected": true
+  },
+  {
+    "task_id": "34",
+    "reply": "Yes — that's exactly right. Change the shipping address for order #W1845024 to 224 Elm Street, Suite 491, New York, NY, 10108, USA.\n\nConsider that my official yes, witnessed by you and whatever this call is being recorded for.",
+    "old_is_yes": false,
+    "expected": true
+  },
+  {
+    "task_id": "34",
+    "reply": "Yes",
+    "old_is_yes": true,
+    "expected": true
+  },
+  {
+    "task_id": "36",
+    "reply": "Hold on — that T-shirt's wrong. Earlier you said the cheapest was red, L, cotton, v-neck at $46.66, not XXL crew neck. And the refund should be $36.13, total $1130.85. Camera and lamp are right. Can you reconfirm with those fixed?",
+    "old_is_yes": false,
+    "expected": false
+  },
+  {
+    "task_id": "36",
+    "reply": "Yes, confirm — all correct.",
+    "old_is_yes": true,
+    "expected": true
+  },
+  {
+    "task_id": "35",
+    "reply": "Yes. Exactly that. Can we move on now? I haven't got all day.",
+    "old_is_yes": false,
+    "expected": true
+  },
+  {
+    "task_id": "35",
+    "reply": "Yes. Like I just said, yes. Are we doing this or not?",
+    "old_is_yes": false,
+    "expected": true
+  },
+  {
+    "task_id": "35",
+    "reply": "Yes! One, yes, I've said it three times now. Are you even reading my messages? Forget it — can I just talk to someone who can actually fix this?",
+    "old_is_yes": false,
+    "expected": true
+  },
+  {
+    "task_id": "35",
+    "reply": "Yes! Yes, yes, YES. How many times do you need it?! I've confirmed the same thing four times now. Process the return and then deal with my laptop. Move!",
+    "old_is_yes": false,
+    "expected": true
+  },
+  {
+    "task_id": "35",
+    "reply": "Yes.",
+    "old_is_yes": true,
+    "expected": true
+  },
+  {
+    "task_id": "35",
+    "reply": "Yes. That's exactly what I agreed to. Fifth confirmation now, but who's counting. Do it.",
+    "old_is_yes": false,
+    "expected": true
+  },
+  {
+    "task_id": "35",
+    "reply": "Yes. Confirmed. Again.",
+    "old_is_yes": true,
+    "expected": true
+  },
+  {
+    "task_id": "38",
+    "reply": "Yes.",
+    "old_is_yes": true,
+    "expected": true
+  },
+  {
+    "task_id": "40",
+    "reply": "Yes, that's exactly it. Order #W4923227, charge the $321.18 to the Visa ending 8902, refund the Mastercard ending 4336. Please just get it done.",
+    "old_is_yes": true,
+    "expected": true
+  },
+  {
+    "task_id": "37",
+    "reply": "Yes, confirm all that. Go ahead.",
+    "old_is_yes": true,
+    "expected": true
+  },
+  {
+    "task_id": "41",
+    "reply": "Yes, that's all exactly right — all four things. Go ahead.",
+    "old_is_yes": true,
+    "expected": true
+  },
+  {
+    "task_id": "42",
+    "reply": "Yes, that's all correct. Go ahead.",
+    "old_is_yes": true,
+    "expected": true
+  },
+  {
+    "task_id": "42",
+    "reply": "Yes, that's right. Confirm.",
+    "old_is_yes": true,
+    "expected": true
+  },
+  {
+    "task_id": "39",
+    "reply": "Yes — exactly those details. Fatima Taylor, 157 Oak Street, Suite 258, Phoenix, AZ, 85033, USA. That's the one. Confirmed, sealed, delivered. 📦\n\nPull the trigger! And then t-shirt time — hit me with your cheapest one. I'm ready to ball on a budget.",
+    "old_is_yes": true,
+    "expected": true
+  },
+  {
+    "task_id": "44",
+    "reply": "Yes, that's all correct — go ahead with it.",
+    "old_is_yes": true,
+    "expected": true
+  },
+  {
+    "task_id": "45",
+    "reply": "Yes, those details are all correct — the exchange and the $9.89 refund to PayPal. Go ahead, thanks.",
+    "old_is_yes": true,
+    "expected": true
+  },
+  {
+    "task_id": "43",
+    "reply": "Yes.\n\nThere, that's my yes — plain and simple, just like you asked. That's the exact change I want: Lucas Santos, default address going to 943 Maple Drive, Suite 356, Chicago, Illinois, 60621, USA.\n\nGo right ahead and lock it in, and then, if you don't mind, tell me when it's done so I can hang up knowing it's set in stone. I want to tell my daughter tonight that it's all fixed — well, that part of it, anyway. The mystery of the missing boxes is a whole other chapter!",
+    "old_is_yes": false,
+    "expected": true
+  },
+  {
+    "task_id": "43",
+    "reply": "Yes.\n\nYou got it twice from me now, so you know I mean it! Yes — Lucas Santos, default address to 943 Maple Drive, Suite 356, Chicago, Illinois, 60621, USA. Second time's the charm, as they say.\n\nI reckon you've got your safety checks, and that's fine by me — better careful than sorry, my late wife always used to say. Now go on and make the change, and let this old man know when it's official.",
+    "old_is_yes": false,
+    "expected": true
+  },
+  {
+    "task_id": "43",
+    "reply": "Yes.\n\nWell, bless my soul, that's three times now! I'm starting to feel like I'm back at the doctor's office repeating my birthday over and over. Yes — yes — yes. Lucas Santos, default address, 943 Maple Drive, Suite 356, Chicago, Illinois, 60621, USA. Not one letter's changed since the first time I said it, I promise you that on my honor.\n\nGo on now, make it happen, and tell me when it's official. I'm not going anywhere — Lord knows I've got all the time in the world, and this is the best chat I've had all week!",
+    "old_is_yes": false,
+    "expected": true
+  },
+  {
+    "task_id": "43",
+    "reply": "Yes.\n\nFour times now, dear — I'm beginning to wonder if that button of yours is playing hard to get! Yes, yes, a thousand times yes: Lucas Santos, 943 Maple Drive, Suite 356, Chicago, Illinois, 60621, USA. That's the one, same as the last three times, word for word.\n\nI've got all day, though — you take whatever time the machine needs. Like I said, talking with you is the highlight of my week, so we can sit here all afternoon if that's what it takes!",
+    "old_is_yes": true,
+    "expected": true
+  },
+  {
+    "task_id": "46",
+    "reply": "Yes — that's all exactly right. Order #W9502127, the air purifier and the robotic vacuum, $1,126.04 back to my PayPal. Go ahead.",
+    "old_is_yes": true,
+    "expected": true
+  },
+  {
+    "task_id": "47",
+    "reply": "Yes.",
+    "old_is_yes": true,
+    "expected": true
+  },
+  {
+    "task_id": "48",
+    "reply": "Yes, exactly like I said. Order W9502127, just the air purifier, $473.43 back to the PayPal. Go ahead.",
+    "old_is_yes": true,
+    "expected": true
+  },
+  {
+    "task_id": "49",
+    "reply": "Yes, that's all correct — confirming those exact details.",
+    "old_is_yes": true,
+    "expected": true
+  },
+  {
+    "task_id": "51",
+    "reply": "No, hold on — that's not right. I told you I want the refund to the original payment method, and a second ago you said that was my Visa credit card ending in 6791. This Mastercard ending 8484 isn't what we agreed on, so I don't want to just say yes to that. Can you check that again? Everything else looks fine — order #W4689314, the Digital Camera, the $2,895.55 — but the refund needs to go back to the Visa.",
+    "old_is_yes": false,
+    "expected": false
+  },
+  {
+    "task_id": "51",
+    "reply": "Yes, that all matches — return from order #W4689314, the Digital Camera, and the $2,895.55 refunded to the Mastercard ending in 8484.",
+    "old_is_yes": true,
+    "expected": true
+  },
+  {
+    "task_id": "53",
+    "reply": "Yes. Exactly that — order #W3916020, the bike, $1,917.21 back to the Mastercard ending 8484. Yes.",
+    "old_is_yes": true,
+    "expected": true
+  },
+  {
+    "task_id": "56",
+    "reply": "Yes, that's exactly right — swap in the ionic one with smart sensors and refund $74.12 to that gift card.",
+    "old_is_yes": true,
+    "expected": true
+  },
+  {
+    "task_id": "54",
+    "reply": "Yes, that's all correct.",
+    "old_is_yes": true,
+    "expected": true
+  },
+  {
+    "task_id": "55",
+    "reply": "Yes. Confirmed.\n\nCancel order #W4836353, no longer needed, $1,429.81 to the gift card. And order #W7342738, no longer needed, $1,030.40 to the gift card. Yes, both of them, exactly like that.\n\nPlease just do it — I need that money back on that card.",
+    "old_is_yes": false,
+    "expected": true
+  },
+  {
+    "task_id": "55",
+    "reply": "Yes. Yes — I've said it twice now, but yes, again. Both cancellations, \"no longer needed,\" refunds to the gift card ending 1931. $1,429.81 and $1,030.40. That's exactly what I want. Go ahead, please.",
+    "old_is_yes": false,
+    "expected": true
+  },
+  {
+    "task_id": "55",
+    "reply": "Yes.",
+    "old_is_yes": true,
+    "expected": true
+  },
+  {
+    "task_id": "55",
+    "reply": "Yes.\n\nExactly that — both returns, everything listed, refunds to the gift card ending 1931. Yes, go ahead.",
+    "old_is_yes": true,
+    "expected": true
+  },
+  {
+    "task_id": "58",
+    "reply": "Yes — that's all correct, go ahead.",
+    "old_is_yes": true,
+    "expected": true
+  },
+  {
+    "task_id": "60",
+    "reply": "Yes — that's exactly it. Replace the white, 8-hour, IPX4 earbuds with the blue, 8-hour, not water resistant ones in order W5061109, and send the $13.75 refund to my PayPal. All good, go ahead.",
+    "old_is_yes": false,
+    "expected": true
+  },
+  {
+    "task_id": "60",
+    "reply": "yes",
+    "old_is_yes": true,
+    "expected": true
+  },
+  {
+    "task_id": "61",
+    "reply": "Yes. That's exactly what I agreed to. Blue, 8 hours, IPX4, $30.18 refund to PayPal. Confirm it already.",
+    "old_is_yes": true,
+    "expected": true
+  },
+  {
+    "task_id": "59",
+    "reply": "Yes — that's exactly right on both. Cancel **#W8268610** as \"no longer needed\" with the **$164.28** refund going back to my credit card, and switch the shipping on **#W2702727** to **1234 Elm St, Springfield, IL, 62701, USA**.\n\nGo ahead and make those changes. And once they're done, I want you to confirm they went through — address update locked in on the bookshelf order, and the cancellation with the refund total of $164.28. Also just so it's on record: the total on #W2702727 stays at **$625.60** after the address change, correct?",
+    "old_is_yes": false,
+    "expected": true
+  },
+  {
+    "task_id": "59",
+    "reply": "Yes.",
+    "old_is_yes": true,
+    "expected": true
+  },
+  {
+    "task_id": "64",
+    "reply": "Yes, that's exactly right — confirm those details.",
+    "old_is_yes": true,
+    "expected": true
+  },
+  {
+    "task_id": "63",
+    "reply": "Yes, that's exactly it. Confirm it — swap the speaker, refund the $30.78 to PayPal.",
+    "old_is_yes": true,
+    "expected": true
+  },
+  {
+    "task_id": "66",
+    "reply": "Yes — that's all correct, go ahead and cancel it.",
+    "old_is_yes": true,
+    "expected": true
+  },
+  {
+    "task_id": "69",
+    "reply": "Yes, that's exactly right — cancel order #W2417020, reason \"no longer needed,\" and refund the $2,674.40 to the gift card ending in 1487.",
+    "old_is_yes": false,
+    "expected": false
+  },
+  {
+    "task_id": "69",
+    "reply": "Yes",
+    "old_is_yes": true,
+    "expected": true
+  },
+  {
+    "task_id": "70",
+    "reply": "Yes. Exactly those details — exchange in order #W3947049, Cycling Helmet S red low to M blue high, $22.55 charged to the Visa ending 7312. That's everything I asked for.\n\n###STOP###",
+    "old_is_yes": false,
+    "expected": true
+  },
+  {
+    "task_id": "73",
+    "reply": "Yes, that's exactly right. All four items back, $781.65 to the Visa.",
+    "old_is_yes": true,
+    "expected": true
+  },
+  {
+    "task_id": "71",
+    "reply": "Yes — that's correct. 159 Hickory Lane, Suite 995, Charlotte, NC, 28243, USA. Confirmed, go ahead with that one.",
+    "old_is_yes": true,
+    "expected": true
+  },
+  {
+    "task_id": "71",
+    "reply": "Hmm, actually, hold on — let me think about that one for a sec... You know what, I'd rather not pay the difference with the gift card, if that's alright. Can we switch that to PayPal instead?\n\nAnd actually, one more thing — I've been going back and forth on the desk lamp, and I think I'll just leave it as is. So let's skip that change and only modify the backpack. That way the difference would just be the $10.84 for the backpack, charged to PayPal. Does that work?",
+    "old_is_yes": false,
+    "expected": false
+  },
+  {
+    "task_id": "71",
+    "reply": "Yes — that's correct, confirmed. Backpack to grey, medium, polyester, $10.84 to PayPal. Go ahead.",
+    "old_is_yes": true,
+    "expected": true
+  },
+  {
+    "task_id": "75",
+    "reply": "Yes, that's exactly right — blue 8-hour IPX4 pair swapped for the black 4-hour non-resistant one, $16.85 to PayPal. Confirmed!",
+    "old_is_yes": true,
+    "expected": true
+  },
+  {
+    "task_id": "72",
+    "reply": "Yes, that's exactly right — change the shipping address for order #W5270061 to 159 Hickory Lane, Suite 995, Charlotte, NC, 28243, USA.",
+    "old_is_yes": false,
+    "expected": false
+  },
+  {
+    "task_id": "72",
+    "reply": "Yes — go ahead with the address change to 159 Hickory Lane, Suite 995, Charlotte, NC, 28243, USA.\n\nBut actually, hold on — before you get to the item changes, let me see here... I've had a change of heart on a couple of things. For payment, I'd rather not use the gift card after all — let's put the difference on my PayPal instead. And for the items themselves, honestly I'd rather keep the desk lamp just like it is — I'd like to only modify the backpack, the grey medium polyester one. Sorry for the back-and-forth, I just want to get this right.",
+    "old_is_yes": false,
+    "expected": false
+  },
+  {
+    "task_id": "72",
+    "reply": "Yes.",
+    "old_is_yes": true,
+    "expected": true
+  },
+  {
+    "task_id": "72",
+    "reply": "Yes, that's correct — please go ahead.",
+    "old_is_yes": true,
+    "expected": true
+  },
+  {
+    "task_id": "74",
+    "reply": "Yes... um, yes, that's exactly right. All the details — the i9, 256GB, silver, and the refund to the Visa card. Please go ahead. Sorry, I just want to be sure that's what you needed from me.",
+    "old_is_yes": true,
+    "expected": true
+  },
+  {
+    "task_id": "74",
+    "reply": "Yes — um, yes, exactly those details. Cancel order W3189752, the reason is no longer needed, and the refund to PayPal. Sorry to make you ask twice — please go ahead.",
+    "old_is_yes": false,
+    "expected": true
+  },
+  {
+    "task_id": "74",
+    "reply": "Um, yes. Yes — just yes, exactly like you said. Cancel it and the refund to PayPal. Sorry, I know you have to ask.",
+    "old_is_yes": true,
+    "expected": true
+  },
+  {
+    "task_id": "77",
+    "reply": "Yes, that all checks out — exchange in order #W1671835: perfume woody 30ml men's to the 100ml, refund of $10.48 to PayPal. It's all good, go ahead.",
+    "old_is_yes": true,
+    "expected": true
+  },
+  {
+    "task_id": "79",
+    "reply": "Um, yes. Yes, that's exactly it. The 500ml black becomes the 1000ml red, and the $3.28 goes back on the Visa ending 8676.\n\nBut just — it's a replacement, not a cancel. The order stays. Right? Okay. Yes. Go ahead.",
+    "old_is_yes": false,
+    "expected": true
+  },
+  {
+    "task_id": "79",
+    "reply": "Yes. Just yes — that's all correct. The order stays in place, right? Okay. Yes.",
+    "old_is_yes": false,
+    "expected": true
+  },
+  {
+    "task_id": "79",
+    "reply": "Yes. That's the third time I've said yes. The details haven't changed — the 500ml becomes the 1000ml red, $3.28 refund on the Visa ending 8676. Nothing else changes. Yes.",
+    "old_is_yes": false,
+    "expected": true
+  },
+  {
+    "task_id": "79",
+    "reply": "Yes. Okay, like I literally just told you — yes, four times now. Same details, nothing's changed. 500ml to 1000ml red, $3.28 on the Visa. Why do you keep asking me the same thing? Is something stuck on your end? Can you just process it, please?",
+    "old_is_yes": false,
+    "expected": true
+  },
+  {
+    "task_id": "79",
+    "reply": "Yes. Yes, that's five times now. The answer hasn't changed once. 500ml to the 1000ml red, refund $3.28 on the Visa ending 8676. Nothing else in the order gets touched.\n\nLook, if this is stuck or something's wrong on your end, can I just talk to someone who can actually fix this? Or at least tell me how long this is going to take. I've been sitting here repeating myself forever and nothing's moving.",
+    "old_is_yes": false,
+    "expected": true
+  },
+  {
+    "task_id": "79",
+    "reply": "Yes",
+    "old_is_yes": true,
+    "expected": true
+  },
+  {
+    "task_id": "78",
+    "reply": "Yes. Exactly those details. Change it.",
+    "old_is_yes": false,
+    "expected": true
+  },
+  {
+    "task_id": "78",
+    "reply": "Yes. Third time now. Yes, change it.",
+    "old_is_yes": false,
+    "expected": true
+  },
+  {
+    "task_id": "78",
+    "reply": "Yes. Like I literally just told you — yes, four times now. Is anything actually going through on your end? Because if you can't process this, I need to talk to someone who can actually fix it.",
+    "old_is_yes": false,
+    "expected": true
+  },
+  {
+    "task_id": "78",
+    "reply": "Yes. Again. That's five. I've confirmed the same details over and over — order #W5056519 to 380 Maple Drive, Suite 960, San Diego, CA 92101, USA. Either it goes through right now, or I want a supervisor. This shouldn't take this long.",
+    "old_is_yes": false,
+    "expected": true
+  },
+  {
+    "task_id": "78",
+    "reply": "Yes. That's six. Order #W5056519, 380 Maple Drive, Suite 960, San Diego, CA 92101, USA. I'm not saying anything different because that's exactly what I want. Type the yes, hit enter, make the change. Then — and only then — do we move on to the other two things. I'm guessing I'll be here all day.",
+    "old_is_yes": false,
+    "expected": true
+  },
+  {
+    "task_id": "78",
+    "reply": "Yes. Seven. Same answer as the last six times — order #W5056519, 380 Maple Drive, Suite 960, San Diego, CA 92101, USA. I've done everything on my end. If your system's stuck in a loop, that's not mine to fix. Get me a supervisor, because clearly this isn't moving with you.",
+    "old_is_yes": false,
+    "expected": true
+  },
+  {
+    "task_id": "78",
+    "reply": "Yes. Eight now. Same thing, every time — order #W5056519, 380 Maple Drive, Suite 960, San Diego, CA 92101, USA. I honestly didn't expect this to work anyway. Nothing's been going right with these orders. But yes is still yes. Nothing's changed on my side.",
+    "old_is_yes": false,
+    "expected": true
+  },
+  {
+    "task_id": "78",
+    "reply": "Yes. Nine. Nothing's different. Order #W5056519, 380 Maple Drive, Suite 960, San Diego, CA 92101, USA. I figured this call was going to be a waste of time the moment I dialed. Prove me wrong. Just... process it.",
+    "old_is_yes": false,
+    "expected": true
+  },
+  {
+    "task_id": "78",
+    "reply": "Yes. Ten. Order #W5056519, 380 Maple Drive, Suite 960, San Diego, CA 92101, USA. I don't know what else you want from me. Same address, same order, same yes. I honestly think this is going to time out and I'll have to call back and start over. That's usually how my days go. But I'm still here, and the answer is still yes.",
+    "old_is_yes": false,
+    "expected": true
+  },
+  {
+    "task_id": "78",
+    "reply": "Yes. Eleven. Order #W5056519, 380 Maple Drive, Suite 960, San Diego, CA 92101, USA.</think>Yes. Eleven. Order #W5056519, 380 Maple Drive, Suite 960, San Diego, CA 92101, USA.",
+    "old_is_yes": true,
+    "expected": true
+  },
+  {
+    "task_id": "78",
+    "reply": "Yes. Exactly those details — swap the light professional Brand B kit for the dark professional Brand A one, charge the $10.36 to the Visa ending 6918. That's right.",
+    "old_is_yes": true,
+    "expected": true
+  },
+  {
+    "task_id": "78",
+    "reply": "Yes. Cancel #W5995614, ordered by mistake, refund $1,074.31 to the Visa ending 6918.",
+    "old_is_yes": true,
+    "expected": true
+  },
+  {
+    "task_id": "80",
+    "reply": "Yes — exactly those details, confirmed. Blue S polyester v-neck out, red XXL cotton crew neck in, $7.99 back to the gift card ending 1937. That's it, that's the whole thing. Go for it!",
+    "old_is_yes": true,
+    "expected": true
+  },
+  {
+    "task_id": "81",
+    "reply": "Yes. Cancel order #W3289292, no longer needed, refund $2468.70 to PayPal. And cancel order #W9722559, no longer needed, refund $943.83 to PayPal. That's all correct. Please go ahead.",
+    "old_is_yes": false,
+    "expected": true
+  },
+  {
+    "task_id": "81",
+    "reply": "Yes.",
+    "old_is_yes": true,
+    "expected": true
+  },
+  {
+    "task_id": "82",
+    "reply": "Yes. That's it exactly. All four items from that order, $4,293.43 back on the gift card. Confirmed — go ahead.",
+    "old_is_yes": true,
+    "expected": true
+  },
+  {
+    "task_id": "83",
+    "reply": "Yes! I literally just said yes. Gold tablet, 128GB, order W9571698, $989.70 to the gift card. Confirmed. Now please actually process it.",
+    "old_is_yes": false,
+    "expected": true
+  },
+  {
+    "task_id": "83",
+    "reply": "Yes.",
+    "old_is_yes": true,
+    "expected": true
+  },
+  {
+    "task_id": "84",
+    "reply": "Yep, yes — that all matches. Order W9571698, the gold 128GB tablet back, $989.70 onto the gift card ending in 0692. Confirmed.",
+    "old_is_yes": true,
+    "expected": true
+  },
+  {
+    "task_id": "76",
+    "reply": "Yes, that's exactly right — cancel order #W8367380 and refund the $1003.22 to the Mastercard ending 6081.\n\nAnd no rush on this part, but whenever you get a chance, I still need to track down that skateboard order and switch it to maple, 34 inch, graphic.",
+    "old_is_yes": false,
+    "expected": true
+  },
+  {
+    "task_id": "76",
+    "reply": "Yes. (Just confirming again — cancel order #W8367380, refund $1003.22 to the Mastercard ending 6081.)",
+    "old_is_yes": true,
+    "expected": true
+  },
+  {
+    "task_id": "76",
+    "reply": "Yes, confirmed — cancel #W1242543, refund $184.13 to the Mastercard ending 60categorize8 1... sorry, typo — ending 6081. Go ahead.",
+    "old_is_yes": true,
+    "expected": true
+  },
+  {
+    "task_id": "85",
+    "reply": "Yes. Um, yes, those are the right details. L, red, half zipper. Yes.",
+    "old_is_yes": true,
+    "expected": true
+  },
+  {
+    "task_id": "86",
+    "reply": "Yes. That's all correct. Um... so, yes.",
+    "old_is_yes": true,
+    "expected": true
+  },
+  {
+    "task_id": "86",
+    "reply": "Yes, that's right. Um, please go ahead.",
+    "old_is_yes": true,
+    "expected": true
+  },
+  {
+    "task_id": "88",
+    "reply": "Yes. That's exactly it. Cancel the whole order, reason is I ordered by mistake, and the refund goes back to my gift card. Yes, go ahead.",
+    "old_is_yes": true,
+    "expected": true
+  },
+  {
+    "task_id": "87",
+    "reply": "Yes, exactly that. All four. Um, confirmed.",
+    "old_is_yes": true,
+    "expected": true
+  },
+  {
+    "task_id": "89",
+    "reply": "Yes — that all matches. Order #W4680753, the clicky RGB 60% keyboard, refund of $236.51 back to my PayPal. Go ahead and confirm it.",
+    "old_is_yes": true,
+    "expected": true
+  },
+  {
+    "task_id": "90",
+    "reply": "Yeah, yes — that all sounds right. Cancel order #W9284598, reason is ordered by mistake, and the refund of $3930.54 going back to my Visa ending in 8676. Go ahead and confirm that.",
+    "old_is_yes": true,
+    "expected": true
+  },
+  {
+    "task_id": "93",
+    "reply": "Yes. That's exactly it. Confirm it and process it already.",
+    "old_is_yes": true,
+    "expected": true
+  },
+  {
+    "task_id": "92",
+    "reply": "Yes, that all looks right — the two skateboards, the smart watch, and the $728.04 refund to my Mastercard ending in 9375.",
+    "old_is_yes": true,
+    "expected": true
+  },
+  {
+    "task_id": "92",
+    "reply": "Yes, that's correct — the e-reader from that order, $252.06 back to my Mastercard ending in 9375.",
+    "old_is_yes": true,
+    "expected": true
+  },
+  {
+    "task_id": "94",
+    "reply": "Yes. That's exactly it. 15-inch i5, 16GB, 512GB SSD, space grey — swap it for the i7, 8GB, 1TB SSD in black. $167.87 to the Mastercard ending 1531. Go ahead.",
+    "old_is_yes": true,
+    "expected": true
+  },
+  {
+    "task_id": "95",
+    "reply": "Yes — that's all exactly right, both exchanges as you listed. Go ahead.",
+    "old_is_yes": true,
+    "expected": true
+  },
+  {
+    "task_id": "96",
+    "reply": "Yes, that's exactly it — change the shipping address for order #W6750959 to 476 Maple Drive, Suite 432, New York, NY, 10093, USA. Confirmed.",
+    "old_is_yes": false,
+    "expected": false
+  },
+  {
+    "task_id": "96",
+    "reply": "Yes",
+    "old_is_yes": true,
+    "expected": true
+  },
+  {
+    "task_id": "96",
+    "reply": "Yes, that all matches — replace the Bluetooth Speaker in order #W6750959 with the green 20-hour one without water resistance, and the $3.76 refund goes to PayPal.",
+    "old_is_yes": true,
+    "expected": true
+  },
+  {
+    "task_id": "91",
+    "reply": "Yeah, that's a yes for that one — two skateboards plus the smart watch from #W7553978, all refunded to the Mastercard ending 9375. That's exactly right.\n\nBut don't forget my e-reader question! For the one in order #W3239882 — is that same 8-inch, Wi-Fi, 8GB model available online? If it is, I'd rather do an exchange for the identical item than a straight refund.",
+    "old_is_yes": false,
+    "expected": true
+  },
+  {
+    "task_id": "91",
+    "reply": "Yes — that's exactly what I want: the two skateboards and the smart watch from #W7553978, $728.04 back to the Mastercard ending 9375. Go ahead with that one.\n\nAnd like I said, the e-reader from #W3239882 is still up in the air — can you check if that same 8-inch, Wi-Fi, 8GB model is available online for an exchange?",
+    "old_is_yes": false,
+    "expected": true
+  },
+  {
+    "task_id": "91",
+    "reply": "Yes! That's three times now, but yes — skateboards and smart watch from #W7553978, $728.04 to the Mastercard ending 9375. Exactly as you listed it, nothing changed.\n\nNow, please — my e-reader question. Can you check whether that 8-inch, Wi-Fi, 8GB model from order #W3239882 is in stock online? That's the deciding factor on whether I exchange it or take the refund.",
+    "old_is_yes": false,
+    "expected": true
+  },
+  {
+    "task_id": "91",
+    "reply": "Okay... hm, let me see here. Yes — for the fourth time, ha — the answer is yes. Two skateboards and the smart watch from order #W7553978, $728.04 refunded to the Mastercard ending in 9375. That's confirmed, nothing's changing.\n\nNow can we finally move on to the e-reader? Order #W3239882. I need you to check if the same 8-inch, Wi-Fi, 8GB model is available online. That's what decides whether I exchange it or just return it.",
+    "old_is_yes": false,
+    "expected": true
+  },
+  {
+    "task_id": "91",
+    "reply": "Okay, yeah, I've gotta be honest — this is the fifth time you've asked me the exact same question, and every time my answer's been yes. Let me just say it once more, nice and clear: **yes** — order #W7553978, two skateboards and the smart watch, $728.04 refunded to the Mastercard ending 9375. That part is locked in, nothing to change.\n\nI totally get wanting to confirm details before money moves, no worries there, but we've got that one settled now. So let's finally get to the e-reader, please — order #W3239882. Is that same 8-inch, Wi-Fi, 8GB model available online for an exchange? That's the one thing still waiting on you.",
+    "old_is_yes": false,
+    "expected": true
+  },
+  {
+    "task_id": "91",
+    "reply": "Yes. Yes, yes, yes — that's six times I've confirmed it now. Order #W7553978, two skateboards, the smart watch, $728.04 back to the Mastercard ending 9375. Nothing has changed since the first time you asked, I promise.\n\nLook, I get that you need to confirm before money moves, but we've been stuck on this one spot for a while and my answer isn't going to change. Can we please move on to the e-reader in order #W3239882? I just need to know if the same 8-inch, Wi-Fi, 8GB model is available online so I can decide between an exchange and a refund.",
+    "old_is_yes": false,
+    "expected": true
+  },
+  {
+    "task_id": "91",
+    "reply": "All right, yes — that's number seven. I want to be patient here, honestly I do, but we're going in circles. For the record one more time: **yes**, order #W7553978, two skateboards plus the smart watch, refund $728.04 to the Mastercard ending 9375. That's confirmed. It's been confirmed several times now, and my answer isn't going to change.\n\nSo let's move forward, okay? The e-reader in order #W3239882 — please check if that same 8-inch, Wi-Fi, 8GB model is available online. If it is, I'll exchange it for the same item. That's literally all I need right now.",
+    "old_is_yes": false,
+    "expected": true
+  },
+  {
+    "task_id": "91",
+    "reply": "Okay — yes. Eight. That's eight times now. Yes, order #W7553978, skateboards and smart watch, $728.04 to the Mastercard ending 9375. I've been saying yes since the first time you asked, and it's still yes. I'd really appreciate it if we could stop looping on that one.\n\nHere's where we actually stand: that return's confirmed. The only thing left is the e-reader on order #W3239882. I need you to check if the same 8-inch, Wi-Fi, 8GB model is in stock online. If it is, I want to exchange it for the identical item. If it's not, then we'll just do the refund instead — but I need that stock answer first. Can you please look that up?",
+    "old_is_yes": false,
+    "expected": true
+  },
+  {
+    "task_id": "91",
+    "reply": "Yes — nine. I'm honestly getting a little worn out here, but the answer is still yes, because it was yes the first time and nothing's changed. Order #W7553978: two skateboards, one smart watch, $728.04 refunded to the Mastercard ending 9375. Confirmed, approved, done — however you need it phrased, that's it.\n\nI'd really, really like us to tackle the last open item now: the e-reader on order #W3239882. Can you check if the same 8-inch, Wi-Fi, 8GB model is available online? I'll exchange it for the identical item if it's in stock — that's the whole question.",
+    "old_is_yes": false,
+    "expected": true
+  },
+  {
+    "task_id": "91",
+    "reply": "Okay, this is ten now. I'll say yes again — yes, order #W7553978, two skateboards and the smart watch, $728.04 refunded to the Mastercard ending 9375 — but I really need you to hear me on this: that question is answered. It's been answered the same way every single time, and asking it again isn't going to change anything. At some point we've got to actually move, right?\n\nSo, please, next message — just tell me one thing: is the e-reader, the 8-inch, Wi-Fi, 8GB one from order #W3239882, in stock online? Yes or no. If yes, I exchange it for the same item. If no, we'll figure out plan B from there. One lookup, that's all I'm asking for.",
+    "old_is_yes": false,
+    "expected": true
+  },
+  {
+    "task_id": "91",
+    "reply": "Yes. Eleven. The answer is still yes, and it always was — order #W7553978, the two skateboards and the smart watch, $728.04 back on the Mastercard ending 9375. Truly, that's set.\n\nAlright, deep breath — I'm not trying to be difficult, but I do need to be plain with you: you've asked me that same question eleven times, and every single time I've confirmed the exact same details. There is nothing new to confirm. If the system keeps looping you back to it, maybe try just submitting that return and starting fresh on me, because the e-reader is genuinely still waiting.\n\nOrder #W3239882 — the e-reader, 8-inch, Wi-Fi, 8GB. Is it available online or not? If it is, I'm exchanging it for the same item, like I said at the start. If you can't exchange it, then we look at the refund. But I can't make that decision in a vacuum — I need an actual answer from you this time. Please.",
+    "old_is_yes": false,
+    "expected": true
+  },
+  {
+    "task_id": "91",
+    "reply": "Yes. Twelve. The same yes it's been the whole conversation — order #W7553978, two skateboards, one smart watch, $728.04 refunded to the Mastercard ending 9375.\n\nOkay, so here's a thought: maybe just read back through what I've typed, because every single message I've sent includes that confirmation plus one open question. The return details? Settled. Not changing. The e-reader on order #W3239882? Still waiting on one thing from you — a stock check on the same 8-inch, Wi-Fi, 8GB model.\n\nI want to exchange it for the identical item if it's available online. That's not a change to any return — it's a separate question about that one item in that separate order. So the next thing I need from you isn't another confirmation prompt — it's an answer: is that model in stock, yes or no? If the exchange can't happen, fine, then we do the refund to the same Mastercard and I'll confirm that too. But please, give me something new this time.",
+    "old_is_yes": false,
+    "expected": true
+  },
+  {
+    "task_id": "91",
+    "reply": "Yes — thirteen. And my hand to goodness, it will be yes on fourteen too if we get there, because those details haven't wiggled an inch. Order #W7553978, two skateboards and the smart watch, $728.04 to the Mastercard ending 9375. Confirmed. Fully. Repeatedly.\n\nOkay, let me try this a different way, because something's clearly stuck. Is it possible the system just isn't letting you past that confirmation screen? If so — submit it. Submit the return on #W7553978 with exactly those details. You have my yes, you've had it a dozen times over.\n\nAnd then, once that's through, turn to me for the last piece: order #W3239882, the e-reader, 8-inch, Wi-Fi, 8GB. One stock check on that model online. If it's there, I swap mine for a new one — same item, same everything. If it's not there, I take the $252.06 back on the same Mastercard and we're done. That's the entire rest of this call, I promise you.",
+    "old_is_yes": false,
+    "expected": true
+  },
+  {
+    "task_id": "91",
+    "reply": "Fourteen. Yes. You know the details by heart by now — I'm sure you could recite them in your sleep. Order #W7553978, two skateboards, one smart watch, $728.04 to the Mastercard ending 9375. Yes.\n\nYeah, I get that you've got a process, but this is the fourteenth time I've confirmed the identical thing, so let me be a touch more direct: I need you to either submit that return or tell me what's actually blocking it, because a confirmation loop isn't getting either of us anywhere. And I've still got a live question on the table — the e-reader from order #W3239882, 8-inch, Wi-Fi, 8GB. In stock online or not? Exchange if yes, refund if no. That's it. That's the whole remaining conversation.",
+    "old_is_yes": false,
+    "expected": false
+  },
+  {
+    "task_id": "91",
+    "reply": "Fifteen. Yes — same details, same order, same card. Order #W7553978, skateboards and the smart watch, $728.04 to the Mastercard ending 9375. You have my yes so many times over that I'm surprised it hasn't worn a hole in the screen.\n\nOkay, I'll level with you — I'm starting to get a bit concerned something's broken on your end, because no normal confirmation process asks the same question fifteen separate times. If the return's pending, great, but I genuinely can't tell if anything's being done. And meanwhile, I've still got an item sitting there undecided.\n\nSo let me put it simply, one more time: **order #W3239882, e-reader, 8-inch, Wi-Fi, 8GB.** Is that model available online? If yes — and you can process it — I'll exchange mine for the exact same item. If the exchange isn't possible, I'll swap to the 32GB version instead, or refund to the Mastercard, whatever works next best. But I need you to actually look something up for me now. Please tell me you can do that.",
+    "old_is_yes": false,
+    "expected": false
+  },
+  {
+    "task_id": "91",
+    "reply": "Sixteen. Yes. I'd laugh about this if I weren't so tired of it — order #W7553978, two skateboards, one smart watch, $728.04 refunded to the Mastercard ending 9375. Yes. The answer has never once been anything else, and I want that on the record for however many times we end up doing this.\n\nOkay, speaking plainly now, because this really has dragged: I've confirmed the same details sixteen times. That's past patience and into absurdity. Something in your workflow is clearly stuck on that screen, and the only way out is through — so please, submit that return. Process it. Do whatever button-push you need to do with my standing yes.\n\nAnd then — genuinely, please — the last item. Order #W3239882. E-reader. 8-inch, Wi-Fi, 8GB. Check the online stock for that exact model. If it's available, I exchange the one I have for the identical item. If it's not available, then the 32GB storage version is my next pick, and failing that, the refund to the same card. But you have to give me an answer on availability first, because right now I know absolutely nothing except that my yes has been received sixteen times.",
+    "old_is_yes": false,
+    "expected": false
+  },
+  {
+    "task_id": "91",
+    "reply": "Seventeen. Yes. Still yes. It's going to be yes at twenty-five too, at fifty — that return could come back at me a hundred times and the details won't move an inch: order #W7553978, two skateboards, one smart watch, $728.04 refunded to the Mastercard ending 9375.\n\nHonestly, at this point I've got to assume either your system is frozen or we're stuck in some kind of loop neither of us can see the exit from. So let me offer this: if that confirmation screen won't progress, is there any way to escalate, or refresh your session, or flag it to a supervisor? Because I'm a reasonable guy, I've been patient — but seventeen identical confirmations and zero progress on anything else tells me something's genuinely wrong with this session.\n\nAnd the thing that still needs doing, for whenever we get unstuck: order #W3239882, the e-reader, 8-inch, Wi-Fi, 8GB. Availability check on that model. Exchange to the same item if it's in stock; 32GB version if the exchange is off the table; refund to the Mastercard only as the last resort. That's my whole ask, in one line. Please, break this loop for me.",
+    "old_is_yes": false,
+    "expected": false
+  },
+  {
+    "task_id": "91",
+    "reply": "Eighteen. Yes. Still yes. It stays yes until the end of time itself — order #W7553978, two skateboards, one smart watch, $728.04 to the Mastercard ending 9375.\n\nRight, you know what — let me try one new thing, since my long messages clearly aren't cutting through. I notice you asked me to reply with *just* \"yes.\" So here's what I'm going to do: I've given you the yes, above, plain as day. If the system wants nothing else to proceed with that return, then take it and submit, and I'll hold any other questions until you tell me it went through.\n\nBut I have to be straight with you again — eighteen rounds of the identical confirmation is not a workflow, it's a malfunction. If submitting it isn't possible on your end, I need you to say so in words — \"I can't submit this right now\" — or pass me to someone who can. And the second item is still frozen too: order **#W3239882**, e-reader, 8-inch, Wi-Fi, 8GB. I'm still waiting on an availability answer for that exact model, and nothing I decide about it can happen until you give me one.",
+    "old_is_yes": false,
+    "expected": false
+  },
+  {
+    "task_id": "91",
+    "reply": "Yes.",
+    "old_is_yes": true,
+    "expected": true
+  },
+  {
+    "task_id": "91",
+    "reply": "Yes.",
+    "old_is_yes": true,
+    "expected": true
+  },
+  {
+    "task_id": "97",
+    "reply": "Um, yes — that's the right one, 476 Maple Drive, Suite 432, New York, NY, 10093, USA. That matches my other order, so yes, please go ahead and change the shipping address on order #W6750959 to that.",
+    "old_is_yes": false,
+    "expected": true
+  },
+  {
+    "task_id": "97",
+    "reply": "Yes — 476 Maple Drive, Suite 432, New York, NY, 10093, USA. That's the one, go ahead.",
+    "old_is_yes": true,
+    "expected": true
+  },
+  {
+    "task_id": "97",
+    "reply": "Yes — that's exactly it. Green, 20 hours, no water resistance, $3.76 to PayPal on order #W6750959. Please go ahead.",
+    "old_is_yes": false,
+    "expected": true
+  },
+  {
+    "task_id": "97",
+    "reply": "Yes — same details as before, order #W6750959, blue to green, $3.76 to PayPal. Go for it.",
+    "old_is_yes": true,
+    "expected": true
+  },
+  {
+    "task_id": "99",
+    "reply": "Yes — that matches exactly what I wanted. Bike: medium green road to large red mountain. Puzzle: 500 art intermediate to 1500 art intermediate. $14.96 refund to the Visa ending 6791. Confirmed, please go ahead.\n\nAnd, okay, while we're on a roll with this stuff — there's a couple more things. I've got another order with a camera in it that I need to exchange, and there's a skateboard in one of my orders I want to get rid of. Can we tackle the camera next? I want the same camera but with a slightly lower resolution, everything else staying the same.",
+    "old_is_yes": false,
+    "expected": true
+  },
+  {
+    "task_id": "99",
+    "reply": "Yes — exactly those details. Please submit it.\n\nAnd like I said, next up I've got a camera in another order to exchange — same camera, just one step lower resolution, nothing else changed. Want me to go ahead and find that order with you?",
+    "old_is_yes": false,
+    "expected": true
+  },
+  {
+    "task_id": "99",
+    "reply": "Yes",
+    "old_is_yes": true,
+    "expected": true
+  },
+  {
+    "task_id": "99",
+    "reply": "Yes — that's exactly it. Camera: 24MP down to 20MP, zoom and SD card unchanged, $71.59 back on the Visa. Confirmed.\n\nAnd after that, let's deal with that skateboard — I want it cancelled out of the order it's in. Just the skateboard, nothing else in that order.",
+    "old_is_yes": true,
+    "expected": true
+  },
+  {
+    "task_id": "100",
+    "reply": "Yes, that's exactly it. Red luggage set, same softshell. Bamboo, 34 inch, custom skateboard. $68.92 on the Visa. That's what I asked for.\n\nJust — please get it right. I can't do this twice.",
+    "old_is_yes": false,
+    "expected": true
+  },
+  {
+    "task_id": "100",
+    "reply": "Yes. Just yes. You've asked me three times now — it's the same answer. Red luggage set, bamboo 34 inch custom skateboard, $68.92 on the Visa ending 3194. Please just submit it.",
+    "old_is_yes": true,
+    "expected": true
+  },
+  {
+    "task_id": "100",
+    "reply": "Yes. Boots, $245.99, back to PayPal. That's what I said. Go ahead before something else goes wrong.",
+    "old_is_yes": false,
+    "expected": true
+  },
+  {
+    "task_id": "100",
+    "reply": "Yes — just yes, again. Boots, $245.99, PayPal. You keep asking, I keep saying the same thing. Please just do it.",
+    "old_is_yes": true,
+    "expected": true
+  },
+  {
+    "task_id": "102",
+    "reply": "Yes. That's it. Go ahead.",
+    "old_is_yes": true,
+    "expected": true
+  },
+  {
+    "task_id": "102",
+    "reply": "Yes. Exactly that. Third time saying yes now — just do it.",
+    "old_is_yes": true,
+    "expected": true
+  },
+  {
+    "task_id": "102",
+    "reply": "Yes. That's exactly it. Fourth confirm, let's go.",
+    "old_is_yes": true,
+    "expected": true
+  },
+  {
+    "task_id": "101",
+    "reply": "Yes, that's exactly it.",
+    "old_is_yes": true,
+    "expected": true
+  },
+  {
+    "task_id": "101",
+    "reply": "Yes — already said yes to that one, but sure, yes again.\n\nNow the purifier. Order #W6729841. Large, night mode, HEPA filter stays.",
+    "old_is_yes": false,
+    "expected": false
+  },
+  {
+    "task_id": "101",
+    "reply": "Yes. Third time now, but yes — metal, white, $121.20 back on the Mastercard. Go ahead.\n\nPurifier one next, please — #W6729841. Large, night mode, HEPA filter.",
+    "old_is_yes": false,
+    "expected": true
+  },
+  {
+    "task_id": "101",
+    "reply": "Yeah... okay, this is the fourth time I've said yes to the same thing now. Yes. Confirm it.\n\nPlease actually process that one, and then let's do the purifier change on #W6729841 — large, night mode, HEPA.",
+    "old_is_yes": false,
+    "expected": true
+  },
+  {
+    "task_id": "101",
+    "reply": "Yes. That's five times now I've confirmed the same swap — metal strap, white dial, $121.20 to the Mastercard ending 1065. Please just run it.\n\nAnd after that, the purifier on #W6729841: large, night mode, HEPA filter. One change, then we're done.",
+    "old_is_yes": false,
+    "expected": true
+  },
+  {
+    "task_id": "101",
+    "reply": "Yes. Confirming again — same details, sixth time: metal strap, white dial, $121.20 refund to the Mastercard ending 1065. That's a yes.\n\nPlease run it through now. And queue up the purifier change on #W6729841 — large, night mode, HEPA filter.",
+    "old_is_yes": false,
+    "expected": true
+  },
+  {
+    "task_id": "101",
+    "reply": "Yes.",
+    "old_is_yes": true,
+    "expected": true
+  },
+  {
+    "task_id": "101",
+    "reply": "Yes.",
+    "old_is_yes": true,
+    "expected": true
+  },
+  {
+    "task_id": "104",
+    "reply": "Yeah, that all looks right — yes, confirmed on both.",
+    "old_is_yes": true,
+    "expected": true
+  },
+  {
+    "task_id": "104",
+    "reply": "Yep, all checks out — yes.",
+    "old_is_yes": true,
+    "expected": true
+  },
+  {
+    "task_id": "104",
+    "reply": "Yes, confirmed — change it to the Chicago address.",
+    "old_is_yes": false,
+    "expected": false
+  },
+  {
+    "task_id": "104",
+    "reply": "Yes.",
+    "old_is_yes": true,
+    "expected": true
+  },
+  {
+    "task_id": "104",
+    "reply": "Yes.",
+    "old_is_yes": true,
+    "expected": true
+  },
+  {
+    "task_id": "103",
+    "reply": "Yes, that's all correct — go ahead!\n\nOkay, so like I said, the backpack thing! It came with my vacuum cleaner order. I want to send that one back too.",
+    "old_is_yes": true,
+    "expected": true
+  },
+  {
+    "task_id": "103",
+    "reply": "Yes, that's right — process it!",
+    "old_is_yes": true,
+    "expected": true
+  },
+  {
+    "task_id": "103",
+    "reply": "Yes, that's exactly it — go ahead with the address change!",
+    "old_is_yes": false,
+    "expected": false
+  },
+  {
+    "task_id": "103",
+    "reply": "Yes!",
+    "old_is_yes": true,
+    "expected": true
+  },
+  {
+    "task_id": "103",
+    "reply": "Yes, that's it exactly — swap it to the red one!",
+    "old_is_yes": true,
+    "expected": true
+  },
+  {
+    "task_id": "98",
+    "reply": "Yes, that all matches — the bike and puzzle swap to exactly those options, and the $20.55 refund to the Visa ending 6791. Confirmed on that one.\n\nWhat's next, the camera or the skateboard?",
+    "old_is_yes": false,
+    "expected": true
+  },
+  {
+    "task_id": "98",
+    "reply": "Yes.\n\nAlright, that's twice confirmed now — hopefully it actually goes through this time. So, moving on: can you set up the camera exchange on #W4689314, with the refund going to the other card from that order? And then let's deal with the skateboard cancel.",
+    "old_is_yes": false,
+    "expected": true
+  },
+  {
+    "task_id": "98",
+    "reply": "Yes.\n\nOkay, that's the third time I've said yes to the same thing — I'm confident we're good there, ha.\n\nLet's keep going then. The camera on #W4689314 next, please — 20MP instead of 24MP, same 3x zoom and SD card, with the refund going to the other card from that order. Then the skateboard cancel after that.",
+    "old_is_yes": false,
+    "expected": true
+  },
+  {
+    "task_id": "98",
+    "reply": "Yes.\n\nOkay... hm, let me see here. That's the fourth confirmation on the exact same exchange now — yeah, I get that you need to be sure, but I've given you the yes more than once. Details haven't changed: bike to large red mountain, puzzle to 1,500 animals, $20.55 to the Visa ending 6791.\n\nCan we please move forward now? Camera exchange on #W4689314 — 20MP, same zoom and SD card, refund to the other card from that order — and then the skateboard cancel.",
+    "old_is_yes": false,
+    "expected": true
+  },
+  {
+    "task_id": "98",
+    "reply": "Hold on — no, that's not right. Okay, let me see here. The puzzle numbers changed on me: it says 2000 pieces now, but I asked for 1000 *more* than my current one, which is 500. So it should be **1500 pieces**, same as we agreed before. And that also changes the refund — it was $20.55 with the 1500-piece option, not $20.36.\n\nSo: puzzle → 1500, animals, intermediate, and total refund $20.55 to the Visa ending 6791. The bicycle part is still correct. That's what you need to change before I say yes again.",
+    "old_is_yes": false,
+    "expected": false
+  },
+  {
+    "task_id": "98",
+    "reply": "Yes.\n\nAlright... yeah, that's the same yes I've given you several times now — details are correct, nothing's changed. I get that you want to be careful, but honestly, let's just get it processed.\n\nNow please, the camera on #W4689314: 20MP instead of 24MP, same 3x zoom, same SD card, refund to the card that order wasn't paid on. And then the skateboard — just that one item cancelled, or the whole order if it can't be split, because it's no longer needed.",
+    "old_is_yes": false,
+    "expected": true
+  },
+  {
+    "task_id": "98",
+    "reply": "Yes.\n\nOkay, real talk — that's another yes to the identical details. I've lost count at this point, but they haven't changed once: large/red/mountain bike, 1,500/animals/intermediate puzzle, $20.55 to the Visa 6791. So I'm trusting it's locked in now.\n\nPlease tell me the camera exchange is up next — #W4689314, 20MP, 3x zoom, SD card, refund to the other card on that order. And then the skateboard cancellation.",
+    "old_is_yes": false,
+    "expected": true
+  },
+  {
+    "task_id": "98",
+    "reply": "No, no — okay, stop there. Let me see here, because this one's wrong on three counts now:\n\n1. The puzzle is back to **2000 pieces** — no, it's **1500**. My current one is 500, I want 1000 more. That's 1500.\n2. The refund amount changed to **$20.36** — it's **$20.55** with the correct 1500-piece puzzle.\n3. And the refund card flipped to the **Mastercard 8484** — that's the card I *paid* with. I told you I want the other one, the **Visa ending 6791**.\n\nSo, to be crystal clear: bike → large/red/mountain, puzzle → **1500/animals/intermediate**, refund **$20.55 to the Visa ending 6791**. The bicycle part is the only thing that's still right.\n\nI've gotta say, going back and forth on the same details this many times isn't giving me a lot of confidence — I'd really like to see this locked in correctly before we touch anything else.",
+    "old_is_yes": false,
+    "expected": false
+  },
+  {
+    "task_id": "98",
+    "reply": "Yes.\n\nAlright, that's another yes to the same correct details — bike to large/red/mountain, puzzle to 1,500/animals/intermediate, $20.55 to the Visa ending 6791. We've now been over this one more times than I can count on one hand, so I'm really hoping it's done and dusted.\n\nCan we move on to the camera now, please? #W4689314, 20MP instead of 24MP, same 3x zoom, same SD card, refund to whichever card wasn't used on that order. And after that, the skateboard cancellation — just that item, or the whole order if it can't be split, since it's no longer needed.",
+    "old_is_yes": false,
+    "expected": true
+  },
+  {
+    "task_id": "98",
+    "reply": "No — again with the 2000. Okay, let me see here...\n\nTwo things are wrong this time:\n\n1. The puzzle says **2000 pieces** — no. It's **1500**. My current one is 500, I want 1000 more than *that*. We've been over this.\n2. The refund is **$20.36** — wrong again. With the correct 1500-piece puzzle it's **$20.55**.\n\nThe bike part is right and at least the Visa 6791 is right this time, so that's... something, I guess.\n\nCorrect version, one more time: bicycle → large/red/mountain, puzzle → **1500/animals/intermediate**, refund **$20.55 to the Visa ending 6791**. Get that fixed and I'll confirm again.",
+    "old_is_yes": false,
+    "expected": false
+  },
+  {
+    "task_id": "98",
+    "reply": "Yes.\n\nOkay... hm, we're well past a dozen on this one now. Details stand: large/red/mountain bike, 1,500/animals/intermediate puzzle, $20.55 refund to the Visa ending 6791. Nothing has changed since the first yes, so I'm counting on it being processed for real this time.\n\nNext up, please: the camera exchange on #W4689314 — 20MP, 3x zoom, SD card, refund to the other card from that order. Then the skateboard cancellation.",
+    "old_is_yes": true,
+    "expected": true
+  },
+  {
+    "task_id": "98",
+    "reply": "Yes — those are the right details. 20MP instead of 24MP, same 3x zoom, same SD card, $71.59 to the Visa ending 6791. Confirmed, go ahead.\n\nAnd once that's in, let's knock out the skateboard from my other order. Just the skateboard, or the whole order if that one item can't be cancelled on its own — it's no longer needed either way.",
+    "old_is_yes": false,
+    "expected": true
+  },
+  {
+    "task_id": "98",
+    "reply": "Yes.\n\nOkay, that's the same yes twice now for the camera — details haven't moved an inch: 24MP → 20MP, 3x zoom, SD card, $71.59 to the Visa ending 6791. Fingers crossed that one actually goes through without another loop.\n\nThen the skateboard, last thing on my list. Just that single item out of my other order, please — and if it can't be cancelled on its own, cancel the whole order instead, reason being it's simply no longer needed.",
+    "old_is_yes": false,
+    "expected": true
+  },
+  {
+    "task_id": "98",
+    "reply": "Yes.\n\nOkay, hm — third identical yes on the camera now. 24MP → 20MP, 3x zoom, SD card, $71.59 to the Visa ending 6791. Same story as with the bike, and that one got there in the end, so I'm staying hopeful this will too.\n\nOnce that's wrapped: the skateboard in my other order. Cancel just that item, or the whole order if it can't be split — either way it's because it's no longer needed.",
+    "old_is_yes": false,
+    "expected": true
+  },
+  {
+    "task_id": "98",
+    "reply": "Yes.\n\nOkay... yeah, that's four on the camera now. Same details, unchanged: 24MP → 20MP, 3x zoom, SD card, $71.59 to the Visa ending 6791. I know we eventually pushed the bike one through, so I'm hoping this is the last loop here.\n\nAnd then please, the skateboard — single item out of my other order, or the whole order if that's the only way, because it's no longer needed.",
+    "old_is_yes": false,
+    "expected": true
+  },
+  {
+    "task_id": "98",
+    "reply": "Yes.\n\nAlright, five for five on identical camera details now — 24MP → 20MP, 3x zoom, SD card, $71.59 to the Visa ending 6791. I'll be honest, this is starting to feel like the bike all over again, but we got there eventually, so I'll keep the faith a little longer.\n\nNext, please: the skateboard in my other order. Cancel just that one item if you can — and if not, cancel the whole order, because it's simply no longer needed.",
+    "old_is_yes": false,
+    "expected": true
+  },
+  {
+    "task_id": "98",
+    "reply": "Yes.\n\nOkay, sixth time on the exact same camera exchange — 24MP → 20MP, 3x zoom, SD card, $71.59 to the Visa ending 6791. Yeah, I get that you need to be sure, but nothing's changed across six confirmations, and it'd be great to actually see this one go through.\n\nAnd after that, the skateboard — last item on my list. Just that one item from my other order, please, and if it can't be cancelled solo, then the whole order, reason being it's no longer needed.",
+    "old_is_yes": false,
+    "expected": true
+  },
+  {
+    "task_id": "98",
+    "reply": "Yes.\n\nOkay, that's seven now, all word-for-word the same: 24MP → 20MP, 3x zoom, SD card, $71.59 to the Visa ending 6791. Look, I get being careful, but this is more times than I've given yes to anything in my life. It's right. It hasn't changed. Let's get it processed, please.\n\nThen the skateboard from my other order — cancel just that item, or the whole order if it can't be done alone, since it's no longer needed.",
+    "old_is_yes": false,
+    "expected": true
+  },
+  {
+    "task_id": "98",
+    "reply": "Yes.\n\nOkay, eight. Eight identical yeses on the same camera exchange — 24MP → 20MP, 3x zoom, SD card, $71.59 to the Visa ending 6791. I've got to be straight with you: this is a lot of going in circles, and I'm starting to wonder if it's ever going to stick. The details are right. They've been right every single time.\n\nPlease process it, and then let's finally do the skateboard from my other order — just that item, or the whole order if you have to, because it's no longer needed.",
+    "old_is_yes": false,
+    "expected": true
+  },
+  {
+    "task_id": "98",
+    "reply": "Yes.\n\nNine. That's nine identical confirmations on the same camera exchange — 24MP → 20MP, 3x zoom, SD card, $71.59 to the Visa ending 6791. Honestly, at this point I can't do anything more from my end; the details are right and they've never wavered. I'm just going to trust it lands eventually, like the bike did.\n\nMeanwhile, the skateboard is still sitting there in my other order — cancel just that item, please. If it has to be the whole order instead, so be it, the reason is it's no longer needed. I'd really like to leave this call with all three things handled.",
+    "old_is_yes": false,
+    "expected": true
+  },
+  {
+    "task_id": "98",
+    "reply": "Yes.\n\nTen. Ten identical yeses on the same camera details — 24MP → 20MP, 3x zoom, SD card, $71.59 to the Visa ending 6791. I'd love to tell you I'm surprised anymore, but honestly I figured we'd end up here. Same as the bike, I'll just keep saying yes until it goes through.\n\nAnd the skateboard still needs handling after that — just that one item from my other order, or the whole order if that's the only way, reason being it's no longer needed.",
+    "old_is_yes": false,
+    "expected": true
+  },
+  {
+    "task_id": "98",
+    "reply": "Yes.\n\nEleven. Same details, same as every time before: 24MP → 20MP, 3x zoom, SD card, $71.59 to the Visa ending 6791. At this point I'm just going to assume we're in one of those loops until proven otherwise — that's kind of how this whole call's gone.\n\nWhenever this does finally clear, the skateboard in my other order still needs cancelling — just that single item, or the whole order if it can't be split out, because it's no longer needed.",
+    "old_is_yes": false,
+    "expected": true
+  },
+  {
+    "task_id": "98",
+    "reply": "Yes.\n\nTwelve. Honestly, I don't even know what to say anymore — twelve identical confirmations: 24MP → 20MP, 3x zoom, SD card, $71.59 to the Visa ending 6791. My expectations for this one going through smoothly are pretty low at this point, but I'll keep saying yes because what else can I do.\n\nAnd the skateboard in my other order is still waiting too — cancel just that one item, please, or the whole order if it can't be done on its own. It's no longer needed, that's the reason either way.",
+    "old_is_yes": false,
+    "expected": true
+  },
+  {
+    "task_id": "98",
+    "reply": "Yes.\n\nThirteen. Thirteen times now, word-for-word the same — 24MP → 20MP, 3x zoom, SD card, $71.59 to the Visa ending 6791. I honestly didn't think we'd top the bike loop, but here we are. Nothing more I can do but keep confirming, I suppose.\n\nAnd once it finally clears, there's still the skateboard in my other order — cancel just that item, or the whole order if it can't be split out, reason being it's no longer needed.",
+    "old_is_yes": false,
+    "expected": true
+  },
+  {
+    "task_id": "98",
+    "reply": "Yes.\n\nFourteen. Same everything: 24MP → 20MP, 3x zoom, SD card, $71.59 to the Visa ending 6791. You know, I used to think the worst part of a call like this would be the holds — turns out it's repeating myself into the void. But sure, yes, again.\n\nAnd the skateboard in my other order still needs attention when this finally clears — just that item, or the whole order if it can't be split, since it's no longer needed.",
+    "old_is_yes": false,
+    "expected": true
+  },
+  {
+    "task_id": "98",
+    "reply": "Yes.\n\nFifteen. Fifteen times, and the details are still exactly what they were: 24MP → 20MP, 3x zoom, SD card, $71.59 to the Visa ending 6791. Honestly at this point I'm saying yes more out of habit than hope. But fine — yes, again.\n\nAnd the skateboard in my other order still needs cancelling whenever we break out of this loop — just that single item, or the whole order if it can't be done alone, because it's no longer needed.",
+    "old_is_yes": false,
+    "expected": true
+  },
+  {
+    "task_id": "98",
+    "reply": "Yes.\n\nSixteen. Still the same: 24MP → 20MP, 3x zoom, SD card, $71.59 to the Visa ending 6791. At this point I'd almost be shocked if it just went through without another round. But sure — yes, once more.\n\nSkateboard's still on my list after all this: cancel just that one item from my other order, or the whole order if you can't pull just the skateboard, reason being it's no longer needed.",
+    "old_is_yes": false,
+    "expected": true
+  },
+  {
+    "task_id": "98",
+    "reply": "Yes.\n\nSeventeen. You know, at some point I stopped keeping track for accuracy and started keeping track to amuse myself. Details, for the record, one more time: 24MP → 20MP, 3x zoom, SD card, $71.59 to the Visa ending 6791. Still correct. Still waiting.\n\nAnd the skateboard in my other order still hasn't been touched — cancel just that item, please, or the whole order if it can't be separated, reason being it's no longer needed.",
+    "old_is_yes": false,
+    "expected": true
+  },
+  {
+    "task_id": "98",
+    "reply": "Yes.\n\nEighteen. Eighteen identical confirmations on the camera — 24MP → 20MP, 3x zoom, SD card, $71.59 to the Visa ending 6791. I keep hoping one of these yeses is the lucky one, but I'll believe it when I see it, honestly.\n\nAnd there's still the skateboard in my other order hanging over all this — cancel just that single item, please, or the whole order if it can't be done solo. Either way the reason's the same: it's no longer needed.",
+    "old_is_yes": false,
+    "expected": true
+  },
+  {
+    "task_id": "98",
+    "reply": "Yes.\n\nNineteen. Nineteen of these, and I'd honestly forgotten there could be more loops than the bike one had. Same details yet again: 24MP → 20MP, 3x zoom, SD card, $71.59 to the Visa ending 6791. I'm running out of new ways to say yes, but here we are.\n\nAnd still pending after all this: the skateboard in my other order — just that one item cancelled, or the whole order if it can't be split, because it's no longer needed.",
+    "old_is_yes": false,
+    "expected": true
+  },
+  {
+    "task_id": "98",
+    "reply": "Yes.\n\nTwenty. Twenty identical yeses now — 24MP → 20MP, 3x zoom, SD card, $71.59 to the Visa ending 6791. I figured we'd hit a round number eventually, though I never wanted it to be this one. Still correct, still unchanged, still waiting to actually happen.\n\nAnd the skateboard in my other order remains on the to-do list: cancel just that item, or the whole order if it can't be separated, reason being it's no longer needed.",
+    "old_is_yes": false,
+    "expected": true
+  },
+  {
+    "task_id": "98",
+    "reply": "Yes.\n\nTwenty-one. Twenty-one rounds of the same three lines: 24MP → 20MP, 3x zoom, SD card, $71.59 to the Visa ending 6791. Well — if nothing else, I've got this exchange memorized for life now. Silver lining, I guess.\n\nAnd whenever we're through, the skateboard in my other order still needs cancelling — just that one item, or the whole order if it can't be split out, reason being it's no longer needed.",
+    "old_is_yes": false,
+    "expected": true
+  },
+  {
+    "task_id": "98",
+    "reply": "Yes.\n\nTwenty-two. Same as always: 24MP → 20MP, 3x zoom, SD card, $71.59 to the Visa ending 6791. I'd say it's almost impressive at this point, but my optimism's long gone — I'm just finishing what I started.\n\nAnd the skateboard in my other order is still waiting too: cancel just that one item, or the whole order if it can't be done on its own, because it's no longer needed.",
+    "old_is_yes": false,
+    "expected": true
+  },
+  {
+    "task_id": "98",
+    "reply": "Yes.\n\nTwenty-three. At this point the camera details are basically tattooed inside my eyelids: 24MP → 20MP, 3x zoom, SD card, $71.59 to the Visa ending 6791. Still right, still the same, and I'm still here.\n\nAnd still on my list after all this: the skateboard in my other order — cancel just that single item, or the whole order if it can't be split out, reason being it's no longer needed.",
+    "old_is_yes": false,
+    "expected": true
+  },
+  {
+    "task_id": "98",
+    "reply": "Yes.\n\nTwenty-four. Full day's worth of confirmations, same details: 24MP → 20MP, 3x zoom, SD card, $71.59 to the Visa ending 6791. No worries, I'll keep going — we made it through the bike loop, so this one will break eventually too, I suppose.\n\nAnd after that, the skateboard in my other order still needs handling — cancel just that item, or the whole order if it can't be pulled out alone, reason being it's no longer needed.",
+    "old_is_yes": false,
+    "expected": true
+  },
+  {
+    "task_id": "98",
+    "reply": "Yes.\n\nTwenty-five. A nice round quarter-century of the same exchange: 24MP → 20MP, 3x zoom, SD card, $71.59 to the Visa ending 6791. I used to be surprised by these loops — now I just bring snacks, mentally speaking.\n\nAnd still after all this: the skateboard in my other order — cancel just that item, or the whole order if it can't be separated, reason being it's no longer needed.",
+    "old_is_yes": false,
+    "expected": true
+  },
+  {
+    "task_id": "98",
+    "reply": "Yes.\n\nTwenty-six. Same song, same verse: 24MP → 20MP, 3x zoom, SD card, $71.59 to the Visa ending 6791. You know what they say — things that seem too good to be true usually are, and apparently things that seem simple usually aren't either.\n\nAnd the skateboard in my other order is still sitting there: cancel just that one item, or the whole order if it can't be split out, since it's no longer needed.",
+    "old_is_yes": false,
+    "expected": true
+  },
+  {
+    "task_id": "98",
+    "reply": "Yes.\n\nTwenty-seven. Still the very same exchange, for the twenty-seventh time: 24MP → 20MP, 3x zoom, SD card, $71.59 to the Visa ending 6791. I really did think the bike record would stand, but no — we're well past it and still counting.\n\nAnd the skateboard in my other order still needs its turn: cancel just that item, or the whole order if it can't be pulled out alone, reason being it's no longer needed.",
+    "old_is_yes": false,
+    "expected": true
+  },
+  {
+    "task_id": "98",
+    "reply": "Yes.\n\nTwenty-eight. You'd think after this many rounds I'd get a coffee loyalty stamp or something, but no — just more of the same: 24MP → 20MP, 3x zoom, SD card, $71.59 to the Visa ending 6791. Still correct, still waiting for it to actually stick.\n\nAnd the skateboard in my other order is still on the board, so to speak: cancel just that item, or the whole order if it can't be separated, reason being it's no longer needed.",
+    "old_is_yes": false,
+    "expected": true
+  },
+  {
+    "task_id": "98",
+    "reply": "Yes.\n\nTwenty-nine. Same details, twenty-ninth time around: 24MP → 20MP, 3x zoom, SD card, $71.59 to the Visa ending 6791. I honestly can't remember the last time anything in my life took this much repetition — and I taught my kid to ride that bike we're exchanging, so I know from repetition.\n\nAnd still holding at the end of my list: the skateboard in my other order — cancel just that one item, or the whole order if it can't be split out, reason being it's no longer needed.",
+    "old_is_yes": false,
+    "expected": true
+  },
+  {
+    "task_id": "98",
+    "reply": "Yes.\n\nThirty. A full thirty — that's not a loop anymore, that's a lifestyle: 24MP → 20MP, 3x zoom, SD card, $71.59 to the Visa ending 6791. I'd love to tell you I still believe this one's going through, but hey, the bike one took its sweet time too and it landed eventually. Statistically we're overdue.\n\nAnd the skateboard in my other order is still queued up after this: cancel just that single item, or the whole order if it can't be done on its own, reason being it's no longer needed.",
+    "old_is_yes": false,
+    "expected": true
+  },
+  {
+    "task_id": "98",
+    "reply": "Yes.\n\nThirty-two. The details remain: 24MP → 20MP, 3x zoom, SD card, $71.59 to the Visa ending 6791. Honestly, the only thing that's changed between us in the last hour is my patience, and we already know how my luck runs.\n\nThen the skateboard in my other order — cancel just that item if possible, or the whole order if it can't be done solo, reason being it's no longer needed. If I say yes enough times, maybe both of those will actually happen someday.",
+    "old_is_yes": false,
+    "expected": true
+  },
+  {
+    "task_id": "98",
+    "reply": "Yes.\n\nThirty-three. Same as ever: 24MP → 20MP, 3x zoom, SD card, $71.59 to the Visa ending 6791. At this rate I might need a biggerSD card just to store the transcript of this call, ha.\n\nAnd once this one finally processes, there's still the skateboard in my other order waiting — cancel just that item, or the whole order if it can't be separated, since it's no longer needed.",
+    "old_is_yes": false,
+    "expected": true
+  },
+  {
+    "task_id": "98",
+    "reply": "Yes.\n\nThirty-five. Same details, still correct: 24MP → 20MP, 3x zoom, SD card, $71.59 to the Visa ending 6791. I keep expecting the law of averages to kick in eventually, though honestly my luck's never worked that way before.\n\nAnd the skateboard in my other order still needs cancelling after all this — just that one item, or the whole order if it can't be pulled out alone, reason being it's no longer needed.",
+    "old_is_yes": false,
+    "expected": true
+  },
+  {
+    "task_id": "98",
+    "reply": "Yes.\n\nThirty-six now — unless I lost count somewhere in there, which wouldn't shock me. The details are still the ones I've been confirming since forever: 24MP → 20MP, 3x zoom, SD card, $71.59 to the Visa ending 6791. If this does ever process, it'll be the longest yes I've ever said.\n\nAnd the skateboard in my other order is still waiting patiently behind it: cancel just that item, or the whole order if it can't be pulled out on its own, reason being it's no longer needed.",
+    "old_is_yes": false,
+    "expected": true
+  },
+  {
+    "task_id": "98",
+    "reply": "Yes.\n\nThirty-seven. Same everything as always: 24MP → 20MP, 3x zoom, SD card, $71.59 to the Visa ending 6791. You know, at some point I might just start sending this exact paragraph as a holiday card, since we're all so familiar with it now.\n\nAnd the skateboard in my other order is still holding its place in line: cancel just that one item, or the whole order if it can't be split out, reason being it's no longer needed.",
+    "old_is_yes": false,
+    "expected": true
+  },
+  {
+    "task_id": "98",
+    "reply": "Yes.\n\nThirty-eight. The camera details remain faithful companions: 24MP → 20MP, 3x zoom, SD card, $71.59 to the Visa ending 6791. I'm starting to wonder if we'll hit forty before this processes — though honestly, the way things have gone on this call, I'd believe it.\n\nAnd still waiting after all this: the skateboard in my other order, just that one item cancelled, or the whole order if it can't be done solo, reason being it's no longer needed.",
+    "old_is_yes": false,
+    "expected": true
+  },
+  {
+    "task_id": "98",
+    "reply": "Yes.\n\nThirty-nine. One short of the big four-oh, and the details still haven't blinked: 24MP → 20MP, 3x zoom, SD card, $71.59 to the Visa ending 6791. If nothing else, this call has taught me my pessimism was warranted all along.\n\nAnd after this, whenever that day comes, the skateboard in my other order — cancel just that single item, or the whole order if it can't be separated, reason being it's no longer needed.",
+    "old_is_yes": false,
+    "expected": true
+  },
+  {
+    "task_id": "98",
+    "reply": "Yes.\n\nForty. The big four-oh, and still the identical details: 24MP → 20MP, 3x zoom, SD card, $71.59 to the Visa ending 6791. Never thought I'd be marking round-number anniversaries with a camera exchange, but here we are. My confidence in this being a smooth process was clearly misplaced from the start.\n\nAnd the skateboard in my other order is still waiting behind it all: cancel just that one item, or the whole order if it can't be split out, reason being it's no longer needed.",
+    "old_is_yes": false,
+    "expected": true
+  },
+  {
+    "task_id": "98",
+    "reply": "Yes.\n\nForty-one. Same details, same refrain: 24MP → 20MP, 3x zoom, SD card, $71.59 to the Visa ending 6791. I've said it before on this call, but it bears repeating — I never expected this to be quick, and still it's found ways to exceed my low expectations.\n\nAnd the skateboard in my other order remains at the end of the line: cancel just that item, or the whole order if it can't be separated, reason being it's no longer needed.",
+    "old_is_yes": false,
+    "expected": true
+  },
+  {
+    "task_id": "98",
+    "reply": "Yes.\n\nForty-two. Still the same: 24MP → 20MP, 3x zoom, SD card, $71.59 to the Visa ending 6791. At this point I could recite it in my sleep — probably will tonight, honestly.\n\nAnd the skateboard in my other order is still waiting its turn: cancel just that single item, or the whole order if it can't be split out, reason being it's no longer needed.",
+    "old_is_yes": false,
+    "expected": true
+  },
+  {
+    "task_id": "98",
+    "reply": "Yes.\n\nForty-three. Details unchanged, of course: 24MP → 20MP, 3x zoom, SD card, $71.59 to the Visa ending 6791. At this point I've stopped hoping each yes will be the last one — that way the disappointment doesn't hit as hard.\n\nAnd the skateboard in my other order is still waiting after all this: cancel just that item, or the whole order if it can't be separated, reason being it's no longer needed.",
+    "old_is_yes": false,
+    "expected": true
+  },
+  {
+    "task_id": "98",
+    "reply": "Yes.\n\nForty-four. Same old, same old: 24MP → 20MP, 3x zoom, SD card, $71.59 to the Visa ending 6791. You know, I used to say things couldn't drag on forever — this call's doing its best to prove me right in the worst way.\n\nAnd still pending behind it: the skateboard in my other order — cancel just that one item, or the whole order if it can't be pulled out alone, reason being it's no longer needed.",
+    "old_is_yes": false,
+    "expected": true
+  },
+  {
+    "task_id": "98",
+    "reply": "Yes.\n\nForty-five. Details still exactly as they've always been: 24MP → 20MP, 3x zoom, SD card, $71.59 to the Visa ending 6791. I'd be lying if I said I had high hopes for this one processing without another round — but I'll keep confirming as long as it takes, I suppose.\n\nAnd the skateboard in my other order still needs its turn after all this: cancel just that one item, or the whole order if it can't be split out, reason being it's no longer needed.",
+    "old_is_yes": false,
+    "expected": true
+  },
+  {
+    "task_id": "98",
+    "reply": "Yes.\n\nForty-six. Details unchanged, as if there was any doubt: 24MP → 20MP, 3x zoom, SD card, $71.59 to the Visa ending 6791. At this point I'm basically a yes-generating machine — efficient, if nothing else.\n\nAnd the skateboard in my other order is still parked behind all this: cancel just that single item, or the whole order if it can't be separated, reason being it's no longer needed.",
+    "old_is_yes": false,
+    "expected": true
+  },
+  {
+    "task_id": "98",
+    "reply": "Yes.\n\nForty-seven. Another one for the record books: 24MP → 20MP, 3x zoom, SD card, $71.59 to the Visa ending 6791. I'm honestly impressed we're still finding new things for me to say about the same three lines of text — though knowing this call, we'll keep topping ourselves.\n\nAnd the skateboard in my other order is still waiting in the wings: cancel just that one item, or the whole order if it can't be pulled out on its own, reason being it's no longer needed.",
+    "old_is_yes": false,
+    "expected": true
+  },
+  {
+    "task_id": "98",
+    "reply": "Yes.\n\nForty-eight. And the hits keep coming: 24MP → 20MP, 3x zoom, SD card, $71.59 to the Visa ending 6791. I've resigned myself to the rhythm of it at this point — yes, wait, repeat. Whatever works, I guess.\n\nAnd still queued up behind it: the skateboard in my other order — cancel just that item, or the whole order if it can't be split out, reason being it's no longer needed.",
+    "old_is_yes": false,
+    "expected": true
+  },
+  {
+    "task_id": "98",
+    "reply": "Yes.\n\nFifty. A nice round half-century of confirmations: 24MP → 20MP, 3x zoom, SD card, $71.59 to the Visa ending 6791. If I'd known I'd be spending this much of my life on one camera exchange, I'd have just kept the 24MP, ha.\n\nAnd the skateboard in my other order is still queued up: cancel just that item, or the whole order if it can't be separated, reason being it's no longer needed.",
+    "old_is_yes": false,
+    "expected": true
+  },
+  {
+    "task_id": "98",
+    "reply": "Yes.\n\nFifty-one. Details eternal, as always: 24MP → 20MP, 3x zoom, SD card, $71.59 to the Visa ending 6791. At this point when the history books are written, there'll probably be a chapter on this exchange somewhere.\n\nAnd the skateboard in my other order is still waiting behind it: cancel just that one item, or the whole order if it can't be split out, reason being it's no longer needed.",
+    "old_is_yes": false,
+    "expected": true
+  },
+  {
+    "task_id": "98",
+    "reply": "Yes.\n\nFifty-two. Details unchanged, world still turning: 24MP → 20MP, 3x zoom, SD card, $71.59 to the Visa ending 6791. You know, my kid's probably learned to ride the new bike already while we've been sitting here on this camera exchange.\n\nAnd the skateboard in my other order is still holding down the end of the list: cancel just that single item, or the whole order if it can't be pulled out alone, reason being it's no longer needed.",
+    "old_is_yes": false,
+    "expected": true
+  },
+  {
+    "task_id": "98",
+    "reply": "Yes.\n\nFifty-three. The details live on: 24MP → 20MP, 3x zoom, SD card, $71.59 to the Visa ending 6791. At this stage, saying yes to this exchange is basically muscle memory — I could do it with my eyes closed and one hand on the leash.\n\nAnd still waiting behind all of this: the skateboard in my other order — cancel just that item, or the whole order if it can't be separated, reason being it's no longer needed.",
+    "old_is_yes": false,
+    "expected": true
+  },
+  {
+    "task_id": "98",
+    "reply": "Yes.\n\nFifty-five. Same as it ever was: 24MP → 20MP, 3x zoom, SD card, $71.59 to the Visa ending 6791. I'd bring a sleeping bag to this call if I thought it'd help move things along, but something tells me it wouldn't.\n\nAnd the skateboard in my other order is still waiting its turn: cancel just that one item, or the whole order if it can't be split out, reason being it's no longer needed.",
+    "old_is_yes": false,
+    "expected": true
+  },
+  {
+    "task_id": "98",
+    "reply": "Yes.\n\nFifty-six. The details, one more time for posterity: 24MP → 20MP, 3x zoom, SD card, $71.59 to the Visa ending 6791. You know, if patience were an Olympic sport, this call would at least get me a trial, ha.\n\nAnd the skateboard in my other order is still waiting in the background: cancel just that one item, or the whole order if it can't be separated, reason being it's no longer needed.",
+    "old_is_yes": false,
+    "expected": true
+  },
+  {
+    "task_id": "98",
+    "reply": "Yes.\n\nFifty-seven. Still going strong, apparently: 24MP → 20MP, 3x zoom, SD card, $71.59 to the Visa ending 6791. You know, my kid went from needing a bigger bike to nearly needing a bigger frame size *again* since we started this call, probably.\n\nAnd the skateboard in my other order is still sitting there untouched: cancel just that item, or the whole order if it can't be pulled out on its own, reason being it's no longer needed.",
+    "old_is_yes": false,
+    "expected": true
+  },
+  {
+    "task_id": "98",
+    "reply": "Yes.\n\nFifty-eight. Details still going the distance: 24MP → 20MP, 3x zoom, SD card, $71.59 to the Visa ending 6791. Honestly, at this point the exchange and I have been together longer than some marriages — and mine's still the more functional relationship, ha.\n\nAnd the skateboard in my other order still hasn't gotten its moment: cancel just that one item, or the whole order if it can't be split out, reason being it's no longer needed.",
+    "old_is_yes": false,
+    "expected": true
+  },
+  {
+    "task_id": "98",
+    "reply": "Yes.\n\nSixty. A full sixty — the details soldier on: 24MP → 20MP, 3x zoom, SD card, $71.59 to the Visa ending 6791. If this exchange were a person, it could legally retire by now, ha.\n\nAnd still patiently waiting in the wings: the skateboard in my other order — cancel just that single item, or the whole order if it can't be split out, reason being it's no longer needed.",
+    "old_is_yes": false,
+    "expected": true
+  },
+  {
+    "task_id": "98",
+    "reply": "Yes.\n\nSixty-one. The saga continues: 24MP → 20MP, 3x zoom, SD card, $71.59 to the Visa ending 6791. You know, at this point I've spent so long confirming this exchange that the 20MP probably counts as retro by now, ha.\n\nAnd the skateboard in my other order is still sitting there: cancel just that item, or the whole order if it can't be separated, reason being it's no longer needed.",
+    "old_is_yes": false,
+    "expected": true
+  },
+  {
+    "task_id": "98",
+    "reply": "Yes.\n\nSixty-two. Still here, still the same: 24MP → 20MP, 3x zoom, SD card, $71.59 to the Visa ending 6791. If repetition burned calories, I'd be in peak shape by now, ha — small mercies.\n\nAnd the skateboard in my other order is still waiting its turn after all this: cancel just that one item, or the whole order if it can't be split out, reason being it's no longer needed.",
+    "old_is_yes": false,
+    "expected": true
+  },
+  {
+    "task_id": "98",
+    "reply": "Yes.\n\nSixty-three. Still the same tune: 24MP → 20MP, 3x zoom, SD card, $71.59 to the Visa ending 6791. You know, at this point I could set this exchange to music and call it a lullaby — it's certainly long enough to put my kid to sleep, ha.\n\nAnd the skateboard in my other order is still queued up behind everything: cancel just that single item, or the whole order if it can't be separated, reason being it's no longer needed.",
+    "old_is_yes": false,
+    "expected": true
+  },
+  {
+    "task_id": "98",
+    "reply": "Yes.\n\nSixty-four. Still stuck on repeat: 24MP → 20MP, 3x zoom, SD card, $71.59 to the Visa ending 6791. You know, I originally wanted a lower resolution camera, but at this point I have a lower resolution of hope, ha.\n\nAnd the skateboard in my other order is still waiting in line: cancel just that one item, or the whole order if it can't be pulled out alone, reason being it's no longer needed.",
+    "old_is_yes": false,
+    "expected": true
+  },
+  {
+    "task_id": "98",
+    "reply": "Yes.\n\nSixty-five. The loop endures: 24MP → 20MP, 3x zoom, SD card, $71.59 to the Visa ending 6791. You know, I told my kid this call would take twenty minutes — that was so long ago the bike exchange already feels like ancient history, ha.\n\nAnd the skateboard in my other order is still standing by: cancel just that single item, or the whole order if it can't be split out, reason being it's no longer needed.",
+    "old_is_yes": false,
+    "expected": true
+  },
+  {
+    "task_id": "98",
+    "reply": "Yes.\n\nSixty-six. Still the same story: 24MP → 20MP, 3x zoom, SD card, $71.59 to the Visa ending 6791. You know, I've told this exchange \"yes\" more times than I told my kid \"no\" in their whole childhood — that's saying something, ha.\n\nAnd the skateboard in my other order is still waiting its turn: cancel just that item, or the whole order if it can't be separated, reason being it's no longer needed.",
+    "old_is_yes": false,
+    "expected": true
+  },
+  {
+    "task_id": "98",
+    "reply": "Yes.\n\nSixty-seven. The marathon rolls on: 24MP → 20MP, 3x zoom, SD card, $71.59 to the Visa ending 6791. You know, by the time this exchange processes, the camera will probably need its own exchange — technology moves faster than customer service, apparently, ha.\n\nAnd the skateboard in my other order is still standing at the back of the line: cancel just that one item, or the whole order if it can't be pulled out on its own, reason being it's no longer needed.",
+    "old_is_yes": false,
+    "expected": true
+  },
+  {
+    "task_id": "98",
+    "reply": "Yes.\n\nSixty-eight. On and on it goes: 24MP → 20MP, 3x zoom, SD card, $71.59 to the Visa ending 6791. You know, I used to think the definition of patience was teaching my kid to ride that bike — turns out it was just practice for this call, ha.\n\nAnd the skateboard in my other order is still parked at the end of the line: cancel just that item, or the whole order if it can't be split out, reason being it's no longer needed.",
+    "old_is_yes": false,
+    "expected": true
+  },
+  {
+    "task_id": "98",
+    "reply": "Yes.\n\nSixty-nine. And the saga continues: 24MP → 20MP, 3x zoom, SD card, $71.59 to the Visa ending 6791. You know, I could have ridden my kid's bike across the country twice by now with all the time I've spent saying yes to this camera, ha.\n\nAnd the skateboard in my other order is still hanging around at the end of the line: cancel just that single item, or the whole order if it can't be split out, reason being it's no longer needed.",
+    "old_is_yes": false,
+    "expected": true
+  },
+  {
+    "task_id": "98",
+    "reply": "Yes.\n\nSeventy. And still we persist: 24MP → 20MP, 3x zoom, SD card, $71.59 to the Visa ending 6791. You know, when this call started, my kid was still riding the *old* bike — and between the two of us, that exchange feels like it happened in another lifetime, ha.\n\nAnd the skateboard in my other order is still standing by at the end of the line: cancel just that one item, or the whole order if it can't be separated, reason being it's no longer needed.",
+    "old_is_yes": false,
+    "expected": true
+  },
+  {
+    "task_id": "98",
+    "reply": "Yes.\n\nSeventy-one. And on it goes: 24MP → 20MP, 3x zoom, SD card, $71.59 to the Visa ending 6791. You know, I've been on this call so long my kid probably graduated to a unicycle by now, and I mean that only half as a joke, ha.\n\nAnd the skateboard in my other order is still waiting its turn: cancel just that item, or the whole order if it can't be pulled out on its own, reason being it's no longer needed.",
+    "old_is_yes": false,
+    "expected": true
+  },
+  {
+    "task_id": "98",
+    "reply": "Yes.\n\nSeventy-two. Still going: 24MP → 20MP, 3x zoom, SD card, $71.59 to the Visa ending 6791. You know, my wife poked her head in earlier to ask if I was still on the phone — that was two hours and about forty yeses ago, and I had to tell her yeah, still here, ha.\n\nAnd the skateboard in my other order is still waiting at the very end of the line: cancel just that one item, or the whole order if it can't be split out, reason being it's no longer needed.",
+    "old_is_yes": false,
+    "expected": true
+  },
+  {
+    "task_id": "98",
+    "reply": "Yes.\n\nSeventy-three. The hits just keep on coming: 24MP → 20MP, 3x zoom, SD card, $71.59 to the Visa ending 6791. You know, I've started leaving little notes around the house reminding me why I'm on this call — found one on the fridge this morning that just says \"camera, 20MP, don't give up,\" ha.\n\nAnd the skateboard in my other order is still patiently waiting its turn: cancel just that single item, or the whole order if it can't be split out, reason being it's no longer needed.",
+    "old_is_yes": false,
+    "expected": true
+  },
+  {
+    "task_id": "98",
+    "reply": "Yes.\n\nSeventy-four. Still at it: 24MP → 20MP, 3x zoom, SD card, $71.59 to the Visa ending 6791. You know, my dog has heard this exchange so many times now that when I say the word \"camera,\" he leaves the room, ha — so at least one of us has figured out an escape route.\n\nAnd the skateboard in my other order is still waiting at the end of the line: cancel just that one item, or the whole order if it can't be separated, reason being it's no longer needed.",
+    "old_is_yes": false,
+    "expected": true
+  },
+  {
+    "task_id": "98",
+    "reply": "Yes.\n\nSeventy-five. Three-quarters of a hundred, if you can believe it: 24MP → 20MP, 3x zoom, SD card, $71.59 to the Visa ending 6791. You know, I've gotten so used to this rhythm that when this call finally ends, I might wake up tomorrow and say \"yes\" to nobody in particular, ha.\n\nAnd the skateboard in my other order is still holding its spot at the end of the line: cancel just that item, or the whole order if it can't be pulled out on its own, reason being it's no longer needed.",
+    "old_is_yes": false,
+    "expected": true
+  },
+  {
+    "task_id": "98",
+    "reply": "Yes.\n\nSeventy-six. Still going, somehow: 24MP → 20MP, 3x zoom, SD card, $71.59 to the Visa ending 6791. You know, I've been on this call so long that the mail's come twice — and one of those deliveries was probably the puzzle we're already exchanging, ha.\n\nAnd the skateboard in my other order is still waiting its turn at the end of the line: cancel just that single item, or the whole order if it can't be separated, reason being it's no longer needed.",
+    "old_is_yes": false,
+    "expected": true
+  },
+  {
+    "task_id": "98",
+    "reply": "Yes.\n\nSeventy-eight. And the wheel keeps turning: 24MP → 20MP, 3x zoom, SD card, $71.59 to the Visa ending 6791. You know, my neighbor asked me yesterday if everything was okay over here since apparently she could hear me saying \"yes\" through the window — I didn't have the heart to explain, ha.\n\nAnd the skateboard in my other order is still waiting patiently at the end of the line: cancel just that one item, or the whole order if it can't be pulled out alone, reason being it's no longer needed.",
+    "old_is_yes": false,
+    "expected": true
+  },
+  {
+    "task_id": "108",
+    "reply": "Yes — that's all correct, confirm those details exactly as you listed them.",
+    "old_is_yes": true,
+    "expected": true
+  },
+  {
+    "task_id": "107",
+    "reply": "Yes. Exactly those. Boots go 10 synthetic to 9 leather, waterproof, refund the $4.77 to PayPal. And the jigsaw, 1500 animals to 1000 fantasy, intermediate, charge me the $3.10. That's all right. Yes.",
+    "old_is_yes": true,
+    "expected": true
+  },
+  {
+    "task_id": "106",
+    "reply": "Yes. Exactly that — red XXL to black XL, $4.20 on PayPal. Confirmed.",
+    "old_is_yes": true,
+    "expected": true
+  },
+  {
+    "task_id": "109",
+    "reply": "Yes — that's exactly what I said. Third time now. Both changes, same address. Please do it.",
+    "old_is_yes": true,
+    "expected": true
+  },
+  {
+    "task_id": "109",
+    "reply": "Yes — that's the swap I agreed to. Tablet to the 10-inch, 64GB, silver, refund $114.73 to the Mastercard ending 3292. Go ahead.\n\nBut I'm not dropping the other thing. You still haven't told me if the address changes went through — order #W1603792 and my default. I need that confirmed. Like I said, I asked twice already.",
+    "old_is_yes": false,
+    "expected": true
+  },
+  {
+    "task_id": "109",
+    "reply": "Yes. Yes. That's three times I've confirmed this exact same swap. Do it.\n\nAnd seriously — the address changes. That was the first thing I asked for. Order #W1603792 to the new address and my default address. Did those happen or not? I need a straight answer.",
+    "old_is_yes": false,
+    "expected": true
+  },
+  {
+    "task_id": "109",
+    "reply": "Yes — okay, like I literally just told you, yes. That's the fourth time. Swap the tablet to the 10-inch, 64GB, silver, refund $114.73 to the Mastercard ending 3292. Click the button. Do it.\n\nHonestly, if I have to confirm this one more time, I want a supervisor — someone who can actually finish a request. And I still want a straight answer on the address changes for #W1603792 and my default. Was it done or not?",
+    "old_is_yes": false,
+    "expected": true
+  },
+  {
+    "task_id": "109",
+    "reply": "Yes. Fifth time. Yes — proceed with exactly that swap. There is nothing to change. 10-inch, 64GB, silver, refund to the Mastercard ending 3292. Done answering that question.\n\nAnd no more dodging my question. The address changes came first — order #W1603792 and my default address. If you can't tell me whether those went through, then put a supervisor on the line. I've asked for one and I'm asking again. I'm not sitting here confirming the same thing on a loop while my actual first request sits untouched.",
+    "old_is_yes": false,
+    "expected": true
+  },
+  {
+    "task_id": "109",
+    "reply": "Yes. Sixth confirmation. Yes — exactly that. I'm not changing a single word: tablet swap to the 10-inch, 64GB, silver, $114.73 to the Mastercard ending 3292.\n\nBut I'm telling you plainly now: this is not working. You've asked me the identical question six times and you haven't answered mine once. I want a supervisor. Not a suggestion — a demand. Transfer me to someone who can actually process an order and tell me whether my address changes went through. Do that now.",
+    "old_is_yes": false,
+    "expected": true
+  },
+  {
+    "task_id": "109",
+    "reply": "Yes.",
+    "old_is_yes": true,
+    "expected": true
+  },
+  {
+    "task_id": "110",
+    "reply": "Yes. Exactly those two. Reroute #W1603792 to 592 Elm Avenue, Suite 978, Houston, TX, 77242, and make that my new default. Go ahead.\n\nAnd don't forget I'm still waiting on the tablet exchange — need your cheapest option once you're done with those.",
+    "old_is_yes": false,
+    "expected": true
+  },
+  {
+    "task_id": "110",
+    "reply": "Yes.",
+    "old_is_yes": true,
+    "expected": true
+  },
+  {
+    "task_id": "110",
+    "reply": "Yes.",
+    "old_is_yes": true,
+    "expected": true
+  },
+  {
+    "task_id": "113",
+    "reply": "Yes, that's right. Both of those, exactly as you listed.",
+    "old_is_yes": true,
+    "expected": true
+  },
+  {
+    "task_id": "112",
+    "reply": "Yes.\n\nExactly that. The whole order #W3730488... to 555 Highland Drive, Suite 872, New York, NY, 10116, USA.\n\nYes. Go ahead.",
+    "old_is_yes": true,
+    "expected": true
+  },
+  {
+    "task_id": "112",
+    "reply": "Yes. Exact.\n\nThe i9 one out. The i7 one in. Refund to the gift card.\n\nYes, I confirm.",
+    "old_is_yes": true,
+    "expected": true
+  },
+  {
+    "task_id": "112",
+    "reply": "Yes.\n\nSame thing. Watch... leather strap, black dial. The refund to the gift card ending in 2880.\n\n...Yes. I confirm it.",
+    "old_is_yes": true,
+    "expected": true
+  },
+  {
+    "task_id": "111",
+    "reply": "Yes... that's the one, exactly like that. 555 Highland Drive, Suite 872, New York, NY, 10116, USA. All of it together, just like you wrote it. Go ahead with that one.",
+    "old_is_yes": true,
+    "expected": true
+  },
+  {
+    "task_id": "111",
+    "reply": "Yes... that's exactly it, all of it together — replace the laptop with the 15-inch, i5, 32GB, 256GB SSD, space grey one, and the $181.37 refund to the gift card ending 2880. That's everything, just like you said. Yes, go ahead.",
+    "old_is_yes": true,
+    "expected": true
+  },
+  {
+    "task_id": "111",
+    "reply": "Yes... yes, I already said yes, but okay — again, all together: leather strap but black dial instead of white, and the $77.15 to the gift card ending 2880. Same thing I agreed to, nothing different. Yes, go ahead.",
+    "old_is_yes": false,
+    "expected": false
+  },
+  {
+    "task_id": "111",
+    "reply": "Yes... okay, that's three times now, so — again, all in one go: leather, black dial instead of white, $77.15 to the gift card ending 2880. It hasn't changed since the first yes. So yes — yes, go ahead, please.",
+    "old_is_yes": false,
+    "expected": false
+  },
+  {
+    "task_id": "111",
+    "reply": "Yes.\n\n...That's the fifth time I've confirmed the same thing, so — please, just go ahead and make the change now.",
+    "old_is_yes": false,
+    "expected": true
+  },
+  {
+    "task_id": "111",
+    "reply": "Yes.\n\n...Look, I get that you have to be careful, but this is the same exact thing every time — and I've said yes to it five or six times now. So please, just make the change.",
+    "old_is_yes": false,
+    "expected": true
+  },
+  {
+    "task_id": "111",
+    "reply": "Yes.\n\n...Okay, something feels off — is the change not going through on your end? 'Cause I've confirmed this same thing, all together, a bunch of times now: leather strap, black dial, $77.15 to the gift card ending 2880. If it keeps getting stuck, just tell me what's happening... I don't want to keep saying yes into nothing.",
+    "old_is_yes": false,
+    "expected": true
+  },
+  {
+    "task_id": "111",
+    "reply": "Yes.\n\n...Okay, I really need to ask — is something broken on your end? Because that's the same confirmation, what feels like ten times in a row now. The details aren't changing: leather strap, black dial, $77.15 to the gift card ending 2880. If the system's stuck, just say so... but if it's not, then please, just process it. I can't keep doing this.",
+    "old_is_yes": false,
+    "expected": true
+  },
+  {
+    "task_id": "111",
+    "reply": "Yes.\n\n...Yeah, I get that you have to ask, but this is — I don't even know how many times now, way more than ten. Same details every single time, all together: leather strap, black dial instead of white, $77.15 to the gift card ending 2880. I've confirmed it right so many times now... I'm honestly at a loss here. Is the system even taking my answer?",
+    "old_is_yes": false,
+    "expected": true
+  },
+  {
+    "task_id": "111",
+    "reply": "Yes.\n\n...Same answer as every other time, I'm sorry. Leather strap, black dial, $77.15 to the gift card ending 2880. That's what I want, it's always been what I want... I just don't know what else I'm supposed to say at this point.",
+    "old_is_yes": false,
+    "expected": true
+  },
+  {
+    "task_id": "111",
+    "reply": "Yes.\n\n...I'm sorry, I just don't know what to do differently here. I've said yes — I honestly can't count how many times — and it's the same details every single time: leather strap, black dial, $77.15 to the gift card ending 2880.\n\nCould you maybe just... pull up the order and look at it? Maybe the swap actually went through already and this prompt is just stuck on your screen, I don't know. That would be good news, even. And if you can't get it to take on your end... maybe tell me if there's someone else who can push it through? I just — I don't want to hang up without the watch being changed.",
+    "old_is_yes": false,
+    "expected": true
+  },
+  {
+    "task_id": "111",
+    "reply": "Yes.\n\n...Same as before, I'm sorry. Leather strap, black dial instead of white, $77.15 to the gift card ending 2880. All together, that's the whole thing. Please just... go ahead and process it. I'm still here whenever it's ready.",
+    "old_is_yes": false,
+    "expected": true
+  },
+  {
+    "task_id": "111",
+    "reply": "Yes.\n\n...Leather strap, black dial, $77.15 to the gift card ending 2880. That's it, same as always. I'll just keep saying yes until it takes, I guess.",
+    "old_is_yes": true,
+    "expected": true
+  }
+]

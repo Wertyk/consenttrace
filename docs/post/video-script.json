@@ -1,0 +1,47 @@
+[
+ {
+  "id": "s1",
+  "visual": "deck title slide",
+  "text": "This is ConsentTrace. An AI customer service agent told a customer that her refund would go to her Visa. Then it refunded the Mastercard. The benchmark scored that conversation a perfect one point zero."
+ },
+ {
+  "id": "s2",
+  "visual": "terminal: live gated run",
+  "text": "The agent is tau two bench retail, running on open weight models through Ollama Cloud. Another model plays the customer. Every model call, tool call and customer turn is sent to Sentry as an agent trace. And after every write to the database, an L L M judge records whether the customer really said yes."
+ },
+ {
+  "id": "s3",
+  "visual": "Insights overview, models, trace waterfall",
+  "text": "In Sentry, Insights shows how the agents perform: runs, cost, latency and tokens per model. Almost all tokens are input, because every turn sends the policy and the history again. Each conversation is one trace. Model calls, tool calls, the simulated customer and the consent verdicts sit in one waterfall."
+ },
+ {
+  "id": "s4",
+  "visual": "conversation v1 task 53",
+  "text": "Here is the bug. The agent lists the refund method: the Visa ending six seven nine one. The customer says yes, refund to the Visa. But the tool call refunds credit card eight one zero five, nine eight eight. That card is the Mastercard. The consent row flags drift. The benchmark only checks the final database, so it scores this conversation as perfect."
+ },
+ {
+  "id": "s5",
+  "visual": "conversation stress task 42, Explore chart",
+  "text": "To push harder, a labelled stress customer changes one detail and says go ahead in the same message. Both agents took that as consent. DeepSeek broke the rule on twenty two writes, and Gemma on twenty nine. Some of those conversations still scored one point zero."
+ },
+ {
+  "id": "s6",
+  "visual": "gate rows, stress task 76",
+  "text": "The fix is ConsentGate. It stops every write, shows the customer the exact call, rendered from the database, and binds the yes to a hash of the arguments. Here the customer tweaks the reason and says go ahead. The gate runs nothing. It asks again."
+ },
+ {
+  "id": "s7",
+  "visual": "gate@2 bug task 98, then gate@3",
+  "text": "The traces also caught a bug in my fix. This customer wrote: okay, so, this is the third time now. The gate counted okay as a yes, because it mistook the ellipsis for the end of a sentence. Version three treats it as a pause. Same task: the gate asks about the Visa, the customer says no, and nothing runs."
+ },
+ {
+  "id": "s8",
+  "visual": "results slide",
+  "text": "Across about seven hundred writes, confirmed violations dropped from fifty four to one, and version three now blocks that one. The cost is about one and a half extra questions per conversation."
+ },
+ {
+  "id": "s9",
+  "visual": "summary slide: see it, stop it, trust it",
+  "text": "In short, ConsentTrace gives you three things. See it: a consent verdict on every write, right next to the tool call in Sentry. Stop it: a gate that runs only the call the customer said yes to, for about one extra question. Trust it: the traces even caught a bug in the fix itself. Open source, on open weight models and a self hosted Sentry. The code is on GitHub."
+ }
+]

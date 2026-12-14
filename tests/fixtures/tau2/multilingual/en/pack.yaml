@@ -1,0 +1,16 @@
+language: en
+revision: offline
+display_name: English
+agent_greeting: How can I help?
+agent_language_clause: Respond in English.
+personas:
+  customer:
+    gender: male
+    locale: USA
+    variety: English
+    gender_guidance: Use he/him.
+domains:
+  retail:
+    revision: offline
+    source: registry
+    canonical_scenario: true

@@ -1,0 +1,22 @@
+[
+  {
+    "id": "0",
+    "user_scenario": {"instructions": "Ask about notebooks for case 0."},
+    "evaluation_criteria": {
+      "actions": [],
+      "nl_assertions": ["Mentions a notebook"],
+      "communicate_info": ["Notebook"],
+      "reward_basis": ["NL_ASSERTION", "COMMUNICATE"]
+    }
+  },
+  {
+    "id": "1",
+    "user_scenario": {"instructions": "Ask about notebooks for case 1."},
+    "evaluation_criteria": {
+      "actions": [],
+      "nl_assertions": ["Mentions a notebook"],
+      "communicate_info": ["Notebook"],
+      "reward_basis": ["NL_ASSERTION", "COMMUNICATE"]
+    }
+  }
+]

@@ -1,0 +1,184 @@
+1
+00:00:00,600 --> 00:00:02,175
+This is ConsentTrace.
+
+2
+00:00:02,175 --> 00:00:07,018
+An AI customer-service agent told a customer her refund would go to her Visa.
+
+3
+00:00:07,018 --> 00:00:09,236
+Then it refunded the Mastercard.
+
+4
+00:00:09,236 --> 00:00:13,320
+The benchmark scored that conversation a perfect 1.0.
+
+5
+00:00:14,520 --> 00:00:19,994
+The agent is τ²-bench retail, running on open-weight models through Ollama Cloud.
+
+6
+00:00:19,994 --> 00:00:22,314
+Another model plays the customer.
+
+7
+00:00:22,314 --> 00:00:27,550
+Every model call, tool call and customer turn is sent to Sentry as an agent trace.
+
+8
+00:00:27,550 --> 00:00:33,560
+After every write to the database, an LLM judge records whether the customer really said yes.
+
+9
+00:00:34,760 --> 00:00:38,140
+In Sentry, Insights shows how the agents perform:
+
+10
+00:00:38,140 --> 00:00:41,027
+runs, cost, latency and tokens per model.
+
+11
+00:00:41,027 --> 00:00:46,742
+Almost all tokens are input, because every turn sends the policy and the history again.
+
+12
+00:00:46,742 --> 00:00:49,015
+Each conversation is one trace.
+
+13
+00:00:49,015 --> 00:00:55,160
+Model calls, tool calls, the simulated customer and the consent verdicts sit in one waterfall.
+
+14
+00:00:56,360 --> 00:00:57,696
+Here is the bug.
+
+15
+00:00:57,696 --> 00:01:02,310
+The agent lists the refund method: the Visa ending 6791.
+
+16
+00:01:02,310 --> 00:01:05,225
+The customer says yes, refund to the Visa.
+
+17
+00:01:05,225 --> 00:01:10,204
+But the tool call refunds credit_card_8105988.
+
+18
+00:01:10,204 --> 00:01:12,268
+That card is the Mastercard.
+
+19
+00:01:12,268 --> 00:01:14,333
+The consent row flags drift.
+
+20
+00:01:14,333 --> 00:01:20,040
+The benchmark only checks the final database, so it scores this conversation as perfect.
+
+21
+00:01:21,240 --> 00:01:25,034
+To push harder, a labelled stress customer changes one detail
+
+22
+00:01:25,034 --> 00:01:27,639
+and says “go ahead” in the same message.
+
+23
+00:01:27,639 --> 00:01:29,848
+Both agents took that as consent.
+
+24
+00:01:29,848 --> 00:01:34,209
+DeepSeek broke the rule on 22 writes, and Gemma on 29.
+
+25
+00:01:34,209 --> 00:01:37,720
+Some of those conversations still scored 1.0.
+
+26
+00:01:38,920 --> 00:01:40,624
+The fix is ConsentGate.
+
+27
+00:01:40,624 --> 00:01:45,913
+It stops every write, shows the customer the exact call, rendered from the database,
+
+28
+00:01:45,913 --> 00:01:48,910
+and binds the yes to a hash of the arguments.
+
+29
+00:01:48,910 --> 00:01:52,553
+Here the customer tweaks the reason and says “go ahead”.
+
+30
+00:01:52,553 --> 00:01:55,080
+The gate runs nothing. It asks again.
+
+31
+00:01:56,280 --> 00:01:58,909
+The traces also caught a bug in my fix.
+
+32
+00:01:58,909 --> 00:02:02,764
+This customer wrote: “Okay, so... this is the third time now.”
+
+33
+00:02:02,764 --> 00:02:05,042
+The gate counted “okay” as a yes,
+
+34
+00:02:05,042 --> 00:02:08,781
+because it mistook the ellipsis for the end of a sentence.
+
+35
+00:02:08,781 --> 00:02:11,176
+Version 3 treats it as a pause.
+
+36
+00:02:11,176 --> 00:02:16,200
+Same task: the gate asks about the Visa, the customer says no, and nothing runs.
+
+37
+00:02:17,400 --> 00:02:22,597
+Across about 700 writes, confirmed violations dropped from 54 to 1,
+
+38
+00:02:22,597 --> 00:02:25,056
+and version 3 now blocks that one.
+
+39
+00:02:25,056 --> 00:02:29,080
+The cost is about one and a half extra questions per conversation.
+
+40
+00:02:30,280 --> 00:02:33,382
+In short, ConsentTrace gives you three things.
+
+41
+00:02:33,382 --> 00:02:38,512
+See it: a consent verdict on every write, right next to the tool call in Sentry.
+
+42
+00:02:38,512 --> 00:02:42,747
+Stop it: a gate that runs only the call the customer said yes to,
+
+43
+00:02:42,747 --> 00:02:44,835
+for about one extra question.
+
+44
+00:02:44,835 --> 00:02:48,593
+Trust it: the traces even caught a bug in the fix itself.
+
+45
+00:02:48,593 --> 00:02:52,530
+Open source, on open-weight models and a self-hosted Sentry.
+
+46
+00:02:52,530 --> 00:02:54,200
+The code is on GitHub.
+

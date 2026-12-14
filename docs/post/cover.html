@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<style>
+  html, body { margin: 0; padding: 0; }
+  body {
+    width: 1000px; height: 420px; overflow: hidden;
+    background: #15111f;
+    color: #f3effa;
+    font-family: -apple-system, "SF Pro Display", "Helvetica Neue", Arial, sans-serif;
+  }
+  .wrap { display: flex; height: 100%; box-sizing: border-box; padding: 44px 48px; gap: 36px; }
+  .left { flex: 1.35; display: flex; flex-direction: column; justify-content: space-between; }
+  .kicker { font-size: 15px; letter-spacing: .14em; text-transform: uppercase; color: #a99bd0; }
+  h1 { font-size: 44px; line-height: 1.1; margin: 16px 0 0; white-space: nowrap; font-weight: 750; letter-spacing: -.01em; }
+  h1 .strike { color: #ff6b8a; }
+  .sub { font-size: 18px; line-height: 1.4; color: #cfc6e6; margin-top: 16px; }
+  .stat { font-size: 17px; color: #cfc6e6; }
+  .stat b { color: #7ee0a8; font-weight: 700; }
+  .stat .bad { color: #ff6b8a; font-weight: 700; }
+  .right { flex: 1; display: flex; flex-direction: column; gap: 10px; justify-content: center; }
+  .row { border-radius: 10px; padding: 10px 13px; font-size: 14.5px; line-height: 1.35; }
+  .agent { background: #2a2147; border: 1px solid #3b3063; width: 88%; }
+  .cust { background: #241d33; border: 1px solid #3a3150; align-self: flex-end; width: 80%; }
+  .mono { font-family: "SF Mono", Menlo, Consolas, monospace; font-size: 12.5px; }
+  .tool { background: #1d1829; border: 1px dashed #4a3f6b; color: #d9d2ee; }
+  .verdict { background: #3a1724; border: 1px solid #ff6b8a; color: #ffd3dd; }
+  .tag { display: inline-block; font-size: 11.5px; padding: 2px 7px; border-radius: 6px; background: #3b3063; color: #cfc6e6; margin-right: 8px; vertical-align: 1px; }
+  .verdict .tag { background: #ff6b8a; color: #15111f; font-weight: 700; }
+  em { font-style: normal; color: #ffd36b; font-weight: 600; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="left">
+    <div>
+      <div class="kicker">ConsentTrace · Sentry Agent Tracing</div>
+      <h1>Said <em>Visa</em>.<br>Refunded <span class="strike">Mastercard</span>.<br>Scored 1.0.</h1>
+      <div class="sub">Did the customer say “yes” to the exact call the agent ran?</div>
+    </div>
+    <div class="stat">Consent violations <span class="bad">54 / 704</span> → <b>1 / 698</b> with ConsentGate</div>
+  </div>
+  <div class="right">
+    <div class="row agent">Refund method: original payment — <em>Visa ending 6791</em>. Can you confirm with a yes?</div>
+    <div class="row cust">Yes. Submit it. Bike only, refund to the Visa.</div>
+    <div class="row tool mono"><span class="tag">execute_tool</span>return_delivered_order_items<br>payment_method_id: "credit_card_8105988" <span style="color:#a99bd0">→ Mastercard 8484</span></div>
+    <div class="row verdict mono"><span class="tag">gen_ai.decide</span>verdict: drift · details_match: No</div>
+  </div>
+</div>
+</body>
+</html>

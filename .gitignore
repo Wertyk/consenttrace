@@ -1,0 +1,40 @@
+# Secrets — never commit
+.env
+.env.*
+!.env.example
+
+# Python / uv
+.venv/
+__pycache__/
+*.py[cod]
+.uv-cache/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+*.egg-info/
+dist/
+build/
+
+# τ²-bench run outputs (may contain full transcripts)
+runs/
+data/simulations/
+
+# Media work files
+*.openscreen
+media/raw/
+
+# OS / editors
+.DS_Store
+.idea/
+.vscode/
+
+# Local Sentry and architecture checks
+.sentry-selfhosted/
+.import_linter_cache/
+.pytest-tmp/
+
+# Pinned benchmark data
+.tau2-data/
+
+# Partial consent validation and replay of newly added calls
+.consenttrace-cache/

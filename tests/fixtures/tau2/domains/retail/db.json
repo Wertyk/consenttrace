@@ -1,0 +1,7 @@
+{
+  "products": {
+    "100": {"name": "Notebook", "product_id": "100", "variants": {}}
+  },
+  "users": {},
+  "orders": {}
+}

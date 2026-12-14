@@ -1,0 +1,19 @@
+{
+  "source": "https://ollama.com/pricing",
+  "date": "2026-12-13",
+  "units": "USD per million tokens, ordered by uncached input, cached input, output",
+  "standard": {
+    "deepseek-v4.1-flash": ["0.30", "0.006", "1.20"],
+    "glm-5.3-flash": ["0.15", "0.03", "0.50"],
+    "mimo-v2.6-flash": ["0.14", "0.0028", "0.28"],
+    "mimo-v2.6-pro": ["0.435", "0.0036", "0.87"],
+    "nemotron-3-super": ["0.015", "0.015", "0.60"],
+    "gpt-oss:20b": ["0.07", "0.035", "0.30"],
+    "gpt-oss:120b": ["0.15", "0.014", "0.60"],
+    "gemma4:31b": ["0.14", "0.05", "0.40"],
+    "minimax-m3.1-flash": ["0.15", "0.015", "0.60"]
+  },
+  "off_peak": {
+    "deepseek-v4.1-flash": ["0.15", "0.003", "0.60"]
+  }
+}

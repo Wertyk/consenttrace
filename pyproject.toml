@@ -1,0 +1,112 @@
+[project]
+name = "consenttrace"
+version = "0.1.0"
+description = "Trace, audit and enforce customer consent for τ²-bench retail writes with Sentry Agent Tracing"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.15.2"
+dependencies = [
+    "audioop-lts>=0.2.2",
+    "litellm>=1.113.4",
+    "pydantic>=2.14.4",
+    "pydantic-settings>=2.16.4",
+    "python-dotenv>=1.2.4",
+    "sentry-sdk>=3.1.0",
+    "tau2>=2.0.0",
+    "typer>=0.29.3",
+]
+
+[project.scripts]
+consenttrace = "consenttrace.main.cli:app"
+
+[build-system]
+requires = ["uv_build>=0.13.15,<0.14.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "import-linter>=2.17",
+    "pytest>=9.2.0",
+    "ruff>=0.17.7",
+    "ty>=1.4.0",
+]
+
+[tool.uv.sources]
+tau2 = { git = "https://github.com/sierra-research/tau2-bench", rev = "d922290" }
+
+[tool.uv]
+# tau2 still publishes litellm<1.82.7 in the wheel metadata.
+override-dependencies = ["litellm>=1.113.4"]
+
+# ADR 0002: mirror the base dependencies at d922290, relaxing only the two
+# ceilings exercised by the offline retail smoke test.
+[[tool.uv.dependency-metadata]]
+name = "tau2"
+version = "2.0.0"
+requires-python = ">=3.12"
+requires-dist = [
+    "rich",
+    "tabulate>=0.9.0",
+    "fastapi>=0.115.11",
+    "uvicorn>=0.34.0",
+    "pandas>=2.2.3",
+    "psutil>=7.0.0",
+    "loguru>=0.7.3",
+    "docstring-parser>=0.16",
+    "litellm>=1.80.15",
+    "tenacity>=9.0.0",
+    "deepdiff>=8.4.2",
+    "addict>=2.4.0",
+    "PyYAML>=6.0.2",
+    "toml>=0.10.2",
+    "python-dotenv>=1.0.0",
+    "typer>=0.12.5",
+    "requests>=2.31.0",
+    "numpy>=1.24.0",
+    "httpx>=0.24.0",
+    "pydantic>=2.12",
+]
+
+[tool.ruff]
+line-length = 100
+extend-exclude = [".sentry-selfhosted", "*.md"]
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F", "I", "UP", "B"]
+
+[tool.ty.src]
+include = ["src", "tests", "infra"]
+
+# Provisioning runs inside the pinned Sentry image, which supplies its own Django models.
+[[tool.ty.overrides]]
+include = ["infra/sentry/scripts/provision.py"]
+[tool.ty.overrides.rules]
+import-not-found = "ignore"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+addopts = "-q --basetemp=.pytest-tmp"
+
+[tool.importlinter]
+root_package = "consenttrace"
+include_external_packages = true
+
+[[tool.importlinter.contracts]]
+name = "Dependencies point inward"
+type = "layers"
+layers = [
+    "consenttrace.main",
+    "consenttrace.adapters | consenttrace.config",
+    "consenttrace.application",
+    "consenttrace.domain",
+]
+
+[[tool.importlinter.contracts]]
+name = "The core is independent of frameworks and I/O clients"
+type = "forbidden"
+source_modules = ["consenttrace.domain", "consenttrace.application"]
+forbidden_modules = [
+    "sentry_sdk", "tau2", "litellm", "pydantic", "pydantic_settings", "typer", "httpx", "requests",
+]

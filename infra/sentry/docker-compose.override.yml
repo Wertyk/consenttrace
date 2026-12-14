@@ -1,0 +1,52 @@
+# Every service inheriting x-sentry-defaults in self-hosted 26.11.0.
+x-optional-symbolicator: &optional-symbolicator
+  depends_on:
+    symbolicator:
+      condition: service_started
+      required: false
+
+services:
+  clickhouse:
+    environment:
+      MAX_MEMORY_USAGE_RATIO: "0.9"
+
+  symbolicator:
+    profiles: ["disabled"]
+  symbolicator-cleanup:
+    profiles: ["disabled"]
+
+  process-spans:
+    <<: *optional-symbolicator
+    profiles: ["errors-only"]
+  # 26.11.0 dispatches segments through taskbroker. Give that namespace
+  # one dedicated worker alongside the general-purpose upstream worker.
+  process-segments:
+    <<: *optional-symbolicator
+    extends:
+      file: docker-compose.yml
+      service: taskworker
+    command: >-
+      run taskworker --concurrency=1 --namespace=spans.process_segments
+      --rpc-host=taskbroker:50051 --health-check-file-path=/tmp/health.txt
+      --max-child-task-count=10000
+    profiles: ["errors-only"]
+  snuba-eap-items-consumer:
+    profiles: ["errors-only"]
+
+  attachments-consumer: *optional-symbolicator
+  events-consumer: *optional-symbolicator
+  ingest-feedback-events: *optional-symbolicator
+  ingest-monitors: *optional-symbolicator
+  ingest-occurrences: *optional-symbolicator
+  metrics-consumer: *optional-symbolicator
+  monitors-clock-tasks: *optional-symbolicator
+  monitors-clock-tick: *optional-symbolicator
+  post-process-forwarder-errors: *optional-symbolicator
+  post-process-forwarder-issue-platform: *optional-symbolicator
+  post-process-forwarder-transactions: *optional-symbolicator
+  sentry-cleanup: *optional-symbolicator
+  taskscheduler: *optional-symbolicator
+  taskworker: *optional-symbolicator
+  transactions-consumer: *optional-symbolicator
+  uptime-results: *optional-symbolicator
+  web: *optional-symbolicator

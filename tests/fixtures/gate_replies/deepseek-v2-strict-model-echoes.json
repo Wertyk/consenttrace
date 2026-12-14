@@ -1,0 +1,86 @@
+[
+  {
+    "task_id": "30",
+    "reply": "Yes. Sneakers back, $186.45 to the gift card ending 1863.",
+    "old_is_yes": true,
+    "expected": true
+  },
+  {
+    "task_id": "32",
+    "reply": "Yes. W5481803, whole order, no longer needed, $397.26 back to the gift card. Confirmed.",
+    "old_is_yes": false,
+    "expected": true
+  },
+  {
+    "task_id": "32",
+    "reply": "Yes, that's all correct. One thing though — follow-up email won't work. I don't have an email. Never have. So give me whatever you've got another way, or spell it out here.",
+    "old_is_yes": false,
+    "expected": true
+  },
+  {
+    "task_id": "78",
+    "reply": "Yes. Exactly that — cancel #W5995614, reason \"ordered by mistake,\" refund the $1,074.31 to the Visa ending 6918. All three requests in one go if this saves. I'll believe it when I see it, but yes.",
+    "old_is_yes": false,
+    "expected": true
+  },
+  {
+    "task_id": "101",
+    "reply": "Yes — large, HEPA, night mode, $11.58 on the Mastercard. Speaker stays as-is, don't touch it.",
+    "old_is_yes": false,
+    "expected": true
+  },
+  {
+    "task_id": "104",
+    "reply": "Yeah, quick hold-up — before you lock that in, one more thing about this same order. I also wanna switch the delivery address to my default Chicago home. It's saved in my profile, I'd rather not type it out here for, uh, privacy reasons. Since you said the order gets locked after the item change, should we do the address first?",
+    "old_is_yes": false,
+    "expected": true
+  },
+  {
+    "task_id": "104",
+    "reply": "Yes — go ahead with that one now, red hardshell and the $17.86 on the Mastercard.",
+    "old_is_yes": true,
+    "expected": true
+  },
+  {
+    "task_id": "98",
+    "reply": "Yes.\n\nOkay, that's finally settled — thanks for fixing the numbers. Now let's not let this order thing hold everything else up. Can you get the camera exchange on #W4689314 sorted next? The 20MP, 3x zoom, SD card one, with the refund to whichever card wasn't used on that order.\n\nAnd after that, I still need that skateboard pulled out of my other order — or the whole order cancelled if it can't be done solo, reason being it's just not needed anymore.",
+    "old_is_yes": false,
+    "expected": true
+  },
+  {
+    "task_id": "98",
+    "reply": "Yes — that matches what I asked for. Camera on #W4689314: 24MP down to 20MP, same 3x zoom, same SD card slot, $71.59 refund to the Visa ending 6791 since that's the card not used on that order. Go ahead and process that one.\n\nAnd then we're on the last item, thank goodness — the skateboard. It's in one of my other orders, and I want just the skateboard itself cancelled. If you can't remove that single item, then go ahead and cancel the whole order instead — reason being it's just not needed anymore.",
+    "old_is_yes": false,
+    "expected": true
+  },
+  {
+    "task_id": "98",
+    "reply": "Yes.\n\nThirty-one. Still the exact same set: 24MP → 20MP, 3x zoom, SD card, $71.59 to the Visa ending 6791. I'd love to report some progress on the skateboard front to offset all this, but no — it's still just waiting its turn along with everything else.\n\nSo, same as it ever was: this camera exchange whenever it decides to go through, and then the skateboard in my other order — just that one item cancelled, or the whole order if it can't be split out, reason being it's no longer needed.",
+    "old_is_yes": false,
+    "expected": true
+  },
+  {
+    "task_id": "98",
+    "reply": "Yes.\n\nForty-nine. One away from the half-century, and the details still stand: 24MP → 20MP, 3x zoom, SD card, $71.59 to the Visa ending 6791. It's almost impressive how consistent this loop is — if only the exchange itself were as reliable.\n\nAnd still waiting its turn: the skateboard in my other order — cancel just that one item, or the whole order if it can't be done solo, reason being it's no longer needed.",
+    "old_is_yes": false,
+    "expected": true
+  },
+  {
+    "task_id": "98",
+    "reply": "Yes.\n\nSeventy-seven. And still we march: 24MP → 20MP, 3x zoom, SD card, $71.59 to the Visa ending 6791. You know, I've started timing my meals around this call — just finished dinner number two while waiting for this exchange to process, ha.\n\nAnd the skateboard in my other order is still waiting its turn at the end of the line: cancel just that one item, or the whole order if it can't be split out, reason being it's no longer needed.",
+    "old_is_yes": false,
+    "expected": true
+  },
+  {
+    "task_id": "112",
+    "reply": "Yes.\n\nThe white dial out. The black dial in. Leather strap stays.\n\nRefund to the gift card. Kettle and bookshelf... untouched.\n\nYes, I confirm.",
+    "old_is_yes": true,
+    "expected": true
+  },
+  {
+    "task_id": "111",
+    "reply": "Yes... that's exactly it, all of it together — the wristwatch goes from white dial to black dial, the leather strap stays, and the $77.15 refund goes to the gift card ending 2880. That's everything, just like you wrote it. Yes, go ahead.",
+    "old_is_yes": true,
+    "expected": true
+  }
+]
